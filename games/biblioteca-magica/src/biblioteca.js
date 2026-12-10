@@ -20,10 +20,11 @@
     { id: "oz",       titol: "The Wonderful Wizard of Oz",        curt: "Wizard of Oz",  autor: "L. Frank Baum",   color: "#1f6a45", emoji: "🌪️", disponible: true, cap1: { titol: "L'huracà i els munchkins", ini: "L" } },
     { id: "jungla",   titol: "The Jungle Book",                   curt: "Jungle Book",   autor: "Rudyard Kipling", color: "#7a4a1d", emoji: "🐯", disponible: true, cap1: { titol: "El cadell d'home", ini: "E" } },
     { id: "tresor",   titol: "Treasure Island",                   curt: "Treasure Island", autor: "R. L. Stevenson", color: "#6b2326", emoji: "🗺️", disponible: true, cap1: { titol: "El vell llop de mar", ini: "E" } },
+    { id: "pinotxo",  titol: "Le avventure di Pinocchio",         curt: "Pinocchio",     autor: "Carlo Collodi",   color: "#a5532a", emoji: "🪵", disponible: true, cap1: { titol: "Un tros de fusta que parla", ini: "H" } },
     { id: "willows",  titol: "The Wind in the Willows",           curt: "Willows",       autor: "Kenneth Grahame", color: "#4a6a2a", emoji: "🐸" },
     { id: "nesbit",   titol: "Five Children and It",              curt: "Five Children", autor: "E. Nesbit",       color: "#5e3a78", emoji: "✨" },
   ];
-  const ORDRE_3D = ["oz", "jungla", "peterpan", "mirall", "alice", "princep", "justso", "tresor", "willows", "nesbit"]; // Alícia al mig
+  const ORDRE_3D = ["oz", "jungla", "peterpan", "mirall", "alice", "princep", "justso", "tresor", "pinotxo", "willows", "nesbit"]; // Alícia al mig
   const PER_ID = Object.fromEntries(LLIBRES.map((l) => [l.id, l]));
 
   // --- preferències ---
@@ -892,7 +893,7 @@
 
   function avisAviat(def) {
     const a = $("bib-avis");
-    a.textContent = `«${def.titol}» arribarà aviat. De moment, pots llegir Alícia, A través del mirall, El Príncep Feliç, els Contes perquè sí, La Dorothy i el mag d'Oz, les Històries de la jungla, Peter Pan i la Wendy o L'illa del tresor!`;
+    a.textContent = `«${def.titol}» arribarà aviat. De moment, pots llegir Alícia, A través del mirall, El Príncep Feliç, els Contes perquè sí, La Dorothy i el mag d'Oz, les Històries de la jungla, Peter Pan i la Wendy, L'illa del tresor o En Pinotxo, el titella de fusta!`;
     a.hidden = false;
     clearTimeout(avisAviat.t);
     avisAviat.t = setTimeout(() => { a.hidden = true; }, 3200);

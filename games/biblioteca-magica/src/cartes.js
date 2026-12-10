@@ -66,6 +66,9 @@
     medicina: "💊", tambor: "🥁", ancora: "⚓", moneda: "🪙", nuvol: "☁️",
     // L'illa del tresor (Stevenson)
     lloro: "🦜", cofre: "🧰", poma: "🍎", barril: "🛢️", crossa: "🦯", bandera: "🏴", ganivet: "🔪", rom: "🍶", posada: "🏚️",
+    // En Pinotxo (Collodi)
+    nas: "👃", fusta: "🪵", grill: "🦗", ruc: "🫏", tauro: "🦈", circ: "🎪", teatre: "🎭", dofi: "🐬", escola: "🏫",
+    cargol: "🐌", gallina: "🐔", joguina: "🧸",
   };
   const especialDe = (cap) => ({
     tipus: "especial", categoria: "especial", dificultat: 4, lema: cap.titol.ca, en: cap.titol.en,

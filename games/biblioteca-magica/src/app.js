@@ -65,7 +65,10 @@
   }
 
   // --- pintat ---
+  // idioma de l'original (v1.12.0: Pinotxo es tradueix de l'italià); per defecte, anglès
+  const IDIOMA_ORIG = (window.LLIBRE && window.LLIBRE.idioma) || "en";
   function pinta() {
+    if ($("mostra-en-etiq")) $("mostra-en-etiq").textContent = "Original (" + IDIOMA_ORIG.toUpperCase() + ")";
     $("llibre-titol").textContent = ((window.LLIBRE && window.LLIBRE.titolEn) || "Alice's Adventures in Wonderland") + " · Capítol " + (C.numero || parseInt(String(C.capitol).replace(/\D/g, ""), 10) || 1);
     $("capitol-titol").textContent = C.titol.ca;
     const gv = (window.GRAVATS || {})[C.capitol], fig = $("gravat");
@@ -98,7 +101,7 @@
         if (fr.length === dadesAudio.f.length) cos = fr.map((x, k) => `<span class="fr" data-f="${k}">${html(x)}</span>`).join(" ");
       }
       let h = `<p class="ca" lang="ca">${cos}</p>`;
-      if (estat.mostraEN) h += `<p class="en" lang="en">${escapa(p.en)}</p>`;
+      if (estat.mostraEN) h += `<p class="en" lang="${IDIOMA_ORIG}">${escapa(p.en)}</p>`;
       sec.innerHTML = h;
       cont.appendChild(sec);
     }
