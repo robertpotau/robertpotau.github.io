@@ -21,11 +21,11 @@
 <meta name="robots" content="noai, noimageai">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2218%22%20fill%3D%22%2326126b%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2242%22%20r%3D%2222%22%20fill%3D%22%23e4eaee%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M58%2058%20L82%2082%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2252%22%20font-size%3D%2228%22%20font-weight%3D%22900%22%20text-anchor%3D%22middle%22%20fill%3D%22%2326126b%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3F%3C%2Ftext%3E%3C%2Fsvg%3E">
 <title>Who’s the Suspect? — Joc d’anglès per descriure persones (5è-6è primària)</title>
-<meta name="description" content="Joc gratuït d’anglès per a 5è-6è de primària: descriu persones (aspecte, roba i emocions) amb 4 jocs — Who is it?, Who’s who?, Describe i WANTED amb veu britànica —, glossari i flashcards. Per jugar per torns a la pissarra digital.">
+<meta name="description" content="Joc gratuït d’anglès per a 5è-6è de primària: descriu persones (aspecte, roba i emocions) amb 5 jocs — Who is it?, Who’s who? (Guess Who), Describe, Retrat robot i WANTED amb veu britànica —, glossari i flashcards. Per jugar per torns a la pissarra digital.">
 <link rel="canonical" href="https://robertpotau.github.io/games/whos-the-suspect/Whos-the-Suspect.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Who’s the Suspect? — Joc d’anglès per descriure persones (5è-6è primària)">
-<meta property="og:description" content="Joc gratuït d’anglès per a 5è-6è de primària: descriu persones (aspecte, roba i emocions) amb 4 jocs — Who is it?, Who’s who?, Describe i WANTED amb veu britànica —, glossari i flashcards. Per jugar per torns a la pissarra digital.">
+<meta property="og:description" content="Joc gratuït d’anglès per a 5è-6è de primària: descriu persones (aspecte, roba i emocions) amb 5 jocs — Who is it?, Who’s who? (Guess Who), Describe, Retrat robot i WANTED amb veu britànica —, glossari i flashcards. Per jugar per torns a la pissarra digital.">
 <meta property="og:image" content="https://robertpotau.github.io/screenshots/whos-the-suspect.jpg">
 <meta property="og:url" content="https://robertpotau.github.io/games/whos-the-suspect/Whos-the-Suspect.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -38,7 +38,7 @@
   ],
   "name": "Who’s the Suspect?",
   "url": "https://robertpotau.github.io/games/whos-the-suspect/Whos-the-Suspect.html",
-  "description": "Joc gratuït d’anglès per a 5è-6è de primària: descriu persones (aspecte, roba i emocions) amb 4 jocs — Who is it?, Who’s who?, Describe i WANTED amb veu britànica —, glossari i flashcards. Per jugar per torns a la pissarra digital.",
+  "description": "Joc gratuït d’anglès per a 5è-6è de primària: descriu persones (aspecte, roba i emocions) amb 5 jocs — Who is it?, Who’s who? (Guess Who), Describe, Retrat robot i WANTED amb veu britànica —, glossari i flashcards. Per jugar per torns a la pissarra digital.",
   "image": "https://robertpotau.github.io/screenshots/whos-the-suspect.jpg",
   "inLanguage": [
     "en",
@@ -94,7 +94,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0}
 #tools button.off{opacity:.35;filter:grayscale(1)}
 #tools button:disabled{opacity:.3;filter:grayscale(1);cursor:not-allowed}
 
-.screen{flex:1;min-height:0;width:100%;max-width:1200px;margin:0 auto;padding:.2rem .8rem .8rem;display:flex;flex-direction:column;overflow-x:hidden;overflow-y:auto}
+.screen{flex:1;min-height:0;width:100%;max-width:min(1500px,100%);margin:0 auto;padding:.2rem .8rem .8rem;display:flex;flex-direction:column;overflow-x:hidden;overflow-y:auto}
 
 /* setup */
 h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter-spacing:.02em;line-height:1.1;
@@ -468,11 +468,134 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
 .jsob{animation:jsob .5s ease-in-out 1.1s infinite alternate both}
 @keyframes jsob{from{transform:translateY(0)}to{transform:translateY(5px) scale(.98,.97)}}
 
+
+/* ============ v1.1.0 ============ */
+/* portada responsive: ocupa tot l'ample i es reparteix en 3 columnes perquè càpiga sense fer scroll */
+#setup{max-width:min(1800px,100%)}
+@media (min-width:1150px) and (min-aspect-ratio:3/2){
+  #sgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,1fr);align-items:start}
+  #pPl{grid-column:1;grid-row:1}#pCfg{grid-column:2;grid-row:1}#pTot{grid-column:3;grid-row:1}
+  .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}
+  .chip{font-size:clamp(.95rem,2.5vh,1.2rem);padding:.25rem .7rem}
+  .seg button{font-size:clamp(.8rem,2.1vh,1rem);padding:.25rem .65rem}
+  .cfg{gap:.3rem}
+  .totals{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #sbar{margin-top:.6rem}
+}
+/* 12 personatges damunt del títol: 6 homes i 6 dones (2 petits, 2 d'edat mitjana, 2 grans) */
+#hero{height:auto;gap:.3rem;flex-wrap:nowrap;margin:.1rem 0 .3rem}
+#hero .hp{height:auto;width:clamp(2.2rem,min(6.6vw,9vh),5rem);flex:0 1 auto;min-width:0}
+@media (max-height:520px){ #hero{display:flex} #hero .hp{width:clamp(2rem,6vw,3rem)} }
+@media (max-height:380px){ #hero{display:none} }
+
+/* botó de sortir de la partida */
+#tools #bQuit{width:auto;padding:0 .95rem;border-radius:999px;background:#b91c1c;font-weight:800;font-size:clamp(.85rem,2.4vh,1.05rem);white-space:nowrap}
+#tools #bQuit:hover{background:#dc2626}
+.mbtns.col{flex-direction:column;align-items:stretch}
+.mbtns.col .big{width:100%;text-align:center}
+.big.danger{background:linear-gradient(90deg,#fb7185,#ef4444);color:#fff;box-shadow:0 .3rem 0 #7f1d1d,0 .6rem 1.5rem #0006}
+.big.danger:active{box-shadow:0 2px 0 #7f1d1d}
+
+/* selector d'emoji dels jugadors */
+.nrow .em{background:none;padding:.1rem .4rem;border-radius:.6rem;border:2px dashed rgba(255,255,255,.35);font-size:1.6rem;line-height:1}
+.nrow .em:hover{border-color:#fff}
+.nrow.cur{box-shadow:0 0 0 2px var(--c)}
+.nrow.cur .em{border-style:solid;border-color:var(--c)}
+#emoPick{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.3rem}
+#emoPick button{font-size:1.5rem;line-height:1.2;padding:.15rem;border-radius:.6rem;background:rgba(255,255,255,.1)}
+#emoPick button:hover:not(:disabled){background:rgba(255,255,255,.25)}
+#emoPick button.sel{outline:3px solid var(--gold);background:rgba(251,191,36,.25)}
+#emoPick button.used{opacity:.25}
+#emoPick button:disabled{cursor:default}
+
+/* glossari: targeta gran amb foto ×5 i frases d'exemple */
+.gi .ge{min-width:7.2rem;height:7.2rem;font-size:4.5rem}
+.gi .gt b{font-size:1.5rem}.gi .gt span{font-size:1.1rem}.gi small{font-size:.85rem}
+.gi .spk{width:3rem;height:3rem;font-size:1.2rem}
+#gList{grid-template-columns:repeat(auto-fill,minmax(min(24rem,100%),1fr))}
+.gi .click{cursor:pointer}.gi .ge.click:hover{outline:3px solid #7c3aed}
+.gbox{position:relative;width:min(36rem,100%);text-align:center}
+.gx{position:absolute;top:.5rem;right:.6rem;width:2.4rem;height:2.4rem;border-radius:50%;background:rgba(255,255,255,.14);font-size:1.1rem;line-height:1;padding:0}
+#gcVis{display:flex;justify-content:center;margin:.2rem 0 .5rem}
+#gcVis .gbig{display:flex;align-items:center;justify-content:center;background:var(--paper);border-radius:1.2rem;padding:.5rem;color:#000;font-size:min(8rem,22vh);line-height:1.1;min-width:min(14rem,50vw)}
+#gcVis .gbig img{height:min(11rem,30vh);width:auto;max-width:100%;object-fit:contain;display:block}
+#gcVis .gbig .sw{width:min(8rem,22vh);height:min(8rem,22vh)}
+.modal .box h3#gcEn{font-size:clamp(1.5rem,5vh,2.2rem);text-transform:none;letter-spacing:0;opacity:1;margin:0}
+#gcCa{opacity:.85;margin:.1rem 0 .6rem;font-size:1.1rem}
+.gex{display:flex;gap:.6rem;align-items:center;text-align:left;width:100%;padding:.55rem .8rem;margin:.3rem 0;border-radius:.9rem;background:rgba(255,255,255,.1);font-size:clamp(1rem,2.8vh,1.2rem);font-weight:600;line-height:1.25}
+.gex:hover{background:rgba(255,255,255,.2)}.gex.on{background:#7c3aed}
+
+/* paraules amb pictograma (botons de «Who's who?» i «Retrat robot») */
+.qi{flex:none;display:inline-flex;align-items:center;justify-content:center;width:1.9rem;height:1.9rem;background:var(--paper);border-radius:.4rem;font-size:1.2rem;color:#000;overflow:hidden}
+.qi img{width:100%;height:100%;object-fit:contain;display:block}
+.qi .sw{width:1.3rem;height:1.3rem}
+
+/* Who's who? (Guess Who) */
+#gw{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:.7rem}
+#gwBoard{display:grid;grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));grid-auto-rows:minmax(5rem,1fr);gap:.5rem;min-height:0}
+#gwBoard .opt{flex-direction:column;padding:.3rem;overflow:hidden}
+#gwBoard .opt .k{top:.5rem;left:.5rem;transform:none;background:#000a;z-index:1}
+#gwBoard .opt.out{opacity:.2;filter:grayscale(1)}
+#gwBoard .opt.out::after{content:'✘';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:3.2rem;font-weight:900;color:#ef4444;z-index:2}
+#gwBoard .opt.ok .pname{background:var(--ok)}#gwBoard .opt.bad .pname{background:var(--bad)}
+#gwSide{display:flex;flex-direction:column;gap:.4rem;min-height:0}
+#gwLeft{font-weight:800;opacity:.9;font-size:.95rem}
+#gwLeft.one{color:var(--gold);animation:pulse 1s infinite;opacity:1}
+#gwSide .tabs{margin:0}
+#gwQs{display:flex;flex-wrap:wrap;gap:.35rem;align-content:flex-start;overflow-y:auto;min-height:3.2rem;max-height:46%}
+.gq{display:flex;align-items:center;gap:.4rem;padding:.2rem .6rem .2rem .25rem;border-radius:.8rem;background:var(--card2);border:3px solid transparent;font-weight:700;font-size:clamp(.8rem,2.4vh,1.05rem)}
+.gq:hover:not(:disabled){border-color:var(--pc)}
+.gq.yes{background:#14532d}.gq.no{background:#7f1d1d;opacity:.75}
+.gq em{font-style:normal;font-weight:900}
+.gq:disabled{cursor:default}
+#gwLog{flex:1;min-height:3.5rem;overflow-y:auto;background:rgba(0,0,0,.25);border-radius:.8rem;padding:.3rem .6rem;font-size:clamp(.8rem,2.3vh,1rem);line-height:1.35}
+#gwLog .yes b{color:#4ade80}#gwLog .no b{color:#f87171}
+
+/* Retrat robot */
+#rb{flex:1;min-height:0;display:grid;grid-template-columns:minmax(8rem,24%) 1fr;gap:.7rem}
+#rbPort{background:var(--paper);border-radius:1rem;display:flex;align-items:center;justify-content:center;min-height:0;padding:.2rem}
+#rbPort svg{max-height:100%;width:100%}
+#rbSide{display:flex;flex-direction:column;min-height:0;gap:.3rem}
+#rbSide .tabs{margin:0}
+#rbGroups{flex:1;min-height:0;overflow-y:auto;padding-right:.2rem}
+.rbg h5{margin:.25rem 0 .25rem;font-size:.78rem;opacity:.8;text-transform:uppercase;letter-spacing:.06em}
+.rbo{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.4rem}
+.rbb{display:flex;align-items:center;gap:.4rem;padding:.2rem .65rem .2rem .25rem;border-radius:.8rem;background:var(--card2);border:3px solid transparent;font-weight:700;font-size:clamp(.85rem,2.5vh,1.1rem)}
+.rbb:hover{border-color:var(--pc)}
+.rbb.on{background:#4b3fa8;border-color:var(--gold)}
+.rbb.lock{background:#0f766e;border-color:#5eead4;cursor:default}
+.rbb em{font-style:normal}
+#rbRes{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:.8rem;overflow-y:auto;align-content:start}
+.rbcol{background:rgba(255,255,255,.06);border-radius:1rem;padding:.5rem .7rem;display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:.3rem .7rem;min-height:0}
+.rbcol h4{flex:0 0 100%;text-align:center}
+.rbcol h4{margin:0 0 .3rem;font-size:clamp(.95rem,2.8vh,1.2rem)}
+.rbp{background:var(--paper);border-radius:1rem;height:min(14rem,24vh);aspect-ratio:200/220;display:flex;flex:none}
+.rbp svg{width:100%;height:100%}
+.rbl{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.3rem;justify-content:flex-start;flex:1 1 10rem;align-content:flex-start}
+.rbl li{padding:.12rem .6rem;border-radius:999px;font-weight:700;font-size:clamp(.78rem,2.2vh,.95rem);background:rgba(255,255,255,.1)}
+.rbl .o{background:#14532d}.rbl .x{background:#7f1d1d}.rbl .g{background:#115e59}
+.rbl .h{background:none;width:100%;opacity:.85}
+.rbl small{opacity:.8;font-weight:600}
+@media (max-width:760px){
+  #gw,#rb{display:flex;flex-direction:column;flex:none;min-height:auto}
+  #gwBoard{grid-auto-rows:6.5rem}
+  #gwQs{max-height:none;overflow:visible}
+  #gwLog{flex:none;min-height:4rem;max-height:8rem}
+  #rbGroups{overflow:visible;flex:none}
+  #rbPort{height:7rem;flex:none}
+  #rbRes{flex:none}
+  .gi .ge img{width:5rem!important;height:5rem!important}
+  #rbRes{grid-template-columns:1fr 1fr;gap:.4rem}
+  .rbcol{padding:.4rem .3rem}
+  #emoPick{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .gi .ge{min-width:5.4rem;height:5.4rem}.gi .ge img{width:5rem;height:5rem}
+}
+
 /* © 2026 Robert Potau Nuñez — Tots els drets reservats / All rights reserved. Prohibida la còpia, modificació o redistribució sense permís escrit. */
 /* glossari i flashcards: pictogrames i cercles de color */
-.gi .ge img{width:2.2rem;height:2.2rem;object-fit:contain;display:block}
+.gi .ge img{width:6.6rem;height:6.6rem;object-fit:contain;display:block}
 .sw{display:inline-block;border-radius:50%;border:2px solid #0005;box-sizing:border-box}
-.gi .ge .sw{width:1.7rem;height:1.7rem}
+.gi .ge .sw{width:5rem;height:5rem}
 .face .fe{display:flex;align-items:center;justify-content:center}
 .face .fe img{height:min(14vh,9rem);width:auto;max-width:100%;object-fit:contain;display:block;padding:.2em 0}
 .face .fe .sw{width:min(10vh,6.5rem);height:min(10vh,6.5rem);margin:.3em 0}
@@ -484,6 +607,7 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
 <div id="top">
   <div id="hinfo" class="hidden"><span id="roundInfo"></span><span id="qInfo"></span></div>
   <div id="tools">
+    <button id="bQuit" class="hidden" title="Abandonar la partida" aria-label="Abandonar la partida">🚪 Sortir</button>
     <button id="bSnd" title="Sorolls" aria-label="Sorolls">🔊</button>
     <button id="bMus" title="Música" aria-label="Música" class="off">🎵</button>
     <button id="bVoc" title="Veu automàtica (anglès britànic)" aria-label="Veu automàtica en anglès">🗣️</button>
@@ -500,9 +624,9 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
   <div id="sgrid">
     <div class="panel" id="pPl">
       <h3>Qui juga?</h3>
-      <p class="hint">Toca un jugador per activar-lo o desactivar-lo. Amb ✏️ Noms hi pots posar el vostre nom.</p>
+      <p class="hint">Toca un jugador per activar-lo o desactivar-lo. Amb ✏️ Noms i emojis hi pots posar el vostre nom i triar el vostre emoji.</p>
       <div class="chips" id="chips"></div>
-      <div class="quick"><button class="link" id="bAll">Tots</button><button class="link" id="bNone">Cap</button><button class="link" id="bNames">✏️ Noms</button><span id="who"></span></div>
+      <div class="quick"><button class="link" id="bAll">Tots</button><button class="link" id="bNone">Cap</button><button class="link" id="bNames">✏️ Noms i emojis</button><span id="who"></span></div>
     </div>
 
     <div class="panel" id="pCfg">
@@ -536,8 +660,10 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
 
 <div id="names" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="namesTitle">
   <div class="box">
-    <h3 id="namesTitle">Noms dels jugadors</h3>
+    <h3 id="namesTitle">Noms i emojis dels jugadors</h3>
     <div id="nameRows"></div>
+    <p class="hint" id="emoHint" style="margin:.6rem 0 .3rem"></p>
+    <div id="emoPick"></div>
     <div class="mbtns"><button class="big" id="bNamesSave">Desa</button><button class="big alt" id="bNamesDef">Noms per defecte</button></div>
   </div>
 </div>
@@ -550,7 +676,9 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
       <li><b>+10</b> per resposta correcta, fins a <b>+5</b> més si respons ràpid.</li>
       <li><b>Ratxa 🔥</b>: 2 encerts seguits +2, 3 seguits +4, 4 o més +6.</li>
       <li>Les <b>preguntes daurades ⭐</b> valen el <b>doble</b>.</li>
-      <li><b>🔍 Who is it? / 🕵️ Who's who?</b>: llegeix o escolta la descripció i toca la persona correcta.</li>
+      <li><b>🔍 Who is it?</b>: llegeix o escolta la descripció i toca la persona correcta. A <b>Easy</b> (3 persones) hi ha un detall que només té ella; a <b>Medium</b> (4) i <b>Hard</b> (5) cal combinar diversos detalls.</li>
+      <li><b>🕵️ Who's who?</b> (Guess Who): hi ha una persona secreta. Fes <b>preguntes en anglès</b> amb els botons (Is it a woman? Is the person wearing glasses?) i es van descartant les persones. Quan ho sàpigues, toca la foto: amb 3 errors es perd. Menys errors = més punts.</li>
+      <li><b>🧩 Retrat robot</b>: llegeix o escolta la frase i fes clic a les paraules (old woman, jumper, angry…) per construir el retrat. En comprovar-lo veuràs el teu retrat i el correcte amb els errors. Cada tros ben posat suma punts; si poses un detall que no hi és, en resta. A Easy hi ha menys paraules i part del retrat ja ve fet.</li>
       <li><b>✏️ Describe</b>: mira la persona i tria la frase correcta a cada fila. Cada fila ben feta suma punts; si les encertes totes, bonus de rapidesa i ratxa.</li>
       <li><b>🚔 WANTED</b>: un testimoni descriu el lladre amb la veu (▶ pausa ⏹ i velocitat). Toca qui va a la presó! Si t'equivoques, un innocent entra a la presó, el deixem anar i pots <b>repetir</b> la descripció per trobar el lladre (cada error resta punts).</li>
       <li>El temps és més llarg als jocs de descriure i a WANTED. Es pot respondre amb el ratolí, tàctil o amb les tecles <b>1-8</b> (Enter = comprovar).</li>
@@ -579,9 +707,46 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
     </div>
     <div id="opts"></div>
     <div id="build" class="hidden"><div id="bport"></div><div id="brows"></div></div>
+    <div id="gw" class="hidden">
+      <div id="gwBoard"></div>
+      <div id="gwSide">
+        <div id="gwLeft"></div>
+        <div class="tabs" id="gwTabs"></div>
+        <div id="gwQs"></div>
+        <div id="gwLog"></div>
+      </div>
+    </div>
+    <div id="rb" class="hidden">
+      <div id="rbPort"></div>
+      <div id="rbSide"><div class="tabs" id="rbTabs"></div><div id="rbGroups"></div></div>
+    </div>
+    <div id="rbRes" class="hidden"></div>
     <div id="after"><div id="fb" class="hidden"></div><button id="chk" class="hidden">✔ Comprova</button><button id="replay" class="hidden">🔁 Replay</button><button id="next" class="hidden"></button></div>
   </div>
 </section>
+
+<div id="quit" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="quitTitle">
+  <div class="box">
+    <h3 id="quitTitle">🚪 Abandonar la partida?</h3>
+    <p class="hint" style="margin:.2rem 0 .8rem">El temps està aturat. Pots continuar, acabar ara i veure els resultats (els punts fets es guarden) o sortir sense desar res.</p>
+    <div class="mbtns col">
+      <button class="big" id="qCont">▶ Continuar</button>
+      <button class="big alt" id="qEnd">🏁 Acabar i veure resultats</button>
+      <button class="big danger" id="qExit">🏠 Sortir sense desar</button>
+    </div>
+  </div>
+</div>
+
+<div id="gcard" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="gcEn">
+  <div class="box gbox">
+    <button class="gx" id="gcX" aria-label="Tanca">✕</button>
+    <div id="gcVis"></div>
+    <h3 id="gcEn"></h3>
+    <p id="gcCa"></p>
+    <div id="gcEx"></div>
+    <p class="hint" style="margin:.5rem 0 0">Toca una frase per escoltar-la.</p>
+  </div>
+</div>
 
 <div id="jail" class="hidden"><div class="jbox"><div id="jsvg"></div><div id="jcap"></div></div></div>
 
@@ -1083,16 +1248,29 @@ const PLAYERS = [
   {id:'p6', name:'Jugador 6', emoji:'🐱', color:'#fb923c', base:659},
 ];
 const PLAYER_DEFAULTS = PLAYERS.map(p=>p.name);
-const PKEY = 'whos-the-suspect-players-v1';
+const EMOJI_DEFAULTS = PLAYERS.map(p=>p.emoji);
+/* emojis que es poden triar com a avatar (cap repetit entre jugadors) */
+const EMOJIS = ['🦊','🐙','🦖','🚀','🦉','🐱','🐶','🐼','🦁','🐸','🐵','🦄','🐧','🐯','🐰','🐻','🦈','🐬','🦋','🐝','🐢','🦒','🐘','🦅','🐲','🤖','👽','⚽','🎸','🌟','🍕','🏆'];
+const PKEY = 'whos-the-suspect-players-v1', EKEY = 'whos-the-suspect-emojis-v1';
 function loadPlayerNames(){
-  let o = {};
-  try{ o = JSON.parse(localStorage.getItem(PKEY))||{}; }catch(e){}
-  PLAYERS.forEach((p,i)=>{ const n = typeof o[p.id]==='string' ? o[p.id].trim().slice(0,14) : ''; p.name = n || PLAYER_DEFAULTS[i]; });
+  let o = {}, e = {};
+  try{ o = JSON.parse(localStorage.getItem(PKEY))||{}; }catch(x){}
+  try{ e = JSON.parse(localStorage.getItem(EKEY))||{}; }catch(x){}
+  const taken = new Set();
+  PLAYERS.forEach((p,i)=>{
+    const n = typeof o[p.id]==='string' ? o[p.id].trim().slice(0,14) : ''; p.name = n || PLAYER_DEFAULTS[i];
+    const em = EMOJIS.includes(e[p.id]) && !taken.has(e[p.id]) ? e[p.id] : EMOJI_DEFAULTS[i];
+    p.emoji = em; taken.add(em);
+  });
 }
-function savePlayerNames(names){   // names: {id: text}; buit = nom per defecte
-  const o = {};
-  PLAYERS.forEach((p,i)=>{ const n = String(names[p.id]||'').trim().slice(0,14); p.name = n || PLAYER_DEFAULTS[i]; if(n) o[p.id] = n; });
-  try{ localStorage.setItem(PKEY, JSON.stringify(o)); }catch(e){}
+function savePlayerNames(names,emojis){   // names: {id: text} (buit = nom per defecte); emojis: {id: emoji}
+  const o = {}, e = {};
+  PLAYERS.forEach((p,i)=>{
+    const n = String(names[p.id]||'').trim().slice(0,14); p.name = n || PLAYER_DEFAULTS[i]; if(n) o[p.id] = n;
+    if(emojis && EMOJIS.includes(emojis[p.id])) p.emoji = emojis[p.id];
+    if(p.emoji!==EMOJI_DEFAULTS[i]) e[p.id] = p.emoji;
+  });
+  try{ localStorage.setItem(PKEY, JSON.stringify(o)); localStorage.setItem(EKEY, JSON.stringify(e)); }catch(x){}
 }
 loadPlayerNames();
 
@@ -1257,11 +1435,13 @@ function coverKeys(T,Ds){
   }
   return keys;
 }
+/* un atribut «sol» és el que, per ell mateix, separa T de tots els altres de la mateixa persona (mateix gènere) */
+const soloKey = (T,Ds,k) => Ds.every(D=>D.g!==T.g || val(D,k)!==val(T,k));
 function genWho(nOpt,level,want){
   const nearK = {easy:3,medium:2,hard:1}[level];
   const nearN = level==='hard' ? nOpt-1 : level==='medium' ? Math.ceil((nOpt-1)*.7) : Math.ceil((nOpt-1)*.4);
   const maxKeys = nOpt<=4 ? 5 : 7;
-  for(let t=0;t<600;t++){
+  for(let t=0;t<2500;t++){
     const used = new Set(), T = genPerson({used}), Ds = [];
     for(let i=0;i<nOpt-1;i++){
       let D = null;
@@ -1274,12 +1454,20 @@ function genWho(nOpt,level,want){
     }
     if(Ds.length<nOpt-1) continue;
     if(new Set([T,...Ds].map(sig)).size<nOpt) continue;
-    const keys = coverKeys(T,Ds);
-    if(!keys||keys.length>maxKeys) continue;
-    const extra = shuffle(KEYS.filter(k=>mention(T,k)&&!keys.includes(k)));
+    let keys;
+    if(level==='easy'){            // Easy: el personatge té un tret que cap altre no té (i el descrivim)
+      const solo = KEYS.filter(k=>mention(T,k)&&soloKey(T,Ds,k));
+      if(!solo.length) continue;
+      keys = [pick1(solo)];
+    } else {                       // Medium / Hard: cap detall sol no el distingeix; cal combinar-ne diversos
+      keys = coverKeys(T,Ds);
+      if(!keys||keys.length>maxKeys||keys.some(k=>soloKey(T,Ds,k))) continue;
+    }
+    const extra = shuffle(KEYS.filter(k=>mention(T,k)&&!keys.includes(k)&&(level==='easy'||!soloKey(T,Ds,k))));
     while(keys.length<want&&extra.length) keys.push(extra.pop());
     const ks = KEYS.filter(k=>keys.includes(k));
     const opts = shuffle([T,...Ds]);
+    const nn = new Set(); opts.forEach(p=>{ p.name = uniqueName(p.g,nn); });   // noms sempre diferents (els intents descartats gastaven noms)
     return {target:T, opts, ans:opts.indexOf(T), keys:ks, sents:describe(T,ks), why:fullDesc(T)};
   }
   throw new Error('no he pogut generar una pregunta');
@@ -1365,7 +1553,7 @@ const CRIMES = [
   {title:'THE SNOWMAN DRESSER', e:'⛄', text:'put the headmaster’s hat on the snowman'},
 ];
 function genWanted(level){
-  const n = {easy:4,medium:5,hard:6}[level], want = {easy:3,medium:4,hard:5}[level];
+  const n = {easy:3,medium:4,hard:5}[level], want = {easy:3,medium:4,hard:5}[level];
   const w = genWho(n,level,want), crime = pick1(CRIMES);
   const story = [`Officer, officer! Somebody ${crime.text}!`, 'I saw the thief!', ...w.sents, 'Please, find the thief!'];
   return {...w, crime, story};
@@ -1706,13 +1894,14 @@ function rain(){ for(let i=0;i<10;i++) setTimeout(()=>confetti(Math.random()*inn
 
 /* © 2026 Robert Potau Nuñez — Tots els drets reservats / All rights reserved. Prohibida la còpia, modificació o redistribució sense permís escrit. */
 /* ============================ constants del joc ============================ */
-const CATS = {who4:'🔍 Who is it?', who8:"🕵️ Who's who?", build:'✏️ Describe the person', wanted:'🚔 WANTED'};
-const TIMEF = {who4:1, who8:1.3, build:1.6, wanted:2};
-const GAMES = [['who4','🔍 Who is it?'],['who8',"🕵️ Who's who?"],['build','✏️ Describe'],['wanted','🚔 WANTED'],['mix','🎲 Barreja']];
+const CATS = {who4:'🔍 Who is it?', guess:"🕵️ Who's who?", build:'✏️ Describe the person', rb:'🧩 Retrat robot', wanted:'🚔 WANTED'};
+const TIMEF = {who4:1, guess:2.2, build:1.6, rb:2.2, wanted:2};
+const GAMES = [['who4','🔍 Who is it?'],['guess',"🕵️ Who's who?"],['build','✏️ Describe'],['rb','🧩 Retrat robot'],['wanted','🚔 WANTED'],['mix','🎲 Barreja']];
 const GAME_HINT = {
-  who4:'Llegeix o escolta la descripció i tria entre 4 persones.',
-  who8:'Llegeix o escolta la descripció i troba la persona entre 8.',
+  who4:'Llegeix o escolta la descripció i tria la persona (Easy 3, Medium 4, Hard 5).',
+  guess:'Guess Who: hi ha una persona secreta. Fes preguntes en anglès (Is it a woman? Is the person wearing glasses?) i descarta fins trobar-la.',
   build:'Mira la persona i tria la frase correcta a cada fila.',
+  rb:'Retrat robot: llegeix la frase i fes clic a les paraules (old woman, jumper, angry…) per construir el retrat. Al final es compara amb el correcte.',
   wanted:'Un testimoni descriu el lladre amb la veu: troba qui va a la presó!',
   mix:'Surten tots els jocs barrejats.',
 };
@@ -1720,13 +1909,14 @@ const LEVELS = [['easy','🟢 Easy'],['medium','🟡 Medium'],['hard','🔴 Hard
 
 function genQ(type){
   const lv = cfg.level;
-  if(type==='who4') return {type, cat:type, ...genWho(4,lv,{easy:3,medium:4,hard:5}[lv])};
-  if(type==='who8') return {type, cat:type, ...genWho(8,lv,{easy:4,medium:5,hard:6}[lv])};
+  if(type==='who4') return {type, cat:type, ...genWho({easy:3,medium:4,hard:5}[lv],lv,{easy:3,medium:4,hard:5}[lv])};
+  if(type==='guess') return {type, cat:type, ...genGuess(lv)};
+  if(type==='rb') return {type, cat:type, ...genRobot(lv)};
   if(type==='build') return {type, cat:type, ...genBuild(lv)};
   return {type:'wanted', cat:'wanted', ...genWanted(lv)};
 }
 function buildQuestions(n){
-  const types = cfg.game==='mix' ? ['who4','who8','build','wanted'] : [cfg.game];
+  const types = cfg.game==='mix' ? ['who4','guess','build','rb','wanted'] : [cfg.game];
   const out = []; let last = '';
   while(out.length<n){
     const ts = shuffle(types);
@@ -1744,9 +1934,9 @@ function loadTotals(){ try{ return JSON.parse(localStorage.getItem(KEY))||{}; }c
 function saveTotals(t){ try{ localStorage.setItem(KEY,JSON.stringify(t)); }catch(e){} }
 
 /* ============================ pantalla inicial ============================ */
-const VERSION='v1.0.0', VDATE='2026-12-07';
+const VERSION='v1.1.0', VDATE='2026-12-10';
 const CFG_KEY='whos-the-suspect-config-v1';
-const cfg={sel:new Set(['p1','p2','p3','p4']),game:'mix',level:'medium',rounds:6,time:30,tension:'heart'};
+const cfg={sel:new Set(['p1','p2','p3','p4']),game:'mix',level:'medium',rounds:6,time:30,tension:'clock'};
 try{
   const c=JSON.parse(localStorage.getItem(CFG_KEY));
   if(c){
@@ -1755,13 +1945,15 @@ try{
     if(LEVELS.some(g=>g[0]===c.level)) cfg.level=c.level;
     if([4,6,8,10].includes(c.rounds)) cfg.rounds=c.rounds;
     if([20,30,45].includes(c.time)) cfg.time=c.time;
-    if(TENSION.some(g=>g[0]===c.tension)) cfg.tension=c.tension;
+    if(TENSION.some(g=>g[0]===c.tension) && c.v>=2) cfg.tension=c.tension;   // v2 (2026-12-10): per defecte «Rellotge»
   }
 }catch(e){}
-function saveCfg(){ try{ localStorage.setItem(CFG_KEY,JSON.stringify({sel:[...cfg.sel],game:cfg.game,level:cfg.level,rounds:cfg.rounds,time:cfg.time,tension:cfg.tension})); }catch(e){} }
+function saveCfg(){ try{ localStorage.setItem(CFG_KEY,JSON.stringify({v:2,sel:[...cfg.sel],game:cfg.game,level:cfg.level,rounds:cfg.rounds,time:cfg.time,tension:cfg.tension})); }catch(e){} }
 function renderHero(){
   const h=$('#hero'); h.innerHTML='';
-  for(let i=0;i<6;i++){ const d=document.createElement('div'); d.className='hp'; d.style.animationDelay=(i*.3)+'s'; d.innerHTML=portrait(genPerson()); h.appendChild(d); }
+  const ages=['child','child','adult','adult','old','old'], list=[];
+  ages.forEach(a=>{ list.push(genPerson({g:'m',age:a})); list.push(genPerson({g:'f',age:a})); });   // 6 homes + 6 dones: 2 petits, 2 d'edat mitjana, 2 grans
+  list.forEach((P,i)=>{ const d=document.createElement('div'); d.className='hp'; d.style.animationDelay=(i*.2)+'s'; d.innerHTML=portrait(P); h.appendChild(d); });
 }
 function renderSetup(){
   saveCfg();
@@ -1800,7 +1992,7 @@ $('#bNone').onclick=()=>{ cfg.sel=new Set(); renderSetup(); };
 $('#bReset').onclick=()=>{ if(confirm('Segur que vols esborrar els punts acumulats de tots els jugadors?')){ saveTotals({}); renderSetup(); } };
 function show(id){
   ['setup','game','end','gloss','flash'].forEach(s=>$('#'+s).classList.toggle('hidden',s!==id));
-  $('#hinfo').classList.toggle('hidden',id!=='game'); scrollTo(0,0);
+  $('#hinfo').classList.toggle('hidden',id!=='game'); $('#bQuit').classList.toggle('hidden',id!=='game'); scrollTo(0,0);
   if(id!=='game'){ tenStop(); vStop(); }
   if(id==='setup') renderHero();
 }
@@ -1832,14 +2024,15 @@ const tiles = () => [...document.querySelectorAll('#opts .opt')];
 function paintPrompt(){
   const q=S.q, pr=$('#prompt');
   if(q.type==='build'){ pr.className=''; pr.textContent=`Describe ${q.target.name}!`; return; }
+  if(q.type==='guess'){ pr.className=''; pr.textContent='Who is the secret person?'; return; }
   pr.className='desc'+(S.showText?'':' hid');
-  pr.textContent = S.showText ? (q.type==='wanted' ? q.story.join(' ') : q.sents.join(' ')) : '🎧 Listen carefully to the witness…';
+  pr.textContent = S.showText ? (q.type==='wanted' ? q.story.join(' ') : q.sents.join(' ')) : (q.type==='wanted' ? '🎧 Listen carefully to the witness…' : '🎧 Listen carefully…');
   $('#vText').classList.toggle('on',S.showText);
 }
-$('#vText').onclick=()=>{ if(!S.q||S.q.type==='build') return; S.showText=!S.showText; paintPrompt(); };
+$('#vText').onclick=()=>{ if(!S.q||S.q.type==='build'||S.q.type==='guess') return; S.showText=!S.showText; paintPrompt(); };
 
 function resetCard(){
-  ['#poster','#vbar','#build','#chk','#replay','#fb','#next'].forEach(s=>$(s).classList.add('hidden'));
+  ['#poster','#vbar','#build','#gw','#rb','#rbRes','#chk','#replay','#fb','#next'].forEach(s=>$(s).classList.add('hidden'));
   $('#opts').classList.remove('hidden'); $('#opts').innerHTML=''; $('#opts').className='';
   $('#qa').classList.remove('row'); $('#poster').innerHTML='';
   $('#golden').classList.add('hidden');
@@ -1847,7 +2040,7 @@ function resetCard(){
 function nextTurn(){
   if(S.i>=S.qs.length) return endGame();
   const n=S.players.length, q=S.qs[S.i], k=S.i%n, p=S.players[k];
-  S.q=q; S.k=k; S.p=p; S.live=false; S.wrong=0; S.sel=[];
+  S.q=q; S.k=k; S.p=p; S.live=false; S.wrong=0; S.sel=[]; S.paused=false;
   S.total=qTime(q)*1000;
   clearTimeout(S.jailT); $('#jail').classList.add('hidden');
   document.documentElement.style.setProperty('--pc',p.color);
@@ -1858,16 +2051,18 @@ function nextTurn(){
   $('#tag').textContent=CATS[q.type];
   $('#golden').classList.toggle('hidden',!q.golden);
   resetCard(); vStop(); tenStop();
-  if(q.type==='build') renderBuild(q); else renderWho(q);
+  if(q.type==='build') renderBuild(q); else if(q.type==='guess') renderGuess(q); else if(q.type==='rb') renderRobot(q); else renderWho(q);
   const tm=$('#timer'); tm.classList.remove('warn'); tm.firstElementChild.style.width='100%';
   const ban=$('#banner'); ban.innerHTML=''; const bd=document.createElement('div'); bd.textContent=`${p.emoji} ${p.name}!`; ban.appendChild(bd);
   SFX.turn(p); if(q.golden) setTimeout(SFX.golden,350);
-  setTimeout(()=>{ if(S.q!==q) return; ban.innerHTML='';
+  const go=()=>{ if(S.q!==q) return; ban.innerHTML='';
     tiles().forEach(b=>b.disabled=false); $('#brows').querySelectorAll('button').forEach(b=>b.disabled=false);
     S.live=true; S.t0=performance.now(); S.tick=-1; SFX.go(); runTimer();
-    if(q.type!=='build' && A.voc) vPlay();
+    if(['who4','wanted','rb'].includes(q.type) && A.voc) vPlay();
     if(q.type==='wanted') tenStart(cfg.tension);
-  },1000);
+  };
+  S.go=null;
+  setTimeout(()=>{ if(S.q!==q) return; if(S.paused){ S.go=go; return; } go(); },1000);
 }
 function renderWho(q){
   const wanted = q.type==='wanted';
@@ -1878,7 +2073,7 @@ function renderWho(q){
   if(wanted){ $('#qa').classList.add('row'); const po=$('#poster'); po.innerHTML=posterSVG(q.crime); po.classList.remove('hidden'); }
   paintPrompt();
   $('#sub').textContent = wanted ? (hasVoice() ? `${q.crime.e} Press ▶ to hear the witness. Who goes to jail?` : `${q.crime.e} Read what the witness says. Who goes to jail?`) :'Read or listen, then tap the right person.';
-  const box=$('#opts'); box.className='img'+(q.type==='who8'?' g8':(q.opts.length===5?' n5':q.opts.length>4?' n3':''));
+  const box=$('#opts'); box.className='img'+(q.opts.length===5?' n5':(q.opts.length===3||q.opts.length>5)?' n3':'');
   q.opts.forEach((P,i)=>{
     const b=document.createElement('button'); b.className='opt'; b.disabled=true;
     b.innerHTML=`<span class="k">${i+1}</span><span class="eo">${portrait(P)}</span>`;
@@ -1918,7 +2113,8 @@ function runTimer(){
 }
 function timeUp(){
   if(!S.live) return;
-  if(S.q.type==='build') checkBuild(true); else if(S.q.type==='wanted') pickWanted(-1); else pickWho(-1);
+  const t=S.q.type;
+  if(t==='build') checkBuild(true); else if(t==='rb') checkRobot(true); else if(t==='guess') gwTimeUp(); else if(t==='wanted') pickWanted(-1); else pickWho(-1);
 }
 
 /* ---- puntuació i comentari (comú a tots els jocs) ---- */
@@ -1992,7 +2188,7 @@ function checkBuild(timeout){
   else if(right>0) SFX.reveal();
   setTimeout(()=>say(q.why),full?500:250);
 }
-$('#chk').onclick=()=>{ if(!$('#chk').disabled) checkBuild(false); };
+$('#chk').onclick=()=>{ if($('#chk').disabled) return; if(S.q&&S.q.type==='rb') checkRobot(false); else checkBuild(false); };
 
 /* ---- WANTED ---- */
 function showJail(P,good,cb){
@@ -2052,22 +2248,24 @@ $('#next').onclick=()=>{ SFX.click(); vStop(); S.i++; nextTurn(); };
 addEventListener('keydown',e=>{
   if($('#game').classList.contains('hidden')||!$('#jail').classList.contains('hidden')) return;
   const q=S.q;
-  if(S.live && q && q.type!=='build' && e.key>='1' && e.key<='9'){ const i=+e.key-1; if(i<q.opts.length&&!tiles()[i].disabled){ q.type==='wanted'?pickWanted(i):pickWho(i); } }
-  else if(S.live && q && q.type==='build' && e.key==='Enter'){ e.preventDefault(); if(!$('#chk').disabled) checkBuild(false); }
+  if(S.paused) return;
+  if(S.live && q && (q.type==='who4'||q.type==='wanted') && e.key>='1' && e.key<='9'){ const i=+e.key-1; if(i<q.opts.length&&!tiles()[i].disabled){ q.type==='wanted'?pickWanted(i):pickWho(i); } }
+  else if(S.live && q && q.type==='guess' && e.key>='1' && e.key<='9'){ gwGuess(+e.key-1); }
+  else if(S.live && q && (q.type==='build'||q.type==='rb') && e.key==='Enter'){ e.preventDefault(); if(!$('#chk').disabled) $('#chk').click(); }
   else if(!S.live && !$('#next').classList.contains('hidden') && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); $('#next').click(); }
   else if(!S.live && !$('#replay').classList.contains('hidden') && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); $('#replay').click(); }
 });
 
 /* ============================ final ============================ */
 function endGame(){
-  S.live=false; clearInterval(S.timer); vStop(); tenStop();
+  S.live=false; S.paused=false; clearInterval(S.timer); vStop(); tenStop(); $('#quit').classList.add('hidden');
   const ps=S.players.map((p,k)=>({...p,k})).sort((a,b)=>b.score-a.score);
   let rank=0, prev=null;
   ps.forEach((p,i)=>{ if(p.score!==prev){ rank=i; prev=p.score; } p.rank=rank; });
   const t=loadTotals();
   ps.forEach(p=>{
     const d=t[p.id]||(t[p.id]={points:0,games:0,correct:0,answered:0,wins:0});
-    d.points+=p.score; d.games++; d.correct+=p.right; d.answered+=p.answered; if(p.rank===0&&ps.length>1) d.wins++;
+    d.points+=p.score; if(p.answered) d.games++; d.correct+=p.right; d.answered+=p.answered; if(p.rank===0&&ps.length>1) d.wins++;
   });
   saveTotals(t);
   show('end');
@@ -2084,8 +2282,9 @@ function endGame(){
   rows.forEach(r=>box.appendChild(r));
   $('#endTitle').textContent = ps.length>1 ? `🏆 Guanya ${ps.filter(p=>p.rank===0).map(p=>p.name).join(' i ')}!` : '🏁 Final!';
   const aw=$('#awards'); aw.innerHTML='';
-  const best=(f,cmp)=>ps.reduce((a,b)=>cmp(f(b),f(a))?b:a);
-  if(ps.length>1){
+  const pa=ps.filter(p=>p.answered>0);
+  const best=(f,cmp)=>pa.reduce((a,b)=>cmp(f(b),f(a))?b:a);
+  if(pa.length>1){
     const bs=best(p=>p.best,(a,b)=>a>b); if(bs.best>=2) aw.insertAdjacentHTML('beforeend',`<span>🔥 Ratxa més llarga: ${bs.emoji} ${esc(bs.name)} (${bs.best})</span>`);
     const fs=best(p=>p.right?p.timeSum/p.answered:1e9,(a,b)=>a<b); if(fs.right) aw.insertAdjacentHTML('beforeend',`<span>⚡ Més ràpid: ${fs.emoji} ${esc(fs.name)} (${(fs.timeSum/fs.answered/1000).toFixed(1)} s)</span>`);
     const ac=best(p=>p.right/p.answered,(a,b)=>a>b); aw.insertAdjacentHTML('beforeend',`<span>🎯 Més encertat: ${ac.emoji} ${esc(ac.name)}</span>`);
@@ -2100,6 +2299,33 @@ function endGame(){
 }
 $('#bAgain').onclick=()=>{ SFX.click(); startGame(); };
 $('#bHome').onclick=()=>{ SFX.click(); musicStop(); renderSetup(); show('setup'); };
+
+/* ---- abandonar la partida ---- */
+function openQuit(){
+  if(S.paused||$('#game').classList.contains('hidden')) return;
+  S.paused=true; S.pAt=performance.now(); S.wasLive=S.live;
+  if(S.live){ S.live=false; clearInterval(S.timer); }
+  vStop(); tenStop(); initAudio();
+  $('#quit').classList.remove('hidden');
+}
+function closeQuit(){
+  $('#quit').classList.add('hidden'); if(!S.paused) return; S.paused=false;
+  if(S.wasLive){ S.t0+=performance.now()-S.pAt; S.live=true; S.tick=-1; runTimer(); if(S.q&&S.q.type==='wanted') tenStart(cfg.tension); }
+  if(S.go){ const g=S.go; S.go=null; g(); }
+}
+function leaveGame(){
+  S.paused=false; S.live=false; S.q=null; S.go=null; clearInterval(S.timer); clearTimeout(S.jailT);
+  $('#jail').classList.add('hidden'); $('#quit').classList.add('hidden'); $('#banner').innerHTML='';
+  vStop(); tenStop(); musicStop(); renderSetup(); show('setup');
+}
+$('#bQuit').onclick=()=>{ SFX.click(); openQuit(); };
+$('#qCont').onclick=()=>{ SFX.click(); closeQuit(); };
+$('#qExit').onclick=()=>{ SFX.click(); leaveGame(); };
+$('#qEnd').onclick=()=>{
+  if(!S.players.some(p=>p.answered>0)){ leaveGame(); return; }
+  S.q=null; S.go=null; clearTimeout(S.jailT); $('#jail').classList.add('hidden'); $('#banner').innerHTML=''; endGame();
+};
+$('#quit').addEventListener('click',e=>{ if(e.target===$('#quit')) closeQuit(); });
 $('#bStart').onclick=startGame;
 
 /* ============================ autotest (?selftest) ============================ */
@@ -2120,7 +2346,21 @@ function selftest(){
         chk(!/undefined|null|NaN|\[object/.test(d+w.why),`text rar: ${d}`);
         chk(new Set(w.opts.map(o=>o.name)).size===n,`noms repetits (${n})`);
         chk(w.sents.length>=1,`descripció buida: ${d}`);
+        const solo=w.keys.filter(k=>soloKey(T,w.opts.filter(D=>D!==T),k));   // detalls que per sí sols ja identifiquen la persona
+        if(lv==='easy') chk(solo.length>=1,`easy sense tret únic: ${d}`); else chk(solo.length===0,`${lv}: un detall sol ja la identifica (${solo}): ${d}`);
       });
+      const gg=genGuess(lv);
+      chk(gg.board.length===({easy:6,medium:8,hard:10}[lv])&&gg.board[gg.secret]===gg.target,`tauler guess ${lv}`);
+      chk(new Set(gg.board.map(gwSig)).size===gg.board.length,`tauler amb persones indistingibles ${lv}`);
+      chk(new Set(gg.board.map(P=>P.name)).size===gg.board.length,`noms repetits al tauler ${lv}`);
+      GW_TOK.forEach(tk=>gg.board.forEach(P=>chk(typeof tk.test(P)==='boolean',`pregunta guess sense boolean: ${tk.q}`)));
+      const rb=genRobot(lv);
+      chk(rb.sents.length>=3&&!/undefined|null|NaN/.test(rb.sents.join(' ')),`frase retrat robot: ${rb.sents.join(' ')}`);
+      chk(parses(portrait(rbPerson({},rb.target,rb.lv)))&&parses(portrait(rbPerson(rb.W,rb.target,rb.lv))),`SVG retrat robot ${lv}`);
+      const perfect={}; rb.lv.g.forEach(id=>{ if(rb.W[id]!==null) perfect[id]=rb.W[id]; });
+      chk(rb.given.every(id=>rb.W[id]!==null)&&rb.given.length===Math.min(rb.lv.given,Object.keys(perfect).length-4),`parts donades ${lv}`);
+      chk(Object.keys(perfect).length>=5,`retrat massa petit ${lv}`);
+      RB_GROUPS.filter(g=>rb.lv.g.includes(g.id)).forEach(g=>{ const o=rbOpts(g,rb.lv); const w=rb.W[g.id]; if(w!==null) chk(o.some(x=>x[0]===w),`retrat: valor ${g.id}=${w} no es pot triar a ${lv}`); });
       const b=genBuild(lv);
       b.rows.forEach(rw=>{
         chk(new Set(rw.opts).size===3&&rw.opts.length===3,`fila repetida ${rw.id}: ${rw.opts.join(' | ')}`);
@@ -2128,7 +2368,7 @@ function selftest(){
         chk(!rw.opts.some(o=>/undefined|null|NaN/.test(o)),`fila amb text rar ${rw.opts}`);
       });
       chk(b.rows.length>=3,'menys de 3 files');
-      const wa=genWanted(lv); chk(wa.story.length>=4&&wa.opts.length>=4,'wanted curt');
+      const wa=genWanted(lv); chk(wa.story.length>=4&&wa.opts.length===({easy:3,medium:4,hard:5}[lv]),'wanted curt');
     }
   }
   cfg.level=savedLv;
@@ -2145,6 +2385,8 @@ function selftest(){
   chk(new Set(CRIMES.map(c=>c.title)).size===CRIMES.length,'delictes repetits');
   chk(PLAYERS.length===6&&PLAYERS.every((p,i)=>p.id==='p'+(i+1)&&p.name),'jugadors p1..p6');
   chk(esc('<b>"&')==='&lt;b&gt;&quot;&amp;','esc()');
+  GLOSS.forEach(g=>g.rows.forEach(r=>{ const e=EX[r.en]; chk(Array.isArray(e)&&e.length===3&&e.every(t=>t&&t.length>8),`glossari sense 3 exemples: ${r.en}`); }));
+  chk(EMOJIS.length>=PLAYERS.length&&new Set(EMOJIS).size===EMOJIS.length&&EMOJI_DEFAULTS.every(e=>EMOJIS.includes(e)),'llista d\'emojis');
   out.unshift(`Comprovacions: ${total} · errors: ${bad}\nGLOSS: ${GLOSS.length} grups, ${GLOSS.reduce((a,g)=>a+g.rows.length,0)} paraules\nVeu: ${HAS_TTS?'sí':'no'} · Delictes: ${CRIMES.length}`);
   const pre=document.createElement('pre'); pre.id='st'; pre.textContent=out.join('\n'); document.body.appendChild(pre);
   document.title=bad?'SELFTEST FAIL':'SELFTEST OK';
@@ -2155,30 +2397,54 @@ const rulesEl=$('#rules'), closeRules=()=>rulesEl.classList.add('hidden');
 $('#bRules').onclick=()=>rulesEl.classList.remove('hidden');
 $('#bRulesClose').onclick=closeRules;
 rulesEl.addEventListener('click',e=>{ if(e.target===rulesEl) closeRules(); });
-addEventListener('keydown',e=>{ if(e.key==='Escape'){ closeRules(); closeNames(); } });
+addEventListener('keydown',e=>{ if(e.key==='Escape'){
+  if(!$('#quit').classList.contains('hidden')){ closeQuit(); return; }
+  if(!$('#gcard').classList.contains('hidden')){ closeGCard(); return; }
+  if(!rulesEl.classList.contains('hidden')||!namesEl.classList.contains('hidden')){ closeRules(); closeNames(); return; }
+  if(!$('#game').classList.contains('hidden')&&$('#jail').classList.contains('hidden')) openQuit();
+} });
 
 /* ---- noms dels jugadors (editables, es desen a localStorage) ---- */
 const namesEl=$('#names');
 function closeNames(){ namesEl.classList.add('hidden'); }
+const ED={emo:{},cur:null};   // esborrany dels emojis mentre el modal és obert
+function drawPicker(){
+  const pk=$('#emoPick'); pk.innerHTML='';
+  const cur=PLAYERS.find(p=>p.id===ED.cur);
+  $('#emoHint').textContent = cur ? `Tria l'emoji de ${cur.name===PLAYER_DEFAULTS[PLAYERS.indexOf(cur)]?cur.name:(document.querySelector('#nameRows input[data-id="'+cur.id+'"]').value||cur.name)}:` : 'Toca l\'emoji d\'un jugador per canviar-lo.';
+  EMOJIS.forEach(e=>{
+    const b=document.createElement('button'); b.type='button'; b.textContent=e;
+    const owner=PLAYERS.find(p=>ED.emo[p.id]===e);
+    if(owner&&owner.id===ED.cur) b.className='sel';
+    else if(owner) { b.className='used'; b.title='Ja el fa servir '+owner.name; }
+    b.disabled=!ED.cur||(owner&&owner.id!==ED.cur);
+    b.onclick=()=>{ ED.emo[ED.cur]=e; SFX.click(); document.querySelectorAll('#nameRows .em').forEach(x=>{ x.textContent=ED.emo[x.dataset.id]; }); drawPicker(); };
+    pk.appendChild(b);
+  });
+  document.querySelectorAll('#nameRows .nrow').forEach(r=>r.classList.toggle('cur',r.dataset.id===ED.cur));
+}
 function openNames(){
   const box=$('#nameRows'); box.innerHTML='';
+  ED.emo={}; PLAYERS.forEach(p=>{ ED.emo[p.id]=p.emoji; }); ED.cur=null;
   PLAYERS.forEach((p,i)=>{
-    const r=document.createElement('label'); r.className='nrow'; r.style.setProperty('--c',p.color);
-    const em=document.createElement('span'); em.className='em'; em.textContent=p.emoji;
+    const r=document.createElement('div'); r.className='nrow'; r.dataset.id=p.id; r.style.setProperty('--c',p.color);
+    const em=document.createElement('button'); em.type='button'; em.className='em'; em.dataset.id=p.id; em.textContent=p.emoji; em.title='Canvia l\'emoji'; em.setAttribute('aria-label','Canvia l\'emoji del jugador '+(i+1));
+    em.onclick=()=>{ ED.cur=p.id; SFX.click(); drawPicker(); };
     const inp=document.createElement('input'); inp.type='text'; inp.maxLength=14; inp.dataset.id=p.id; inp.autocomplete='off';
     inp.placeholder=PLAYER_DEFAULTS[i]; inp.value=p.name===PLAYER_DEFAULTS[i]?'':p.name; inp.setAttribute('aria-label','Nom del jugador '+(i+1));
     inp.addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); $('#bNamesSave').click(); } });
     r.appendChild(em); r.appendChild(inp); box.appendChild(r);
   });
+  drawPicker();
   namesEl.classList.remove('hidden');
   const f=box.querySelector('input'); if(f) f.focus();
 }
 $('#bNames').onclick=openNames;
 $('#bNamesSave').onclick=()=>{
   const o={}; $('#nameRows').querySelectorAll('input').forEach(i=>{ o[i.dataset.id]=i.value; });
-  savePlayerNames(o); SFX.click(); closeNames(); renderSetup();
+  savePlayerNames(o,ED.emo); SFX.click(); closeNames(); renderSetup();
 };
-$('#bNamesDef').onclick=()=>{ savePlayerNames({}); SFX.click(); closeNames(); renderSetup(); };
+$('#bNamesDef').onclick=()=>{ savePlayerNames({},Object.fromEntries(PLAYERS.map((p,i)=>[p.id,EMOJI_DEFAULTS[i]]))); SFX.click(); closeNames(); renderSetup(); };
 namesEl.addEventListener('click',e=>{ if(e.target===namesEl) closeNames(); });
 const vf=$('#vFoot'); if(vf) vf.textContent=`Who’s the Suspect? ${VERSION} · © 2026 Robert Potau Nuñez · Tots els drets reservats · `; if(vf) vf.title=`${VERSION} — ${VDATE}`;
 
@@ -2270,6 +2536,79 @@ const GLOSS=[
   {en:'Go to jail!',ca:'A la presó!'}]}
 ];
 
+/* 3 frases d'exemple per paraula (la targeta del glossari dicta la primera i es pot tornar a dictar qualsevol) */
+const EX={
+ 'boy':['The boy is playing football.','This boy has short black hair.','He is a boy in my class.'],
+ 'girl':['The girl is reading a book.','That girl has long curly hair.','She is a girl in my class.'],
+ 'man':['The man is wearing a blue shirt.','This man has a beard.','He is a man with glasses.'],
+ 'woman':['The woman is wearing a red jumper.','That woman has long straight hair.','She is a woman with a scarf.'],
+ 'old man':['The old man has white hair.','This old man is wearing glasses.','He is an old man with a moustache.'],
+ 'old woman':['The old woman has grey hair.','That old woman is wearing a green scarf.','She is an old woman with earrings.'],
+ 'short hair':['He has short hair.','The boy has short black hair.','She has short curly hair.'],
+ 'long hair':['She has long hair.','The girl has long brown hair.','He has long straight hair.'],
+ 'straight hair':['She has straight hair.','The boy has short straight hair.','He has long straight black hair.'],
+ 'curly hair':['He has curly hair.','The girl has long curly hair.','She has short curly red hair.'],
+ 'bald':['The man is bald.','He is bald and he has a beard.','My grandfather is bald.'],
+ 'blonde hair':['She has blonde hair.','The boy has short blonde hair.','The girl has long blonde hair.'],
+ 'red hair':['The girl has red hair.','He has short red hair.','She has long curly red hair.'],
+ 'black hair':['He has black hair.','The woman has long black hair.','She has short straight black hair.'],
+ 'brown hair':['She has brown hair.','The man has short brown hair.','He has curly brown hair.'],
+ 'grey hair':['The old man has grey hair.','She has short grey hair.','He has grey hair and glasses.'],
+ 'white hair':['The old woman has white hair.','He has short white hair.','She has long white hair.'],
+ 'glasses':['He is wearing glasses.','The old woman is wearing glasses.','I cannot read without my glasses.'],
+ 'beard':['He has a beard.','The old man has a long white beard.','The man with the beard is smiling.'],
+ 'moustache':['He has a moustache.','The old man has a grey moustache.','The man with the moustache is angry.'],
+ 'freckles':['She has freckles.','The boy has freckles on his nose.','The girl with freckles is happy.'],
+ 'earrings':['She is wearing earrings.','The woman is wearing blue earrings.','The girl is wearing red earrings.'],
+ 'cap':['He is wearing a cap.','The boy has a red cap.','She is wearing a blue cap and a T-shirt.'],
+ 'woolly hat':['She is wearing a woolly hat.','The boy has a green woolly hat.','It is cold, so he wears a woolly hat.'],
+ 'scarf':['He is wearing a scarf.','The woman has a red scarf.','She is wearing a purple scarf and a jumper.'],
+ 'T-shirt':['He is wearing a blue T-shirt.','The girl has a yellow T-shirt.','I like your green T-shirt.'],
+ 'jumper':['She is wearing a red jumper.','The old man has a grey jumper.','My jumper is warm.'],
+ 'shirt':['He is wearing a white shirt.','The man has a blue shirt.','She is wearing a pink shirt.'],
+ 'hoodie':['The boy is wearing a black hoodie.','She has a purple hoodie.','My hoodie has a big pocket.'],
+ 'red':['He is wearing a red T-shirt.','She has red hair.','The apple is red.'],
+ 'blue':['The girl has a blue cap.','He is wearing a blue shirt.','The sky is blue.'],
+ 'green':['She is wearing a green jumper.','The frog is green.','He has a green scarf.'],
+ 'yellow':['The boy has a yellow hoodie.','The sun is yellow.','She is wearing a yellow T-shirt.'],
+ 'orange':['He is wearing an orange T-shirt.','She has an orange scarf.','I like orange juice.'],
+ 'purple':['She is wearing a purple hoodie.','He has a purple cap.','The purple scarf is warm.'],
+ 'pink':['The girl has a pink jumper.','She is wearing a pink T-shirt.','He has a pink cap.'],
+ 'black':['He has black hair.','The man is wearing a black shirt.','She has a black hoodie.'],
+ 'happy':['The girl is happy.','He is happy because it is his birthday.','She is smiling. She is happy.'],
+ 'sad':['The boy is sad.','She is sad because her friend is ill.','He is crying. He is sad.'],
+ 'angry':['The man is angry.','She is angry with the thief.','He is shouting. He is angry.'],
+ 'surprised':['The girl is surprised.','He is surprised by the big present.','She opens the box and she is surprised.'],
+ 'scared':['The boy is scared.','She is scared of the dark.','He is scared of the big dog.'],
+ 'tired':['The woman is tired.','He is tired after the football match.','She is tired, so she wants to sleep.'],
+ 'bored':['The boy is bored.','She is bored in the lesson.','He is bored. There is nothing to do.'],
+ 'excited':['The girl is excited.','He is excited about the party.','She is excited because it is Friday.'],
+ 'thief':['The thief ate all the biscuits.','Find the thief!','The thief has a red cap.'],
+ 'police officer':['The police officer is looking for the thief.','The police officer asks the witness.','The police officer takes him to jail.'],
+ 'witness':['The witness saw the thief.','The witness describes the thief.','Listen to the witness carefully.'],
+ 'crime':['The crime happened at school.','A funny crime: someone ate the cake!','The police officer is investigating the crime.'],
+ 'jail':['The thief goes to jail.','The thief is in jail.','The innocent man leaves the jail.'],
+ 'innocent':['He is innocent!','The innocent man goes home.','She did not take the cake. She is innocent.'],
+ 'guilty':['The thief is guilty.','He is guilty. He ate the pizza.','She looks guilty.'],
+ 'wanted':['The thief is wanted by the police.','Look at the wanted poster.','He is wanted for taking the ice cream.'],
+ 'Go to jail!':['The police officer says: Go to jail!','You are the thief! Go to jail!','Go to jail, thief!'],
+ 'replay':['Press replay to listen again.','I want to replay the description.','Replay the witness, please.'],
+ 'She has long curly red hair.':['She has long curly red hair.','The woman has long curly red hair.','Her long curly red hair is beautiful.'],
+ 'He has short straight black hair.':['He has short straight black hair.','The boy has short straight black hair.','His short black hair is very neat.'],
+ 'He is bald.':['He is bald.','The old man is bald.','He is bald, but he has a big beard.'],
+ 'She is an old woman.':['She is an old woman.','The old woman is very kind.','She is an old woman with white hair.'],
+ 'He is wearing glasses.':['He is wearing glasses.','The man is wearing round glasses.','He is wearing glasses and a blue shirt.'],
+ 'She is wearing a blue cap and a green T-shirt.':['She is wearing a blue cap and a green T-shirt.','The girl is wearing a red cap and a yellow T-shirt.','He is wearing a black cap and a white shirt.'],
+ 'He has a beard and a moustache.':['He has a beard and a moustache.','The old man has a grey beard and a moustache.','The thief has a beard and a moustache.'],
+ 'She has freckles.':['She has freckles.','The girl has freckles and red hair.','She has freckles on her nose.'],
+ 'He is angry.':['He is angry.','The man is angry with the thief.','He is angry because he is late.'],
+ 'She is tired and bored.':['She is tired and bored.','The girl is tired and bored in class.','He is tired and bored after the long trip.'],
+ 'The thief is a boy with red hair.':['The thief is a boy with red hair.','The thief is a girl with long black hair.','The thief is an old man with a beard.'],
+ 'Somebody stole the cookies!':['Somebody stole the cookies!','Somebody stole my bike!','Somebody stole the birthday cake!'],
+ 'He is innocent!':['He is innocent!','The boy is innocent!','He is innocent. Let him go!'],
+ 'Go to jail!':['The police officer says: Go to jail!','You are the thief! Go to jail!','Go to jail, thief!'],
+};
+
 // HTML visual d'una fila (pictograma, cercle de color o emoji); tag/cls: 'span'+'ge' (glossari) o 'div'+'fe' (flashcard)
 function glVis(r,tag,cls){
   let inner='';
@@ -2300,6 +2639,8 @@ function renderGloss(){
         `<div class="gt"><b>${esc(r.en)}</b><span>${esc(r.ca)}</span>${r.note?`<small>${esc(r.note)}</small>`:''}</div>`+
         `<button class="spk" title="Escolta-ho en anglès" aria-label="Escolta-ho en anglès">🔊</button>`;
       const sb=d.querySelector('.spk'); plainBtn(sb); sb.onclick=()=>sayAlways(r.en);
+      d.querySelectorAll('.ge,.gt').forEach(x=>{ x.classList.add('click'); x.onclick=()=>openGCard(r); });
+      const ge=d.querySelector('.ge'); if(ge) ge.title='Toca per veure-ho gran i escoltar frases d\'exemple';
       box.appendChild(d);
     });
   });
@@ -2307,6 +2648,23 @@ function renderGloss(){
 }
 $('#gSearch').addEventListener('input',e=>{ GL.q=e.target.value; renderGloss(); });
 $('#bGloss').onclick=()=>{ initAudio(); SFX.click(); GL.q=''; $('#gSearch').value=''; renderGloss(); show('gloss'); };
+
+/* ---- targeta gran: foto ×5 i 3 frases d'exemple (es dicta la primera; es pot tornar a dictar qualsevol) ---- */
+function playEx(b,t){ [...$('#gcEx').children].forEach(x=>x.classList.toggle('on',x===b)); sayAlways(t); }
+function openGCard(r){
+  SFX.click();
+  $('#gcVis').innerHTML=glVis(r,'div','gbig'); $('#gcEn').textContent=r.en; $('#gcCa').textContent=r.ca;
+  const box=$('#gcEx'); box.innerHTML='';
+  (EX[r.en]||[]).forEach(t=>{
+    const b=document.createElement('button'); b.className='gex'; b.innerHTML='<span>🔊</span><span>'+esc(t)+'</span>';
+    plainBtn(b); b.onclick=()=>playEx(b,t); box.appendChild(b);
+  });
+  $('#gcard').classList.remove('hidden');
+  if(box.firstChild) playEx(box.firstChild,EX[r.en][0]);
+}
+function closeGCard(){ $('#gcard').classList.add('hidden'); if(window.speechSynthesis) speechSynthesis.cancel(); }
+$('#gcX').onclick=closeGCard; plainBtn($('#gcX'));
+$('#gcard').addEventListener('click',e=>{ if(e.target===$('#gcard')) closeGCard(); });
 
 /* ---- flashcards ---- */
 const FC={deck:'people',dir:'en',pile:[],known:0,total:0,flip:false};
@@ -2361,6 +2719,301 @@ addEventListener('keydown',e=>{
   else if(e.key==='ArrowRight') fcKnow();
   else if(e.key==='ArrowLeft') fcAgain();
 });
+
+/* © 2026 Robert Potau Nuñez — Tots els drets reservats / All rights reserved. Prohibida la còpia, modificació o redistribució sense permís escrit. */
+/* ============================ nous jocs: «Who's who?» (Guess Who) i «Retrat robot» ============================ */
+/* colors «en blanc» (encara no triat) per al retrat que construeix l'alumne; no afecten la generació de persones */
+HAIRC.blank = '#b8bfcc'; COL.blank = '#aeb6c4';
+
+const C8 = ['red','blue','green','yellow','orange','purple','pink','black'];
+const RB_WHO = {boy:{g:'m',age:'child'}, girl:{g:'f',age:'child'}, man:{g:'m',age:'adult'}, woman:{g:'f',age:'adult'}, oldman:{g:'m',age:'old'}, oldwoman:{g:'f',age:'old'}};
+const WHO_EN = {boy:'boy', girl:'girl', man:'man', woman:'woman', oldman:'old man', oldwoman:'old woman'};
+const whoKey = p => (p.g==='m' ? {child:'boy',adult:'man',old:'oldman'} : {child:'girl',adult:'woman',old:'oldwoman'})[p.age];
+const GLOSS_ROW = en => { for(const g of GLOSS){ const r = g.rows.find(x=>x.en===en); if(r) return r; } return null; };
+const visOf = (en,cls) => { const r = GLOSS_ROW(en); return r ? glVis(r,'span',cls||'qi') : ''; };
+const CATS_UI = [['who','👤 Who'],['hair','💇 Hair'],['face','👓 Face'],['hat','🎩 Hat & scarf'],['clothes','👕 Clothes'],['emo','😀 Feeling']];
+
+/* ================================================================== */
+/*                        WHO'S WHO? (Guess Who)                        */
+/* ================================================================== */
+const GW_TOK = [];
+(function(){
+  const add = (cat,en,vis,q,test) => GW_TOK.push({cat,en,vis,q,test});
+  Object.keys(WHO_EN).forEach(k=>add('who',WHO_EN[k],WHO_EN[k],`Is it ${art(WHO_EN[k])}${WHO_EN[k]}?`,p=>whoKey(p)===k));
+  [['short','short hair'],['long','long hair']].forEach(([v,en])=>add('hair',en,en,`Does the person have ${en}?`,p=>p.hairLen===v));
+  add('hair','bald','bald','Is the person bald?',p=>p.hairLen==='bald');
+  [['straight','straight hair'],['curly','curly hair']].forEach(([v,en])=>add('hair',en,en,`Does the person have ${en}?`,p=>p.hairTex===v));
+  ['black','brown','blonde','red','grey','white'].forEach(c=>add('hair',c+' hair',c+' hair',`Does the person have ${c} hair?`,p=>p.hairColor===c));
+  add('face','glasses','glasses','Is the person wearing glasses?',p=>!!p.glasses);
+  add('face','beard','beard','Does the person have a beard?',p=>!!p.beard);
+  add('face','moustache','moustache','Does the person have a moustache?',p=>!!p.moustache);
+  add('face','freckles','freckles','Does the person have freckles?',p=>!!p.freckles);
+  add('face','earrings','earrings','Is the person wearing earrings?',p=>!!p.earrings);
+  add('hat','cap','cap','Is the person wearing a cap?',p=>!!p.hat&&p.hat.t==='cap');
+  add('hat','woolly hat','woolly hat','Is the person wearing a woolly hat?',p=>!!p.hat&&p.hat.t==='beanie');
+  add('hat','scarf','scarf','Is the person wearing a scarf?',p=>!!p.scarf);
+  Object.keys(ITEMS).forEach(k=>add('clothes',ITEMS[k],ITEMS[k],`Is the person wearing ${art(ITEMS[k])}${ITEMS[k]}?`,p=>p.cloth.item===k));
+  C8.forEach(c=>add('clothes',c+' top',c,`Is the top ${c}?`,p=>p.cloth.color===c));
+  EMOS.forEach(e=>add('emo',e,e,`Is the person ${e}?`,p=>p.emo===e));
+})();
+/* dues persones es poden distingir amb alguna pregunta del joc (els colors de gorra/bufanda no es pregunten) */
+const gwSig = p => [p.g,p.age,p.hairLen,p.hairTex,p.hairColor,!!p.glasses,!!p.beard,!!p.moustache,!!p.freckles,!!p.earrings,p.hat?p.hat.t:'-',!!p.scarf,p.cloth.item,p.cloth.color,p.emo].join('|');
+function genGuess(level){
+  const n = {easy:6,medium:8,hard:10}[level];
+  for(let t=0;t<300;t++){
+    const used = new Set(), board = [], seen = new Set(); let g = 0;
+    while(board.length<n && g++<500){
+      const similar = level==='hard' && board.length>=2 && board.length<Math.ceil(n*.7);   // a Hard hi ha grups de persones molt semblants
+      const P = similar ? mutate(pick1(board),1+(chance(.35)?1:0),used) : genPerson({used});
+      const s = gwSig(P); if(seen.has(s)) continue; seen.add(s); board.push(P);
+    }
+    if(board.length<n) continue;
+    const nn = new Set(); board.forEach(p=>{ p.name = uniqueName(p.g,nn); });
+    const secret = rnd(n), T = board[secret];
+    return {board, secret, target:T, why:fullDesc(T), cols:n<=6?3:n<=8?4:5};
+  }
+  throw new Error('no he pogut generar el tauler');
+}
+const gwTok = i => GW_TOK[i];
+function renderGuess(q){
+  S.showText = true;
+  $('#opts').classList.add('hidden'); $('#gw').classList.remove('hidden'); $('#vbar').classList.add('hidden');
+  S.gw = {q, out:new Set(), asked:[], wrong:0, cat:'who', log:[]};
+  paintPrompt();
+  $('#sub').textContent = 'Ask questions in English to find the secret person. Tap a picture only when you are sure!';
+  const bd = $('#gwBoard'); bd.innerHTML = ''; bd.style.setProperty('--cols',q.cols);
+  q.board.forEach((P,i)=>{
+    const b = document.createElement('button'); b.className = 'opt gwp'; b.dataset.i = i;
+    b.innerHTML = `<span class="k">${i+1}</span><span class="eo">${portrait(P)}</span><span class="pname">${esc(P.name)}</span>`;
+    b.onclick = () => gwGuess(i); bd.appendChild(b);
+  });
+  gwDraw();
+}
+function gwDraw(){
+  const g = S.gw, q = g.q;
+  [...$('#gwBoard').children].forEach((b,i)=>{ b.classList.toggle('out',g.out.has(i)); });
+  const left = q.board.length - g.out.size;
+  $('#gwLeft').textContent = left===1 ? '☝️ Only one person left!' : `${left} people left`;
+  $('#gwLeft').classList.toggle('one',left===1);
+  const tabs = $('#gwTabs'); tabs.innerHTML = '';
+  CATS_UI.forEach(([id,name])=>{ const b = document.createElement('button'); b.textContent = name; if(id===g.cat) b.className = 'on';
+    b.onclick = () => { SFX.click(); g.cat = id; gwDraw(); }; plainBtn(b); tabs.appendChild(b); });
+  const qs = $('#gwQs'); qs.innerHTML = '';
+  GW_TOK.forEach((t,i)=>{
+    if(t.cat!==g.cat) return;
+    const a = g.asked.find(x=>x.i===i);
+    const b = document.createElement('button'); b.className = 'gq'+(a?(a.ans?' yes':' no'):'');
+    b.innerHTML = `${visOf(t.vis,'qi')}<span>${esc(t.en)}</span>${a?`<em>${a.ans?'✔':'✘'}</em>`:''}`;
+    b.title = t.q; if(a) b.disabled = true; b.onclick = () => gwAsk(i); plainBtn(b); qs.appendChild(b);
+  });
+  const lg = $('#gwLog'); lg.innerHTML = g.log.map(l=>`<div class="${l.c}">${l.h}</div>`).join(''); lg.scrollTop = lg.scrollHeight;
+}
+function gwAsk(i){
+  const g = S.gw; if(!S.live||!g||g.asked.some(a=>a.i===i)) return;
+  initAudio(); const t = GW_TOK[i], ans = t.test(g.q.target);
+  g.asked.push({i,ans});
+  g.q.board.forEach((P,j)=>{ if(t.test(P)!==ans) g.out.add(j); });
+  g.log.push({c:ans?'yes':'no', h:`❓ ${esc(t.q)} <b>${ans?'✔ Yes!':'✘ No!'}</b>`});
+  SFX.click(); say(`${t.q} ${ans?'Yes!':'No!'}`);
+  gwDraw();
+}
+function gwFinishReveal(sel){
+  const g = S.gw, q = g.q;
+  [...$('#gwBoard').children].forEach((b,i)=>{ b.disabled = true; b.classList.remove('out');
+    b.classList.add(i===q.secret?'ok':(i===sel?'bad':'dim')); });
+}
+function gwGuess(j){
+  const g = S.gw; if(!S.live||!g||g.out.has(j)) return;
+  const q = g.q, P = q.board[j]; initAudio();
+  if(j===q.secret){
+    S.live = false; clearInterval(S.timer); S.elapsed = Math.min(performance.now()-S.t0,S.total);
+    gwFinishReveal(j);
+    const w = g.wrong;
+    finish({full:w===0, frac:[1,.5,.25][Math.min(w,2)], timeout:false,
+      head: w===0 ? `✅ <b>Brilliant, ${esc(S.p.name)}!</b> It's ${P.name}!` : `👍 <b>You found ${P.g==='m'?'him':'her'}, ${esc(S.p.name)}!</b> It's ${P.name}.`,
+      why: `${P.name}: ${q.why} (${g.asked.length} questions)`});
+    const r = $('#gwBoard').children[j].getBoundingClientRect(); confetti(r.left+r.width/2,r.top+r.height/2,S.p.color,60+S.p.streak*10,1.2);
+    setTimeout(()=>say(`Yes! It is ${P.name}!`),400);
+  } else {
+    g.wrong++; g.out.add(j);
+    g.log.push({c:'no', h:`🤔 Is it ${esc(P.name)}? <b>✘ No, it isn't!</b>`});
+    SFX.wrong(); say(`No, it isn't ${P.name}.`);
+    if(g.wrong>=3){
+      S.live = false; clearInterval(S.timer); S.elapsed = Math.min(performance.now()-S.t0,S.total);
+      gwFinishReveal(-1);
+      finish({full:false,frac:0,timeout:false,head:`❌ <b>Too many guesses!</b> It was <b>${q.target.name}</b>.`,why:`${q.target.name}: ${q.why}`,sound:false});
+    }
+    gwDraw();
+  }
+}
+function gwTimeUp(){
+  const g = S.gw, q = g.q; S.live = false; clearInterval(S.timer); S.elapsed = S.total;
+  gwFinishReveal(-1);
+  finish({full:false,frac:0,timeout:true,head:`⏰ <b>Time's up!</b> It was <b>${q.target.name}</b>.`,why:`${q.target.name}: ${q.why}`});
+}
+
+/* ================================================================== */
+/*                            RETRAT ROBOT                              */
+/* ================================================================== */
+/* grups de paraules (cada grup = un «tros» del retrat). o: [valor, paraula del glossari] */
+const RB_GROUPS = [
+  {id:'who',cat:'who',lab:'Who is it?',o:Object.keys(WHO_EN).map(k=>[k,WHO_EN[k]])},
+  {id:'hairLen',cat:'hair',lab:'Hair length',o:[['short','short hair'],['long','long hair'],['bald','bald']]},
+  {id:'hairTex',cat:'hair',lab:'Hair type',o:[['straight','straight hair'],['curly','curly hair']]},
+  {id:'hairColor',cat:'hair',lab:'Hair colour',o:['black','brown','blonde','red','grey','white'].map(c=>[c,c+' hair'])},
+  {id:'glasses',cat:'face',lab:'Face & extras',o:[[true,'glasses']]},
+  {id:'beard',cat:'face',lab:'Face & extras',o:[[true,'beard']]},
+  {id:'moustache',cat:'face',lab:'Face & extras',o:[[true,'moustache']]},
+  {id:'freckles',cat:'face',lab:'Face & extras',o:[[true,'freckles']]},
+  {id:'earrings',cat:'face',lab:'Face & extras',o:[[true,'earrings']]},
+  {id:'hatT',cat:'hat',lab:'Hat',o:[['cap','cap'],['beanie','woolly hat']]},
+  {id:'hatC',cat:'hat',lab:'Colour of the hat',o:C8.map(c=>[c,c])},
+  {id:'scarf',cat:'hat',lab:'Colour of the scarf',o:C8.map(c=>[c,c])},
+  {id:'clothItem',cat:'clothes',lab:'Clothes',o:Object.keys(ITEMS).map(k=>[k,ITEMS[k]])},
+  {id:'clothColor',cat:'clothes',lab:'Colour of the clothes',o:C8.map(c=>[c,c])},
+  {id:'emo',cat:'emo',lab:'Feeling',o:EMOS.map(e=>[e,e])},
+];
+const RB_KEY = {who:'age',hairLen:'hairLen',hairTex:'hairTex',hairColor:'hairColor',glasses:'glasses',beard:'beard',moustache:'moustache',freckles:'freckles',earrings:'earrings',hatT:'hat',hatC:'hat',scarf:'scarf',clothItem:'cloth',clothColor:'cloth',emo:'emo'};
+const RB_EASY = ['who','hairLen','hairColor','glasses','beard','clothItem','clothColor','emo'];
+const RB_MED = [...RB_EASY,'hairTex','moustache','freckles','earrings'];
+/* nivell: vocabulari (grups i colors/sentiments disponibles) i quants trossos ja venen fets */
+const RB_LV = {
+  easy:  {g:RB_EASY, cols:['red','blue','green','yellow','black'], emos:['happy','sad','angry','surprised'], given:3},
+  medium:{g:RB_MED,  cols:C8, emos:EMOS, given:1},
+  hard:  {g:RB_GROUPS.map(g=>g.id), cols:C8, emos:EMOS, given:0},
+};
+const RB_COLG = ['hatC','scarf','clothColor'];
+function rbOpts(g,lv){
+  if(RB_COLG.includes(g.id)) return g.o.filter(o=>lv.cols.includes(o[0]));
+  if(g.id==='emo') return g.o.filter(o=>lv.emos.includes(o[0]));
+  return g.o;
+}
+/* valor correcte de cada tros (null = no s'ha de posar) */
+function rbWant(T){
+  const vis = ['short','long'].includes(T.hairLen);
+  return {
+    who:whoKey(T), hairLen:T.hairLen==='hidden'?null:T.hairLen, hairTex:vis?T.hairTex:null, hairColor:vis?T.hairColor:null,
+    glasses:T.glasses?true:null, beard:T.beard?true:null, moustache:T.moustache?true:null, freckles:T.freckles?true:null, earrings:T.earrings?true:null,
+    hatT:T.hat?T.hat.t:null, hatC:T.hat?T.hat.c:null, scarf:T.scarf||null,
+    clothItem:T.cloth.item, clothColor:T.cloth.color, emo:T.emo,
+  };
+}
+function genRobot(level){
+  const lv = RB_LV[level], keys = new Set(lv.g.map(id=>RB_KEY[id]));
+  for(let t=0;t<300;t++){
+    const used = new Set(), T = genPerson({used});
+    if(!lv.g.includes('hatT')) T.hat = null;
+    if(!lv.g.includes('scarf')) T.scarf = null;
+    if(!lv.g.includes('freckles')) T.freckles = false;
+    if(!lv.g.includes('earrings')) T.earrings = false;
+    if(!lv.g.includes('moustache')) T.moustache = false;
+    if(!lv.cols.includes(T.cloth.color)) T.cloth.color = pick1(lv.cols);
+    if(!lv.emos.includes(T.emo)) T.emo = pick1(lv.emos);
+    if(level==='hard'){
+      if(!T.hat && chance(.3)) T.hat = {t:pick1(['cap','beanie']),c:pick1(C8)};
+      if(!T.scarf && chance(.25)) T.scarf = pick1(C8);
+    }
+    fix(T);
+    const W = rbWant(T), slots = lv.g.filter(id=>W[id]!==null);
+    if(slots.length<5) continue;
+    const nGiven = Math.min(lv.given, slots.length-4);
+    const given = pick(slots,nGiven);
+    const sents = describe(T, KEYS.filter(k=>keys.has(k)&&mention(T,k)));
+    return {target:T, lv, W, given, sents, why:fullDesc(T)};
+  }
+  throw new Error('no he pogut generar el retrat robot');
+}
+/* persona SVG a partir del que ha triat l'alumne (el que falta es veu «en blanc»; el que no és al vocabulari es copia de la solució) */
+function rbPerson(R,T,lv){
+  const W = rbWant(T), v = id => lv.g.includes(id) ? (R[id]==null||R[id]===false ? null : R[id]) : W[id];
+  const w = RB_WHO[v('who')||'man'];
+  const hl = v('hairLen'), hc = v('hairColor'), ht = v('hairTex');
+  const hairLen = hl || ((hc||ht) ? 'short' : 'bald');
+  const hat = (v('hatT')||v('hatC')) ? {t:v('hatT')||'cap', c:v('hatC')||'blank'} : null;
+  return {g:w.g, age:w.age, skin:T.skin, fr:T.fr, name:'', glasses:!!v('glasses'), beard:!!v('beard'), moustache:!!v('moustache'),
+    freckles:!!v('freckles'), earrings:!!v('earrings'), hat, scarf:v('scarf')||null,
+    hairLen:hat?'hidden':hairLen, hairTex:ht||'straight', hairColor:hc||'blank', fcol:hc||T.fcol,
+    cloth:{item:v('clothItem')||'tshirt', color:v('clothColor')||'blank'}, emo:v('emo')||'happy'};
+}
+function rbLabel(id,val){
+  const g = RB_GROUPS.find(x=>x.id===id), o = g.o.find(x=>x[0]===val);
+  const t = o ? o[1] : String(val);
+  return g.o.length===1 ? t : (g.cat==='emo'||id==='clothItem'||id==='who'||id==='hairLen'||id==='hairTex'||id==='hatT' ? t : `${g.lab.replace('Colour of the ','')}: ${t}`);
+}
+function renderRobot(q){
+  S.showText = true;
+  $('#opts').classList.add('hidden'); $('#rb').classList.remove('hidden');
+  $('#vbar').classList.remove('hidden'); $('#vMus').classList.add('hidden');
+  vSet(q.sents); paintPrompt();
+  $('#sub').textContent = 'Read or listen, then click the words to build the portrait. Press ✔ Comprova when it is ready.';
+  S.rb = {q, R:{}, locked:new Set(q.given), cat:CATS_UI.find(c=>RB_GROUPS.some(g=>g.cat===c[0]&&q.lv.g.includes(g.id)))[0]};
+  q.given.forEach(id=>{ S.rb.R[id] = q.W[id]; });
+  const c = $('#chk'); c.classList.remove('hidden'); c.disabled = false;
+  rbDraw();
+}
+function rbDraw(){
+  const r = S.rb, q = r.q, lv = q.lv;
+  $('#rbPort').innerHTML = portrait(rbPerson(r.R,q.target,lv));
+  const cats = CATS_UI.filter(c=>RB_GROUPS.some(g=>g.cat===c[0]&&lv.g.includes(g.id)));
+  if(!cats.some(c=>c[0]===r.cat)) r.cat = cats[0][0];
+  const tabs = $('#rbTabs'); tabs.innerHTML = '';
+  cats.forEach(([id,name])=>{
+    const n = RB_GROUPS.filter(g=>g.cat===id&&lv.g.includes(g.id)&&r.R[g.id]!=null&&r.R[g.id]!==false).length;
+    const b = document.createElement('button'); b.textContent = name+(n?` · ${n}`:''); if(id===r.cat) b.className = 'on';
+    b.onclick = () => { SFX.click(); r.cat = id; rbDraw(); }; plainBtn(b); tabs.appendChild(b);
+  });
+  const box = $('#rbGroups'); box.innerHTML = ''; let lastLab = null, wrap = null;
+  RB_GROUPS.filter(g=>g.cat===r.cat&&lv.g.includes(g.id)).forEach(g=>{
+    if(g.lab!==lastLab){
+      const d = document.createElement('div'); d.className = 'rbg'; d.innerHTML = `<h5>${esc(g.lab)}</h5><div class="rbo"></div>`; box.appendChild(d);
+      wrap = d.querySelector('.rbo'); lastLab = g.lab;
+    }
+    const lock = r.locked.has(g.id);
+    rbOpts(g,lv).forEach(([val,en])=>{
+      const on = r.R[g.id]===val;
+      const b = document.createElement('button'); b.className = 'rbb'+(on?' on':'')+(lock?' lock':'');
+      b.innerHTML = `${visOf(en,'qi')}<span>${esc(en)}</span>${on&&lock?'<em>🔒</em>':''}`;
+      b.onclick = () => {
+        if(!S.live||lock) return; initAudio(); SFX.click();
+        if(r.R[g.id]===val) delete r.R[g.id]; else r.R[g.id] = val;
+        rbDraw();
+      };
+      plainBtn(b); wrap.appendChild(b);
+    });
+  });
+}
+function checkRobot(timeout){
+  if(!S.live) return; S.live = false; clearInterval(S.timer); vStop();
+  const r = S.rb, q = r.q, T = q.target, lv = q.lv, W = q.W;
+  S.elapsed = Math.min(performance.now()-S.t0,S.total);
+  const rows = []; let req = 0, right = 0, extra = 0;
+  lv.g.forEach(id=>{
+    const want = W[id], got = (r.R[id]==null||r.R[id]===false) ? null : r.R[id], given = r.locked.has(id);
+    if(want!==null){
+      const ok = got===want; if(!given){ req++; if(ok) right++; }
+      rows.push({id,want,got,ok,given});
+    } else if(got!==null){ extra++; rows.push({id,want:null,got,ok:false,extra:true}); }
+  });
+  const full = right===req && extra===0;
+  const frac = Math.max(0,right-extra)/req;
+  // retrat fet (esquerra) i correcte (dreta) amb els errors
+  const left = rows.map(x=>{
+    if(x.given) return `<li class="g">🔒 ${esc(rbLabel(x.id,x.want))}</li>`;
+    if(x.extra) return `<li class="x">✘ ${esc(rbLabel(x.id,x.got))} <small>(not needed)</small></li>`;
+    return x.ok ? `<li class="o">✔ ${esc(rbLabel(x.id,x.want))}</li>` : (x.got===null ? `<li class="x">✘ <small>${esc(RB_GROUPS.find(g=>g.id===x.id).lab.toLowerCase())}?</small></li>` : `<li class="x">✘ ${esc(rbLabel(x.id,x.got))}</li>`);
+  }).join('');
+  const errs = rows.filter(x=>!x.ok&&!x.given);
+  const right_ = errs.length ? errs.map(x=>x.extra ? `<li class="x">✘ no ${esc(rbLabel(x.id,x.got))}</li>` : `<li class="o">✔ ${esc(rbLabel(x.id,x.want))}</li>`).join('') : '<li class="o">🎉 No mistakes!</li>';
+  $('#rbRes').innerHTML = `<div class="rbcol"><h4>🖼️ Your portrait</h4><div class="rbp">${portrait(rbPerson(r.R,T,lv))}</div><ul class="rbl">${left}</ul></div>
+    <div class="rbcol"><h4>✅ The correct one</h4><div class="rbp">${portrait(T)}</div><ul class="rbl">${errs.length?'<li class="h">Mistakes to fix:</li>':''}${right_}</ul></div>`;
+  $('#rb').classList.add('hidden'); $('#rbRes').classList.remove('hidden');
+  finish({full,frac,timeout:timeout===true,
+    head: full ? `✅ <b>Perfect, ${esc(S.p.name)}!</b> ${req}/${req}` : `${timeout===true?'⏰ ':''}<b>${right}/${req} parts correct${extra?` · ${extra} extra`:''}.</b>`,
+    why: `${T.name}: ${q.why}`, sound: right===0});
+  if(full){ const b = $('#rbRes').getBoundingClientRect(); confetti(b.left+b.width/2,b.top+b.height/3,S.p.color,70+S.p.streak*10,1.3); }
+  else if(right>0) SFX.reveal();
+  setTimeout(()=>say(q.why),full?500:250);
+}
 
 /* © 2026 Robert Potau Nuñez — Tots els drets reservats / All rights reserved. Prohibida la còpia, modificació o redistribució sense permís escrit. */
 /* ============================ pantalla completa i regles ============================ */
