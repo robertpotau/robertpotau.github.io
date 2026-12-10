@@ -473,10 +473,11 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
 /* portada responsive: ocupa tot l'ample i es reparteix en 3 columnes perquè càpiga sense fer scroll */
 #setup{max-width:min(1800px,100%)}
 @media (min-width:1150px) and (min-aspect-ratio:3/2){
-  #sgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,1fr);align-items:start}
+  #sgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,.95fr);align-items:start}
   #pPl{grid-column:1;grid-row:1}#pCfg{grid-column:2;grid-row:1}#pTot{grid-column:3;grid-row:1}
   .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}
-  .chip{font-size:clamp(.95rem,2.5vh,1.2rem);padding:.25rem .7rem}
+  .chip{font-size:clamp(.8rem,min(2.5vh,1.25vw),1.2rem);padding:.25rem .5rem;gap:.3rem;white-space:nowrap}
+  .panel{padding:.5rem .8rem}
   .seg button{font-size:clamp(.8rem,2.1vh,1rem);padding:.25rem .65rem}
   .cfg{gap:.3rem}
   .totals{grid-template-columns:repeat(2,minmax(0,1fr))}
