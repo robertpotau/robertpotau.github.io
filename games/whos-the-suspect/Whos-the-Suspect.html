@@ -592,6 +592,21 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
   .gi .ge{min-width:5.4rem;height:5.4rem}.gi .ge img{width:5rem;height:5rem}
 }
 
+/* v1.1.1: confirmar l'intent a Who's who?, avís i neteja al Retrat robot */
+#gwBoard .opt.pick{border-color:var(--gold);box-shadow:0 0 16px var(--gold);transform:scale(1.03)}
+#gwConfirm{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;background:rgba(251,191,36,.16);border:2px solid var(--gold);border-radius:.8rem;padding:.3rem .6rem;font-size:clamp(.9rem,2.5vh,1.15rem)}
+#gwConfirm span{flex:1 1 auto}
+#gwConfirm button{padding:.3rem .8rem;border-radius:999px;font-weight:800}
+#gwConfirm .cy{background:#16a34a}#gwConfirm .cn{background:#b91c1c}
+#sub.warnmsg{color:var(--gold);opacity:1;font-weight:800}
+#rbTabs button.need{box-shadow:inset 0 0 0 2px var(--gold)}
+#rbTabs button.clr{margin-left:auto;background:rgba(255,255,255,.06);opacity:.85}
+@media (min-width:1000px){
+  #rb{grid-template-columns:minmax(10rem,30%) 1fr}
+  .rbb{font-size:clamp(.9rem,2.7vh,1.3rem)}
+  .rbb .qi{width:clamp(1.9rem,4.2vh,2.8rem);height:clamp(1.9rem,4.2vh,2.8rem)}
+}
+
 /* © 2026 Robert Potau Nuñez — Tots els drets reservats / All rights reserved. Prohibida la còpia, modificació o redistribució sense permís escrit. */
 /* glossari i flashcards: pictogrames i cercles de color */
 .gi .ge img{width:6.6rem;height:6.6rem;object-fit:contain;display:block}
@@ -678,8 +693,8 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
       <li><b>Ratxa 🔥</b>: 2 encerts seguits +2, 3 seguits +4, 4 o més +6.</li>
       <li>Les <b>preguntes daurades ⭐</b> valen el <b>doble</b>.</li>
       <li><b>🔍 Who is it?</b>: llegeix o escolta la descripció i toca la persona correcta. A <b>Easy</b> (3 persones) hi ha un detall que només té ella; a <b>Medium</b> (4) i <b>Hard</b> (5) cal combinar diversos detalls.</li>
-      <li><b>🕵️ Who's who?</b> (Guess Who): hi ha una persona secreta. Fes <b>preguntes en anglès</b> amb els botons (Is it a woman? Is the person wearing glasses?) i es van descartant les persones. Quan ho sàpigues, toca la foto: amb 3 errors es perd. Menys errors = més punts.</li>
-      <li><b>🧩 Retrat robot</b>: llegeix o escolta la frase i fes clic a les paraules (old woman, jumper, angry…) per construir el retrat. En comprovar-lo veuràs el teu retrat i el correcte amb els errors. Cada tros ben posat suma punts; si poses un detall que no hi és, en resta. A Easy hi ha menys paraules i part del retrat ja ve fet.</li>
+      <li><b>🕵️ Who's who?</b> (Guess Who): hi ha una persona secreta. Fes <b>preguntes en anglès</b> amb els botons (Is it a woman? Is the person wearing glasses?) i es van descartant les persones. Quan ho sàpigues, toca la foto i després <b>confirma-ho</b> (un segon toc o ✔): amb 3 errors es perd. Menys errors = més punts, i si l'encertes amb poques preguntes hi ha <b>bonus</b> (fins a +4).</li>
+      <li><b>🧩 Retrat robot</b>: llegeix o escolta la frase i fes clic a les paraules (old woman, jumper, angry…) per construir el retrat. En comprovar-lo veuràs el teu retrat i el correcte amb els errors. Cada tros ben posat suma punts; si poses un detall que no hi és, en resta. Abans de comprovar, el joc t'avisa si encara et falta alguna part (🗑️ Neteja buida el retrat). A Hard la frase només s'escolta (👁 Text la mostra). A Easy hi ha menys paraules i part del retrat ja ve fet.</li>
       <li><b>✏️ Describe</b>: mira la persona i tria la frase correcta a cada fila. Cada fila ben feta suma punts; si les encertes totes, bonus de rapidesa i ratxa.</li>
       <li><b>🚔 WANTED</b>: un testimoni descriu el lladre amb la veu (▶ pausa ⏹ i velocitat). Toca qui va a la presó! Si t'equivoques, un innocent entra a la presó, el deixem anar i pots <b>repetir</b> la descripció per trobar el lladre (cada error resta punts).</li>
       <li>El temps és més llarg als jocs de descriure i a WANTED. Es pot respondre amb el ratolí, tàctil o amb les tecles <b>1-8</b> (Enter = comprovar).</li>
@@ -712,6 +727,7 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
       <div id="gwBoard"></div>
       <div id="gwSide">
         <div id="gwLeft"></div>
+        <div id="gwConfirm" class="hidden"></div>
         <div class="tabs" id="gwTabs"></div>
         <div id="gwQs"></div>
         <div id="gwLog"></div>
@@ -1935,7 +1951,7 @@ function loadTotals(){ try{ return JSON.parse(localStorage.getItem(KEY))||{}; }c
 function saveTotals(t){ try{ localStorage.setItem(KEY,JSON.stringify(t)); }catch(e){} }
 
 /* ============================ pantalla inicial ============================ */
-const VERSION='v1.1.0', VDATE='2026-12-10';
+const VERSION='v1.1.1', VDATE='2026-12-10';
 const CFG_KEY='whos-the-suspect-config-v1';
 const cfg={sel:new Set(['p1','p2','p3','p4']),game:'mix',level:'medium',rounds:6,time:30,tension:'clock'};
 try{
@@ -2030,13 +2046,13 @@ function paintPrompt(){
   pr.textContent = S.showText ? (q.type==='wanted' ? q.story.join(' ') : q.sents.join(' ')) : (q.type==='wanted' ? '🎧 Listen carefully to the witness…' : '🎧 Listen carefully…');
   $('#vText').classList.toggle('on',S.showText);
 }
-$('#vText').onclick=()=>{ if(!S.q||S.q.type==='build'||S.q.type==='guess') return; S.showText=!S.showText; paintPrompt(); };
+$('#vText').onclick=()=>{ if(!S.q||S.q.type==='build'||S.q.type==='guess') return; S.showText=!S.showText; paintPrompt(); if(S.q.type==='rb'&&S.rb) rbDraw(); };
 
 function resetCard(){
   ['#poster','#vbar','#build','#gw','#rb','#rbRes','#chk','#replay','#fb','#next'].forEach(s=>$(s).classList.add('hidden'));
   $('#opts').classList.remove('hidden'); $('#opts').innerHTML=''; $('#opts').className='';
   $('#qa').classList.remove('row'); $('#poster').innerHTML='';
-  $('#golden').classList.add('hidden');
+  $('#golden').classList.add('hidden'); $('#sub').classList.remove('warnmsg');
 }
 function nextTurn(){
   if(S.i>=S.qs.length) return endGame();
@@ -2119,14 +2135,14 @@ function timeUp(){
 }
 
 /* ---- puntuació i comentari (comú a tots els jocs) ---- */
-function finish({full,frac,timeout,head,why,sound}){
+function finish({full,frac,timeout,head,why,sound,bonus}){
   const q=S.q, p=S.p, k=S.k, el=S.elapsed;
   p.answered++; p.timeSum+=el; p.shown++;
   let pts=0, parts=[];
   if(full){
     p.right++; p.streak++; p.best=Math.max(p.best,p.streak);
     const speed=Math.floor(5*(1-el/S.total)), st=Math.min(p.streak-1,3)*2;
-    pts=10+speed+st; parts.push('10 base'); if(speed) parts.push(speed+' ràpid'); if(st) parts.push(st+' ratxa 🔥');
+    pts=10+speed+st+(bonus||0); parts.push('10 base'); if(speed) parts.push(speed+' ràpid'); if(st) parts.push(st+' ratxa 🔥'); if(bonus) parts.push(bonus+' poques preguntes');
     if(q.golden){ pts*=2; parts.push('×2 ⭐'); }
   } else {
     p.streak=0;
@@ -2189,7 +2205,7 @@ function checkBuild(timeout){
   else if(right>0) SFX.reveal();
   setTimeout(()=>say(q.why),full?500:250);
 }
-$('#chk').onclick=()=>{ if($('#chk').disabled) return; if(S.q&&S.q.type==='rb') checkRobot(false); else checkBuild(false); };
+$('#chk').onclick=()=>{ if($('#chk').disabled) return; if(S.q&&S.q.type==='rb') rbTryCheck(); else checkBuild(false); };
 
 /* ---- WANTED ---- */
 function showJail(P,good,cb){
@@ -2251,7 +2267,8 @@ addEventListener('keydown',e=>{
   const q=S.q;
   if(S.paused) return;
   if(S.live && q && (q.type==='who4'||q.type==='wanted') && e.key>='1' && e.key<='9'){ const i=+e.key-1; if(i<q.opts.length&&!tiles()[i].disabled){ q.type==='wanted'?pickWanted(i):pickWho(i); } }
-  else if(S.live && q && q.type==='guess' && e.key>='1' && e.key<='9'){ gwGuess(+e.key-1); }
+  else if(S.live && q && q.type==='guess' && e.key>='1' && e.key<='9'){ if(+e.key-1<q.board.length) gwGuess(+e.key-1); }
+  else if(S.live && q && q.type==='guess' && e.key==='Enter' && S.gw.pending!=null){ e.preventDefault(); gwConfirm(true); }
   else if(S.live && q && (q.type==='build'||q.type==='rb') && e.key==='Enter'){ e.preventDefault(); if(!$('#chk').disabled) $('#chk').click(); }
   else if(!S.live && !$('#next').classList.contains('hidden') && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); $('#next').click(); }
   else if(!S.live && !$('#replay').classList.contains('hidden') && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); $('#replay').click(); }
@@ -2355,12 +2372,15 @@ function selftest(){
       chk(new Set(gg.board.map(gwSig)).size===gg.board.length,`tauler amb persones indistingibles ${lv}`);
       chk(new Set(gg.board.map(P=>P.name)).size===gg.board.length,`noms repetits al tauler ${lv}`);
       GW_TOK.forEach(tk=>gg.board.forEach(P=>chk(typeof tk.test(P)==='boolean',`pregunta guess sense boolean: ${tk.q}`)));
+      chk(gwBonus(0)===0&&gwBonus(1)===4&&gwBonus(3)===2&&gwBonus(4)===1&&gwBonus(9)===0,'bonus de preguntes');
       const rb=genRobot(lv);
       chk(rb.sents.length>=3&&!/undefined|null|NaN/.test(rb.sents.join(' ')),`frase retrat robot: ${rb.sents.join(' ')}`);
       chk(parses(portrait(rbPerson({},rb.target,rb.lv)))&&parses(portrait(rbPerson(rb.W,rb.target,rb.lv))),`SVG retrat robot ${lv}`);
       const perfect={}; rb.lv.g.forEach(id=>{ if(rb.W[id]!==null) perfect[id]=rb.W[id]; });
       chk(rb.given.every(id=>rb.W[id]!==null)&&rb.given.length===Math.min(rb.lv.given,Object.keys(perfect).length-4),`parts donades ${lv}`);
       chk(Object.keys(perfect).length>=5,`retrat massa petit ${lv}`);
+      chk(rbMissing({q:rb,R:{},locked:new Set(rb.given)}).length===Object.keys(perfect).length-rb.given.length,`parts que falten ${lv}`);
+      chk(rbMissing({q:rb,R:perfect,locked:new Set(rb.given)}).length===0,`falten parts amb el retrat perfecte ${lv}`);
       RB_GROUPS.filter(g=>rb.lv.g.includes(g.id)).forEach(g=>{ const o=rbOpts(g,rb.lv); const w=rb.W[g.id]; if(w!==null) chk(o.some(x=>x[0]===w),`retrat: valor ${g.id}=${w} no es pot triar a ${lv}`); });
       const b=genBuild(lv);
       b.rows.forEach(rw=>{
@@ -2779,9 +2799,10 @@ const gwTok = i => GW_TOK[i];
 function renderGuess(q){
   S.showText = true;
   $('#opts').classList.add('hidden'); $('#gw').classList.remove('hidden'); $('#vbar').classList.add('hidden');
-  S.gw = {q, out:new Set(), asked:[], wrong:0, cat:'who', log:[]};
+  S.gw = {q, out:new Set(), asked:[], wrong:0, cat:'who', log:[], pending:null};
   paintPrompt();
-  $('#sub').textContent = 'Ask questions in English to find the secret person. Tap a picture only when you are sure!';
+  $('#sub').textContent = 'Ask questions in English to find the secret person. When you are sure, tap a picture and confirm.';
+  $('#gwConfirm').classList.add('hidden');
   const bd = $('#gwBoard'); bd.innerHTML = ''; bd.style.setProperty('--cols',q.cols);
   q.board.forEach((P,i)=>{
     const b = document.createElement('button'); b.className = 'opt gwp'; b.dataset.i = i;
@@ -2792,7 +2813,15 @@ function renderGuess(q){
 }
 function gwDraw(){
   const g = S.gw, q = g.q;
-  [...$('#gwBoard').children].forEach((b,i)=>{ b.classList.toggle('out',g.out.has(i)); });
+  [...$('#gwBoard').children].forEach((b,i)=>{ b.classList.toggle('out',g.out.has(i)); b.classList.toggle('pick',g.pending===i); });
+  const cf=$('#gwConfirm');
+  if(g.pending==null) cf.classList.add('hidden');
+  else {
+    cf.innerHTML=`<span>Is it <b>${esc(q.board[g.pending].name)}</b>?</span><button class="cy" id="gwYes">✔ Yes, I'm sure</button><button class="cn" id="gwNo">✘ No</button>`;
+    cf.classList.remove('hidden');
+    $('#gwYes').onclick=()=>gwConfirm(true); $('#gwNo').onclick=()=>gwConfirm(false);
+    plainBtn($('#gwYes')); plainBtn($('#gwNo'));
+  }
   const left = q.board.length - g.out.size;
   $('#gwLeft').textContent = left===1 ? '☝️ Only one person left!' : `${left} people left`;
   $('#gwLeft').classList.toggle('one',left===1);
@@ -2812,25 +2841,38 @@ function gwDraw(){
 function gwAsk(i){
   const g = S.gw; if(!S.live||!g||g.asked.some(a=>a.i===i)) return;
   initAudio(); const t = GW_TOK[i], ans = t.test(g.q.target);
-  g.asked.push({i,ans});
+  g.pending = null; g.asked.push({i,ans});
   g.q.board.forEach((P,j)=>{ if(t.test(P)!==ans) g.out.add(j); });
   g.log.push({c:ans?'yes':'no', h:`❓ ${esc(t.q)} <b>${ans?'✔ Yes!':'✘ No!'}</b>`});
   SFX.click(); say(`${t.q} ${ans?'Yes!':'No!'}`);
   gwDraw();
 }
 function gwFinishReveal(sel){
-  const g = S.gw, q = g.q;
+  const g = S.gw, q = g.q; g.pending = null; $('#gwConfirm').classList.add('hidden');
   [...$('#gwBoard').children].forEach((b,i)=>{ b.disabled = true; b.classList.remove('out');
     b.classList.add(i===q.secret?'ok':(i===sel?'bad':'dim')); });
 }
+/* primer toc = escollir (cal confirmar); segon toc a la mateixa foto o ✔ = intent definitiu */
+const gwBonus = asked => asked===0 ? 0 : Math.max(0,5-asked);   // 1 pregunta +4 … 4 preguntes +1; 5 o més, res
 function gwGuess(j){
   const g = S.gw; if(!S.live||!g||g.out.has(j)) return;
-  const q = g.q, P = q.board[j]; initAudio();
+  initAudio();
+  if(g.pending===j){ g.pending = null; gwFinalGuess(j); return; }
+  g.pending = j; SFX.click(); gwDraw();
+}
+function gwConfirm(yes){
+  const g = S.gw; if(!S.live||!g||g.pending==null) return;
+  const j = g.pending; g.pending = null;
+  if(yes) gwFinalGuess(j); else { SFX.click(); gwDraw(); }
+}
+function gwFinalGuess(j){
+  const g = S.gw; if(!S.live||!g||g.out.has(j)) return;
+  const q = g.q, P = q.board[j];
   if(j===q.secret){
     S.live = false; clearInterval(S.timer); S.elapsed = Math.min(performance.now()-S.t0,S.total);
     gwFinishReveal(j);
     const w = g.wrong;
-    finish({full:w===0, frac:[1,.5,.25][Math.min(w,2)], timeout:false,
+    finish({full:w===0, frac:[1,.5,.25][Math.min(w,2)], timeout:false, bonus:gwBonus(g.asked.length),
       head: w===0 ? `✅ <b>Brilliant, ${esc(S.p.name)}!</b> It's ${P.name}!` : `👍 <b>You found ${P.g==='m'?'him':'her'}, ${esc(S.p.name)}!</b> It's ${P.name}.`,
       why: `${P.name}: ${q.why} (${g.asked.length} questions)`});
     const r = $('#gwBoard').children[j].getBoundingClientRect(); confetti(r.left+r.width/2,r.top+r.height/2,S.p.color,60+S.p.streak*10,1.2);
@@ -2920,7 +2962,7 @@ function genRobot(level){
     const nGiven = Math.min(lv.given, slots.length-4);
     const given = pick(slots,nGiven);
     const sents = describe(T, KEYS.filter(k=>keys.has(k)&&mention(T,k)));
-    return {target:T, lv, W, given, sents, why:fullDesc(T)};
+    return {target:T, lv, level, W, given, sents, why:fullDesc(T)};
   }
   throw new Error('no he pogut generar el retrat robot');
 }
@@ -2942,15 +2984,29 @@ function rbLabel(id,val){
   return g.o.length===1 ? t : (g.cat==='emo'||id==='clothItem'||id==='who'||id==='hairLen'||id==='hairTex'||id==='hatT' ? t : `${g.lab.replace('Colour of the ','')}: ${t}`);
 }
 function renderRobot(q){
-  S.showText = true;
+  S.showText = q.level==='hard' ? !(A.voc && hasVoice()) : true;   // a Hard només s'escolta (si hi ha veu): 👁 Text la mostra
   $('#opts').classList.add('hidden'); $('#rb').classList.remove('hidden');
   $('#vbar').classList.remove('hidden'); $('#vMus').classList.add('hidden');
   vSet(q.sents); paintPrompt();
-  $('#sub').textContent = 'Read or listen, then click the words to build the portrait. Press ✔ Comprova when it is ready.';
-  S.rb = {q, R:{}, locked:new Set(q.given), cat:CATS_UI.find(c=>RB_GROUPS.some(g=>g.cat===c[0]&&q.lv.g.includes(g.id)))[0]};
+  $('#sub').textContent = S.showText ? 'Read or listen, then click the words to build the portrait. Press ✔ Comprova when it is ready.' : 'Listen carefully (▶ Play) and click the words to build the portrait. Need help? Press 👁 Text.';
+  S.rb = {q, R:{}, warned:false, locked:new Set(q.given), cat:CATS_UI.find(c=>RB_GROUPS.some(g=>g.cat===c[0]&&q.lv.g.includes(g.id)))[0]};
   q.given.forEach(id=>{ S.rb.R[id] = q.W[id]; });
   const c = $('#chk'); c.classList.remove('hidden'); c.disabled = false;
   rbDraw();
+}
+const rbSet = (r,id) => r.R[id]!=null && r.R[id]!==false;
+/* parts que la frase menciona i encara no estan posades (no compten les que ja venen fetes) */
+function rbMissing(r){ return r.q.lv.g.filter(id=>r.q.W[id]!==null && !r.locked.has(id) && !rbSet(r,id)); }
+function rbTryCheck(){
+  const r = S.rb; if(!S.live) return;
+  const miss = rbMissing(r);
+  if(miss.length && !r.warned){
+    r.warned = true;
+    const labs = [...new Set(miss.map(id=>CATS_UI.find(c=>c[0]===RB_GROUPS.find(g=>g.id===id).cat)[1]))];
+    const s = $('#sub'); s.textContent = `⚠️ Still missing: ${labs.join(', ')}. Press ✔ Comprova again to check anyway.`; s.classList.add('warnmsg');
+    r.cat = RB_GROUPS.find(g=>g.id===miss[0]).cat; SFX.wrong(); rbDraw(); return;
+  }
+  checkRobot(false);
 }
 function rbDraw(){
   const r = S.rb, q = r.q, lv = q.lv;
@@ -2960,9 +3016,13 @@ function rbDraw(){
   const tabs = $('#rbTabs'); tabs.innerHTML = '';
   cats.forEach(([id,name])=>{
     const n = RB_GROUPS.filter(g=>g.cat===id&&lv.g.includes(g.id)&&r.R[g.id]!=null&&r.R[g.id]!==false).length;
-    const b = document.createElement('button'); b.textContent = name+(n?` · ${n}`:''); if(id===r.cat) b.className = 'on';
+    const need = S.showText && RB_GROUPS.some(g=>g.cat===id&&rbMissing(r).includes(g.id));   // la frase menciona alguna cosa d'aquesta pestanya que falta
+    const b = document.createElement('button'); b.textContent = name+(n?` · ${n}`:'')+(need?' ●':''); b.className = (id===r.cat?'on':'')+(need?' need':'');
     b.onclick = () => { SFX.click(); r.cat = id; rbDraw(); }; plainBtn(b); tabs.appendChild(b);
   });
+  const cl = document.createElement('button'); cl.className = 'clr'; cl.textContent = '🗑️ Neteja'; cl.title = 'Buida el retrat (les parts donades es queden)';
+  cl.onclick = () => { if(!S.live) return; SFX.click(); Object.keys(r.R).forEach(id=>{ if(!r.locked.has(id)) delete r.R[id]; }); r.warned = false; rbDraw(); };
+  plainBtn(cl); tabs.appendChild(cl);
   const box = $('#rbGroups'); box.innerHTML = ''; let lastLab = null, wrap = null;
   RB_GROUPS.filter(g=>g.cat===r.cat&&lv.g.includes(g.id)).forEach(g=>{
     if(g.lab!==lastLab){
