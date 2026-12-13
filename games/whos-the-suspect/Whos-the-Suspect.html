@@ -583,7 +583,8 @@ h1{font-size:clamp(1.7rem,min(7vh,8vw),3.8rem);margin:0;text-align:center;letter
   #gwQs{max-height:none;overflow:visible}
   #gwLog{flex:none;min-height:4rem;max-height:8rem}
   #rbGroups{overflow:visible;flex:none}
-  #rbPort{height:7rem;flex:none}
+  #rbPort{height:11rem;flex:none}
+  #rbPort svg{width:auto;height:100%;max-width:100%}
   #rbRes{flex:none}
   .gi .ge img{width:5rem!important;height:5rem!important}
   #rbRes{grid-template-columns:1fr 1fr;gap:.4rem}
@@ -1951,7 +1952,7 @@ function loadTotals(){ try{ return JSON.parse(localStorage.getItem(KEY))||{}; }c
 function saveTotals(t){ try{ localStorage.setItem(KEY,JSON.stringify(t)); }catch(e){} }
 
 /* ============================ pantalla inicial ============================ */
-const VERSION='v1.1.1', VDATE='2026-12-10';
+const VERSION='v1.1.2', VDATE='2026-12-13';
 const CFG_KEY='whos-the-suspect-config-v1';
 const cfg={sel:new Set(['p1','p2','p3','p4']),game:'mix',level:'medium',rounds:6,time:30,tension:'clock'};
 try{
@@ -2017,11 +2018,16 @@ function show(id){
 /* ============================ joc ============================ */
 const S={players:[],qs:[],i:0,live:false,timer:null,t0:0,tick:-1,total:30000,left:0,elapsed:0,wrong:0,showText:true,sel:[],jailT:null};
 
+/* timers d'efectes (veu, confeti, sirena…): es cancel·len en sortir de la partida o en canviar de torn */
+S.fxT=[];
+function fx(fn,ms){ const id=setTimeout(()=>{ S.fxT=S.fxT.filter(x=>x!==id); fn(); },ms); S.fxT.push(id); return id; }
+function clearFx(){ S.fxT.forEach(clearTimeout); S.fxT=[]; }
 function startGame(){
   initAudio(); if(A.mus) musicStart();
   S.players = PLAYERS.filter(p=>cfg.sel.has(p.id)).map(p=>({...p,score:0,streak:0,best:0,right:0,answered:0,timeSum:0,shown:0}));
   S.qs = buildQuestions(S.players.length*cfg.rounds); S.i=0;
-  SFX.start(); show('game'); renderScores(); setTimeout(nextTurn,700);
+  SFX.start(); show('game'); renderScores();
+  clearTimeout(S.startT); S.startT=setTimeout(()=>{ if(S.paused){ S.go=nextTurn; return; } nextTurn(); },700);   // si s'obre «Sortir» abans, el primer torn espera
 }
 function renderScores(activeIdx=-1){
   const box=$('#scores'); box.innerHTML='';
@@ -2058,7 +2064,7 @@ function nextTurn(){
   if(S.i>=S.qs.length) return endGame();
   const n=S.players.length, q=S.qs[S.i], k=S.i%n, p=S.players[k];
   S.q=q; S.k=k; S.p=p; S.live=false; S.wrong=0; S.sel=[]; S.paused=false;
-  S.total=qTime(q)*1000;
+  S.total=qTime(q)*1000; clearFx();
   clearTimeout(S.jailT); $('#jail').classList.add('hidden');
   document.documentElement.style.setProperty('--pc',p.color);
   renderScores(k);
@@ -2071,7 +2077,7 @@ function nextTurn(){
   if(q.type==='build') renderBuild(q); else if(q.type==='guess') renderGuess(q); else if(q.type==='rb') renderRobot(q); else renderWho(q);
   const tm=$('#timer'); tm.classList.remove('warn'); tm.firstElementChild.style.width='100%';
   const ban=$('#banner'); ban.innerHTML=''; const bd=document.createElement('div'); bd.textContent=`${p.emoji} ${p.name}!`; ban.appendChild(bd);
-  SFX.turn(p); if(q.golden) setTimeout(SFX.golden,350);
+  SFX.turn(p); if(q.golden) fx(SFX.golden,350);
   const go=()=>{ if(S.q!==q) return; ban.innerHTML='';
     tiles().forEach(b=>b.disabled=false); $('#brows').querySelectorAll('button').forEach(b=>b.disabled=false);
     S.live=true; S.t0=performance.now(); S.tick=-1; SFX.go(); runTimer();
@@ -2184,7 +2190,7 @@ function pickWho(i){
     head: ok?`✅ <b>Molt bé, ${esc(S.p.name)}!</b> It's ${nm}.`:`${timeout?'⏰ <b>Temps esgotat!</b>':'❌ <b>Ui!</b>'} It was <b>${nm}</b>.`,
     why:`${nm}: ${q.why}`});
   if(ok){ const r=tiles()[q.ans].getBoundingClientRect(); confetti(r.left+r.width/2,r.top+r.height/2,S.p.color,50+S.p.streak*10,1.2); }
-  setTimeout(()=>say(q.why),ok?500:250);
+  fx(()=>say(q.why),ok?500:250);
 }
 
 /* ---- Describe (joc invers) ---- */
@@ -2203,7 +2209,7 @@ function checkBuild(timeout){
     why:`${q.target.name}: ${q.why}`, sound: right===0});
   if(full){ const r=$('#bport').getBoundingClientRect(); confetti(r.left+r.width/2,r.top+r.height/2,S.p.color,70+S.p.streak*10,1.3); }
   else if(right>0) SFX.reveal();
-  setTimeout(()=>say(q.why),full?500:250);
+  fx(()=>say(q.why),full?500:250);
 }
 $('#chk').onclick=()=>{ if($('#chk').disabled) return; if(S.q&&S.q.type==='rb') rbTryCheck(); else checkBuild(false); };
 
@@ -2215,10 +2221,10 @@ function showJail(P,good,cb){
   cap.textContent=good?`🚔 GOTCHA! ${P.name} is the thief!`:`😢 Oh no! ${P.name} is innocent!`;
   box.classList.remove('hidden');
   SFX.siren(good?3.6:3.2);
-  if(good){ setTimeout(SFX.cheer,1500); [1500,2000,2600].forEach(t=>setTimeout(()=>confetti(innerWidth*(.25+Math.random()*.5),innerHeight*.35,'#4ade80',90,1.4),t)); }
-  else setTimeout(SFX.sad,1500);
-  setTimeout(SFX.clang,1150);
-  setTimeout(()=>say(good?`Hooray! Well done! ${P.name} is the thief!`:`Oh no! ${P.name} is innocent!`,.9),700);
+  if(good){ fx(SFX.cheer,1500); [1500,2000,2600].forEach(t=>fx(()=>confetti(innerWidth*(.25+Math.random()*.5),innerHeight*.35,'#4ade80',90,1.4),t)); }
+  else fx(SFX.sad,1500);
+  fx(SFX.clang,1150);
+  fx(()=>say(good?`Hooray! Well done! ${P.name} is the thief!`:`Oh no! ${P.name} is innocent!`,.9),700);
   let done=false;
   const end=()=>{ if(done) return; done=true; clearTimeout(S.jailT); box.classList.add('hidden'); box.onclick=null; cb(); };
   S.jailT=setTimeout(end,good?4300:3600);
@@ -2332,7 +2338,7 @@ function closeQuit(){
   if(S.go){ const g=S.go; S.go=null; g(); }
 }
 function leaveGame(){
-  S.paused=false; S.live=false; S.q=null; S.go=null; clearInterval(S.timer); clearTimeout(S.jailT);
+  S.paused=false; S.live=false; S.q=null; S.go=null; clearInterval(S.timer); clearTimeout(S.jailT); clearTimeout(S.startT); clearFx();
   $('#jail').classList.add('hidden'); $('#quit').classList.add('hidden'); $('#banner').innerHTML='';
   vStop(); tenStop(); musicStop(); renderSetup(); show('setup');
 }
@@ -2341,7 +2347,7 @@ $('#qCont').onclick=()=>{ SFX.click(); closeQuit(); };
 $('#qExit').onclick=()=>{ SFX.click(); leaveGame(); };
 $('#qEnd').onclick=()=>{
   if(!S.players.some(p=>p.answered>0)){ leaveGame(); return; }
-  S.q=null; S.go=null; clearTimeout(S.jailT); $('#jail').classList.add('hidden'); $('#banner').innerHTML=''; endGame();
+  S.q=null; S.go=null; clearTimeout(S.jailT); clearTimeout(S.startT); clearFx(); $('#jail').classList.add('hidden'); $('#banner').innerHTML=''; endGame();
 };
 $('#quit').addEventListener('click',e=>{ if(e.target===$('#quit')) closeQuit(); });
 $('#bStart').onclick=startGame;
@@ -2876,7 +2882,7 @@ function gwFinalGuess(j){
       head: w===0 ? `✅ <b>Brilliant, ${esc(S.p.name)}!</b> It's ${P.name}!` : `👍 <b>You found ${P.g==='m'?'him':'her'}, ${esc(S.p.name)}!</b> It's ${P.name}.`,
       why: `${P.name}: ${q.why} (${g.asked.length} questions)`});
     const r = $('#gwBoard').children[j].getBoundingClientRect(); confetti(r.left+r.width/2,r.top+r.height/2,S.p.color,60+S.p.streak*10,1.2);
-    setTimeout(()=>say(`Yes! It is ${P.name}!`),400);
+    fx(()=>say(`Yes! It is ${P.name}!`),400);
   } else {
     g.wrong++; g.out.add(j);
     g.log.push({c:'no', h:`🤔 Is it ${esc(P.name)}? <b>✘ No, it isn't!</b>`});
@@ -3073,7 +3079,7 @@ function checkRobot(timeout){
     why: `${T.name}: ${q.why}`, sound: right===0});
   if(full){ const b = $('#rbRes').getBoundingClientRect(); confetti(b.left+b.width/2,b.top+b.height/3,S.p.color,70+S.p.streak*10,1.3); }
   else if(right>0) SFX.reveal();
-  setTimeout(()=>say(q.why),full?500:250);
+  fx(()=>say(q.why),full?500:250);
 }
 
 /* © 2026 Robert Potau Nuñez — Tots els drets reservats / All rights reserved. Prohibida la còpia, modificació o redistribució sense permís escrit. */
