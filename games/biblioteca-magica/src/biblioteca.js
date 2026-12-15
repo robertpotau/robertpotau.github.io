@@ -857,25 +857,34 @@
     const ordre = ["alice", ...ORDRE_3D.filter((i) => i !== "alice")];
     const items = ordre.map((id) => PER_ID[id]);
     const ALTS = [166, 176, 184, 170, 180, 174];
-    let nDalt = 0, nBaix = 0;
-    items.forEach((d) => {
-      const dalt = !!d.disponible, k = dalt ? nDalt++ : nBaix++;
-      const li = document.createElement("li");
-      if (k === 0) li.innerHTML = dalt ? farcit("#2f4a3b", 140) : estirats([["#5a2a27", 96], ["#2c3e5c", 88], ["#6b4a2b", 104]]);
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "bib-llom" + (d.disponible ? " disponible" : "");
-      b.dataset.id = d.id;
-      b.style.setProperty("--color", d.color);
-      b.style.setProperty("--h", (dalt ? ALTS[k % ALTS.length] : 150 + (k % 2) * 8) + "px");
-      b.setAttribute("aria-label", d.disponible ? `Llegeix ${d.titol} de ${d.autor}` : `${d.titol} de ${d.autor}: aviat`);
-      b.innerHTML = `<span class="bib-llom-text">${d.curt}</span><span class="bib-llom-emoji" aria-hidden="true">${d.emoji}</span>${d.disponible ? "" : '<span class="bib-aviat">Aviat</span>'}`;
-      b.addEventListener("click", () => clicLlibre(d));
-      b.addEventListener("focus", () => escena && escena.destaca(d.id));
-      b.addEventListener("blur", () => escena && escena.destaca(null));
-      li.appendChild(b);
-      (dalt ? ulDalt : ulBaix).appendChild(li);
+    // v1.15.1: amb tants llibres, els disponibles es reparteixen entre les dues lleixes (els d'«aviat» van al final de la de baix)
+    const disp = items.filter((d) => d.disponible), aviat = items.filter((d) => !d.disponible);
+    const nDalt = Math.min(disp.length, Math.ceil(items.length / 2));
+    const lleixes = [[ulDalt, disp.slice(0, nDalt), 28 + 20 + 40], [ulBaix, [...disp.slice(nDalt), ...aviat], 28 + 88 + 20]];
+    lleixes.forEach(([ul, llibres, extres], fila) => {
+      llibres.forEach((d, k) => {
+        const li = document.createElement("li");
+        if (k === 0) li.innerHTML = fila === 0 ? farcit("#2f4a3b", 140) : estirats([["#5a2a27", 80], ["#2c3e5c", 72], ["#6b4a2b", 86]]);
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "bib-llom" + (d.disponible ? " disponible" : "");
+        b.dataset.id = d.id;
+        b.style.setProperty("--color", d.color);
+        b.style.setProperty("--h", (d.disponible ? ALTS[(k + fila * 3) % ALTS.length] : 150 + (k % 2) * 8) + "px");
+        b.setAttribute("aria-label", d.disponible ? `Llegeix ${d.titol} de ${d.autor}` : `${d.titol} de ${d.autor}: aviat`);
+        b.innerHTML = `<span class="bib-llom-text">${d.curt}</span><span class="bib-llom-emoji" aria-hidden="true">${d.emoji}</span>${d.disponible ? "" : '<span class="bib-aviat">Aviat</span>'}`;
+        b.addEventListener("click", () => clicLlibre(d));
+        b.addEventListener("focus", () => escena && escena.destaca(d.id));
+        b.addEventListener("blur", () => escena && escena.destaca(null));
+        li.appendChild(b);
+        ul.appendChild(li);
+      });
+      // amplada de les tapes: la lleixa no ha de passar de 420 px, si no els últims llibres surten de la fusta i «floten»
+      const nAviat = llibres.filter((d) => !d.disponible).length;
+      const w = Math.floor((420 - extres + nAviat * 8) / Math.max(1, llibres.length)) - 2;
+      ul.style.setProperty("--llom-w", Math.max(26, Math.min(42, w)) + "px");
     });
+    ulBaix.setAttribute("aria-label", ulBaix.querySelector(".bib-llom.disponible") ? "Més llibres per llegir i llibres que arribaran aviat" : "Llibres que arribaran aviat");
     ulDalt.insertAdjacentHTML("beforeend", `<li aria-hidden="true">${farcit("#4a2c4f", 150, 16)}${farcit("#7a6a3a", 132, 20)}</li>`);
     ulBaix.insertAdjacentHTML("beforeend", `<li aria-hidden="true">${farcit("#2f4a3b", 128)}</li>`);
   }

@@ -164,8 +164,9 @@ body[data-mode="lectura"] > .biblioteca { display: none; }
   box-shadow: 0 0 14px 3px rgba(224, 182, 83, .55); opacity: .25; animation: bib-brilla 3s ease-in-out infinite; }
 @keyframes bib-brilla { 50% { opacity: 1; } }
 .bib-llom:not(.disponible) { filter: saturate(.55) brightness(.8); }
-.bib-lleixa-aviat .bib-llom { width: 34px; padding: 9px 0 7px; }
-.bib-lleixa-aviat .bib-llom-text { font-size: .78rem; }
+.biblioteca.mode-2d .bib-lleixa .bib-llom { width: var(--llom-w, 42px); }
+.biblioteca.mode-2d .bib-lleixa .bib-llom:not(.disponible) { width: calc(var(--llom-w, 42px) - 8px); padding: 9px 0 7px; }
+.bib-llom:not(.disponible) .bib-llom-text { font-size: .78rem; }
 .bib-aviat { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .biblioteca.mode-3d .bib-llom:focus-visible { clip: auto; }
 @media (prefers-reduced-motion: reduce) {
