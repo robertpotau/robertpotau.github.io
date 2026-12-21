@@ -1976,7 +1976,7 @@
     </div>
     <hr class="credits-divider">
     <div class="credits-version" onclick="teacherTap()" style="text-align:center;font-size:0.78rem;opacity:0.75;margin-bottom:0.5rem;cursor:default;">
-      🎓 Joc d'Ortografia · <strong>v1.2.1</strong> — 4 d'octubre de 2026
+      🎓 Joc d'Ortografia · <strong>v1.2.2</strong> — 21 de desembre de 2026
     </div>
     <div class="credits-cc">
       <strong>© 2026 Robert Potau Nuñez</strong><br>
@@ -4181,6 +4181,7 @@ function shuffle(arr) {
 }
 
 function startGame() {
+  if (state.currentMode === 'repas') { startRepasIntelligent(); return; }
   const tema = TEMES[state.currentTema];
   const mode = state.currentMode;
   const diff = state.config.diff;
@@ -4554,9 +4555,12 @@ function answerC5() {
 }
 
 function normalizeStr(s) {
+  // La ç no és un accent: «placa» i «plaça» són paraules diferents.
+  // Es treuen tots els signes menys la trenca (U+0327).
   return s.toLowerCase()
     .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '');
+    .replace(/[\u0300-\u0326\u0328-\u036f]/g, '')
+    .normalize('NFC');
 }
 
 // ===================================================================
@@ -4611,7 +4615,7 @@ function closeCreditsIfAny() {
 // Recompte per regla de tots els perfils del dispositiu.
 function recompteRegles() {
   const files = [];
-  (state.profiles || []).forEach(p => {
+  (state.profiles || []).filter(Boolean).forEach(p => {
     const intents = p.intentsByRegla || {};
     const errors = p.errorsByRegla || {};
     Object.keys(intents).forEach(clau => {
@@ -4638,7 +4642,7 @@ function nomTema(tema) {
 
 function renderTeacherPanel() {
   const cos = document.getElementById('teacher-body');
-  const perfils = state.profiles || [];
+  const perfils = (state.profiles || []).filter(Boolean); // hi pot haver forats (null)
 
   if (!perfils.length) {
     cos.innerHTML = '<div class="card" style="text-align:center;padding:24px;">Encara no hi ha cap perfil en aquest dispositiu.</div>';
@@ -4748,7 +4752,7 @@ function renderTeacherPanel() {
 
 // Resum en text pla, per enganxar-lo on convingui.
 function copiaResumProfessor() {
-  const perfils = state.profiles || [];
+  const perfils = (state.profiles || []).filter(Boolean);
   const l = ['JOC ORTOGRAFIA — resum del ' + new Date().toLocaleDateString('ca-ES'), ''];
   l.push('PER ALUMNE');
   perfils.forEach(p => {
@@ -4790,6 +4794,10 @@ function processAnswer(correct, q) {
     if (!p.errorsByRegla) p.errorsByRegla = {};
     const clau = state.currentTema + '|' + q.word.regla;
     p.errorsByRegla[clau] = (p.errorsByRegla[clau] || 0) + 1;
+    // Últimes paraules errades, per al Repàs Intel·ligent (la més recent, primer)
+    p.paraulesErrades = [{ t: state.currentTema, w: q.word.paraula }]
+      .concat((p.paraulesErrades || []).filter(e => !(e.t === state.currentTema && e.w === q.word.paraula)))
+      .slice(0, 200);
   }
   if (q.word?.regla) {
     if (!p.intentsByRegla) p.intentsByRegla = {};
@@ -5144,7 +5152,7 @@ function endGame() {
   const temasPlayed = Object.keys(p.stats || {}).filter(t => Object.values(p.stats[t] || {}).some(s => s.partides > 0));
   checkAndAwardTrophy('poliglota', temasPlayed.length >= Object.keys(TEMES).length, newTrophies);
 
-  checkAndAwardTrophy('classe_completa', state.profiles.filter(pr => (pr.xp || 0) >= 50).length >= 5, newTrophies);
+  checkAndAwardTrophy('classe_completa', state.profiles.filter(pr => pr && (pr.xp || 0) >= 50).length >= 5, newTrophies);
 
   g.newTrophies = newTrophies;
 
@@ -5295,36 +5303,32 @@ function startRepasIntelligent() {
   if (!tema || diffs.length === 0) { showToast('⚠️ Selecciona tema i dificultats!'); return; }
 
   // Get word pool for tema
-  const temaKey = tema === 'sc' ? 'PARAULES_SC' : 'PARAULES_PUN';
-  const allWords = window[temaKey] || [];
+  const allWords = TEMES[tema]?.paraules || [];
   const diffWords = allWords.filter(w => diffs.includes(w.nivell));
 
   let pool = [];
   if (repasType === 'weak') {
-    // Get weakest rules
-    const cr = p.correctByRegla || {};
-    const ruleScores = {};
-    diffWords.forEach(w => {
-      if (!ruleScores[w.regla]) ruleScores[w.regla] = { correct: 0, total: 0 };
-      ruleScores[w.regla].correct += cr[w.regla] || 0;
-      ruleScores[w.regla].total++;
-    });
-    const weakRules = Object.entries(ruleScores)
-      .map(([r, s]) => ({rule: r, acc: s.total > 0 ? s.correct/s.total : 0}))
-      .sort((a,b) => a.acc - b.acc)
-      .slice(0,5);
-    pool = diffWords.filter(w => weakRules.some(wr => wr.rule === w.regla));
+    // Regles amb més errors, segons les respostes de l'alumne en aquest tema.
+    // Si encara no n'ha fallat cap, es repassen totes.
+    const weakRules = [...new Set(diffWords.map(w => w.regla))]
+      .map(rule => {
+        const clau = tema + '|' + rule;
+        const intents = (p.intentsByRegla || {})[clau] || 0;
+        return { rule, err: intents ? ((p.errorsByRegla || {})[clau] || 0) / intents : 0 };
+      })
+      .filter(r => r.err > 0)
+      .sort((a, b) => b.err - a.err)
+      .slice(0, 5);
+    pool = weakRules.length ? diffWords.filter(w => weakRules.some(wr => wr.rule === w.regla)) : diffWords;
+    pool = shuffle(pool).slice(0, MAX_QUESTIONS);
   } else {
-    // Get recent errors
-    const recentErrors = [];
-    (p.history || []).forEach(h => {
-      if (h.tema === tema && recentErrors.length < limit) {
-        // In a real implementation, we'd track which words were wrong
-        // For now, just get last N words from that tema
-      }
-    });
-    // Fallback: get random words from diffWords
-    pool = shuffle(diffWords).slice(0, Math.min(15, diffWords.length));
+    // Paraules errades de debò, de la més recent a la més antiga
+    pool = (p.paraulesErrades || [])
+      .filter(e => e.t === tema)
+      .map(e => diffWords.find(w => w.paraula === e.w))
+      .filter(Boolean)
+      .slice(0, limit);
+    if (pool.length === 0) { showToast('🌟 No tens errors guardats d\'aquest tema i dificultat.'); return; }
   }
 
   if (pool.length === 0) { showToast('🔍 No hi ha paraules per revisar!'); return; }

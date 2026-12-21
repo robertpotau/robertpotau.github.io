@@ -6,7 +6,7 @@
 // VerbQuest service worker — offline cache
 // Strategy: network-first for HTML/data (always fresh when online, cache fallback offline);
 // cache-first for the rest. Bump CACHE on every release.
-const CACHE = "verbquest-v1.5.1";
+const CACHE = "verbquest-v1.5.2";
 const ASSETS = ["./", "./index.html", "./verbs-data.js", "./manifest.json"];
 
 self.addEventListener("install", e => {

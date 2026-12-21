@@ -336,7 +336,7 @@ table.dash th{color:var(--text2);font-weight:800;}
   <p class="subtitle" data-i18n="subtitle">Regular & Irregular English Verbs</p>
   <h3 style="text-align:center;margin-bottom:0.875rem;font-weight:800;" data-i18n="whoPlays">Qui juga?</h3>
   <div class="profiles-grid" id="profilesGrid"></div>
-  <p class="credits-line" id="creditsLine">VerbQuest v1.5.1 — 2026</p>
+  <p class="credits-line" id="creditsLine">VerbQuest v1.5.2 — 2026</p>
 </div>
 
 <!-- ============ PROFILE CREATE ============ -->
@@ -539,7 +539,7 @@ table.dash th{color:var(--text2);font-weight:800;}
 
 <div class="overlay" id="ovCredits">
   <div class="panel" style="max-width:26.25rem;">
-    <h2>ℹ️ <span data-i18n="credits">Crèdits</span> · <span id="creditsVersion" style="font-weight:400;opacity:.55;cursor:pointer;">v1.5.1</span></h2>
+    <h2>ℹ️ <span data-i18n="credits">Crèdits</span> · <span id="creditsVersion" style="font-weight:400;opacity:.55;cursor:pointer;">v1.5.2</span></h2>
     <div class="credits-row">
       <div class="credits-icon">👨‍🏫</div>
       <div class="credits-info">
@@ -1103,6 +1103,8 @@ function speakCurrent(){
     if(selTransDir==="en2ca")ttsSpeak(q.verb.inf,"en-GB");else ttsSpeak(q.verb.ca,"ca-ES");
     return;
   }
+  // Ronda Ràpida, català → anglès: el verb anglès és la resposta, no es pot dir
+  if(q.field==="inf"){ttsSpeak(q.verb.ca,"ca-ES");return;}
   ttsSpeak(q.verb.inf,"en-GB");
 }
 $("qSpeak").addEventListener("click",speakCurrent);

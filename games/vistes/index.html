@@ -599,8 +599,11 @@
     <span>Idea original, disseny i programació: Robert Potau Nuñez amb Claude Code (Anthropic).</span>
   </div>
   <div style="margin-top:0.5rem;font-size:.7rem;text-align:center"><a href="https://robertpotau.github.io/termes.html" target="_blank" rel="noopener" style="color:inherit;opacity:.8">Termes d'ús</a></div>
-  <p class="credits" id="credits">Vistes v1.7.3 · 04/10/2026 · Joc educatiu per a l'aula</p>
+  <p class="credits" id="credits">Vistes v1.7.4 · 21/12/2026 · Joc educatiu per a l'aula</p>
 </div>
+
+<!-- Avís de trofeu nou (showTrophyToast) -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <!-- HELP MODAL -->
 <div class="modal-bg" id="helpModal">
@@ -629,7 +632,8 @@
 <script>
 "use strict";
 /* ============================================================
-   VISTES · Planta, Alçat i Perfil   —  v1.7.3 (04/10/2026)
+   VISTES · Planta, Alçat i Perfil   —  v1.7.4 (21/12/2026)
+   v1.7.4: torna a sortir l'avís de trofeu nou (faltava l'element #toast i cada trofeu donava error).
    v1.7.3: capa de drets d'autor (LICENSE, capçaleres, metes, enllaç als Termes d'ús); sense canvis de joc.
    v1.7.0: sistema de perfils estàndard (ESTIL-JOCS.md/CalcuHerois) — gènere + 6 tons de pell
    (applySkintone amb suport ZWJ) + graella d'avatars (AVATARS_MASC/FEM/NEUT) en lloc de
