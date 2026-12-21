@@ -76,6 +76,9 @@
     // El jardí amagat (Burnett)
     llavor: "🌱", heura: "🌿", landa: "🏞️", corda: "🪢", cadira: "🦽", musica: "🎶", jardiner: "🧑‍🌾", pitroig: "🐦",
     griva: "🐦", guineu: "🦊", corb: "🐦‍⬛", ruixat: "🌧️", flauta: "🎶", enfadat: "😠", dormir: "😴",
+    // contes d'Andersen (v1.16)
+    cigne: "🦢", soldat: "💂", trineu: "🛷", gel: "🧊", princesa: "👸", pesol: "🫛", fil: "🧵", tisores: "✂️",
+    nena: "👧", nen: "🧒", avia: "👵", ballarina: "🩰", fanalet: "🏮", llit: "🛏️", castell: "🏰", gra: "🌾",
   };
   const especialDe = (cap) => ({
     tipus: "especial", categoria: "especial", dificultat: 4, lema: cap.titol.ca, en: cap.titol.en,

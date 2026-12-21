@@ -24,10 +24,11 @@
     { id: "nadal",    titol: "A Christmas Carol",                 curt: "Christmas Carol", autor: "Charles Dickens", color: "#2f5d3a", emoji: "👻", disponible: true, cap1: { titol: "Bestieses!", ini: "E" } },
     { id: "anne",     titol: "Anne of Green Gables",              curt: "Green Gables", autor: "L. M. Montgomery", color: "#3f6e3a", emoji: "🎀", disponible: true, cap1: { titol: "Una nena a l'estació", ini: "E" } },
     { id: "jardi",    titol: "The Secret Garden",                 curt: "Secret Garden", autor: "F. H. Burnett",   color: "#4f5f2a", emoji: "🗝️", disponible: true, cap1: { titol: "No hi queda ningú", ini: "Q" } },
+    { id: "andersen", titol: "Andersen's Fairy Tales",            curt: "Andersen",      autor: "H. C. Andersen",  color: "#2f5f86", emoji: "❄️", disponible: true, cap1: { titol: "La reina de les neus (1): El mirall del follet", ini: "F" } },
     { id: "willows",  titol: "The Wind in the Willows",           curt: "Willows",       autor: "Kenneth Grahame", color: "#4a6a2a", emoji: "🐸" },
     { id: "nesbit",   titol: "Five Children and It",              curt: "Five Children", autor: "E. Nesbit",       color: "#5e3a78", emoji: "✨" },
   ];
-  const ORDRE_3D = ["oz", "jungla", "peterpan", "mirall", "alice", "princep", "justso", "tresor", "pinotxo", "nadal", "anne", "jardi", "willows", "nesbit"]; // Alícia al mig
+  const ORDRE_3D = ["oz", "jungla", "peterpan", "mirall", "alice", "princep", "justso", "tresor", "pinotxo", "nadal", "anne", "jardi", "andersen", "willows", "nesbit"]; // Alícia al mig
   const PER_ID = Object.fromEntries(LLIBRES.map((l) => [l.id, l]));
 
   // --- preferències ---
@@ -905,7 +906,7 @@
 
   function avisAviat(def) {
     const a = $("bib-avis");
-    a.textContent = `«${def.titol}» arribarà aviat. De moment, pots llegir Alícia, A través del mirall, El Príncep Feliç, els Contes perquè sí, La Dorothy i el mag d'Oz, les Històries de la jungla, Peter Pan i la Wendy, L'illa del tresor, En Pinotxo, el titella de fusta, Una nadala de fantasmes, Anna de les Teules Verdes o El jardí amagat!`;
+    a.textContent = `«${def.titol}» arribarà aviat. De moment, pots llegir Alícia, A través del mirall, El Príncep Feliç, els Contes perquè sí, La Dorothy i el mag d'Oz, les Històries de la jungla, Peter Pan i la Wendy, L'illa del tresor, En Pinotxo, el titella de fusta, Una nadala de fantasmes, Anna de les Teules Verdes, El jardí amagat o La reina de les neus i altres contes!`;
     a.hidden = false;
     clearTimeout(avisAviat.t);
     avisAviat.t = setTimeout(() => { a.hidden = true; }, 3200);
