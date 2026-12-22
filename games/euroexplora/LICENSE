@@ -70,14 +70,19 @@ Nunito — typeface
   Licensed under the SIL Open Font License, Version 1.1.
   https://openfontlicense.org/
 
-OpenMoji — emoji and icon artwork
-  Copyright © OpenMoji, the open-source emoji and icon project.
-  Licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
-  https://openmoji.org/  —  https://creativecommons.org/licenses/by-sa/4.0/
+flag-icons — country flags (assets/banderes)
+  Copyright (c) 2013 Panayiotis Lipiridis. Licensed under the MIT License:
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this
+  software and associated documentation files, to deal in it without restriction, provided
+  that this copyright notice and permission notice are included in all copies. The software
+  is provided "as is", without warranty of any kind.
+  https://github.com/lipis/flag-icons
+
+Natural Earth — map data 1:50m. Public domain. https://www.naturalearthdata.com/
 
 Photographs of monuments — Wikimedia Commons
   Each photograph keeps its own author and licence (mostly CC BY-SA 4.0 /
   CC BY 4.0 and similar); author and licence of every photo are listed inside the game
-  (Credits > "Veure autor i llicència de cada foto").
+  (Crèdits).
 Geographic data (capitals, country information) — Viquipèdia / Wikipedia
   Licensed under CC BY-SA 4.0. https://ca.wikipedia.org/
