@@ -70,6 +70,11 @@ Nunito — typeface
   Licensed under the SIL Open Font License, Version 1.1.
   https://openfontlicense.org/
 
+Noto Sans Math — typeface (served from fonts/)
+  Copyright © The Noto Project Authors (https://github.com/notofonts/math).
+  Licensed under the SIL Open Font License, Version 1.1.
+  https://openfontlicense.org/
+
 supabase-js — client library (loaded from a CDN, only for the optional cloud save)
   Copyright © Supabase. Licensed under the MIT License.
   https://supabase.com/
