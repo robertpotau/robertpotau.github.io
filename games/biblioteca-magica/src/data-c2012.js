@@ -318,7 +318,7 @@
    "to": "tensio",
    "en": "'What SHALL I do, grandmother?' sobbed the princess, turning her face round upon the lady's bosom, and shaking with suppressed sobs.",
    "ca": {
-    "facil": "«Què HAIG de fer, àvia?», va dir la princesa plorant, amb la cara contra el pit de la dama. Tremolava de tant aguantar-se els sanglots.",
+    "facil": "«Què HE de fer, àvia?», va dir la princesa plorant, amb la cara contra el pit de la dama. Tremolava de tant aguantar-se els sanglots.",
     "normal": "«Què HE de fer, àvia?», va sanglotar la princesa, amagant la cara al pit de la dama i tremolant tota de tant com s'aguantava els sanglots.",
     "ric": "«Què puc fer, àvia?», va sanglotar la princesa, enfonsant el rostre al pit de la dama, sacsejada de cap a peus pels plors que mirava d'ofegar."
    }

@@ -528,8 +528,8 @@
    "en": "Entsetzt schlug die Dame ihre Hände zusammen. \"Ist es die Möglichkeit!\", stöhnte sie halblaut. \"Nun duzt sie mir den Bedienten! Dem Wesen fehlen alle Urbegriffe!\"",
    "ca": {
     "facil": "La senyora va {posar el crit al cel|crit_cel}. «No pot ser!», va gemegar. «Ara tracta el criat de tu! A aquesta criatura li falta tota educació!»",
-    "normal": "La dama va {posar el crit al cel|crit_cel} i va picar de mans, horroritzada. «Però com pot ser!», va gemegar a mitja veu. «Ara ja tracta el criat de tu! A aquest ésser li falten les nocions més elementals!»",
-    "ric": "La dama va {posar el crit al cel|crit_cel} i va picar de mans, esfereïda. «Això no pot ser!», va gemegar entre dents. «Ara em tracta el criat de tu! A aquest ésser li manquen els rudiments més bàsics!»"
+    "normal": "La dama va {posar el crit al cel|crit_cel} i es va posar les mans al cap, horroritzada. «Però com pot ser!», va gemegar a mitja veu. «Ara ja tracta el criat de tu! A aquest ésser li falten les nocions més elementals!»",
+    "ric": "La dama va {posar el crit al cel|crit_cel} i es va posar les mans al cap, esfereïda. «Això no pot ser!», va gemegar entre dents. «Ara em tracta el criat de tu! A aquest ésser li manquen els rudiments més bàsics!»"
    }
   },
   {

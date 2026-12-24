@@ -573,7 +573,7 @@
    "ca": {
     "facil": "En Peter es va quedar molt pensatiu. Rumiava què era més desitjable, i no es decidia. Però de cop va tenir una bona idea. Així tindria temps de pensar-ho fins a la fira següent.",
     "normal": "En Peter es va quedar {cavil·lant|cavillar}, ben capficat, quin dels dos era més desitjable, i no trobava resposta. Però de sobte li va venir una idea lluminosa: així podria rumiar-ho fins a la fira següent.",
-    "ric": "En Peter es va encaparrar, {cavil·lant|cavillar} quina de les dues coses valia més la pena, i no hi havia manera de decidir-se. Però de sobte se li va encendre un llumet al cap: així tindria fins a la fira següent per pensar-hi."
+    "ric": "En Peter es va encaparrar, {cavil·lant|cavillar} quina de les dues coses valia més la pena, i no hi havia manera de decidir-se. Però de sobte se li va encendre un llum al cap: així tindria fins a la fira següent per pensar-hi."
    }
   },
   {

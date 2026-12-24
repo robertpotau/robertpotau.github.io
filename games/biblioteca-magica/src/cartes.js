@@ -72,7 +72,7 @@
     // Una nadala de fantasmes (Dickens)
     fantasma: "👻", cadena: "⛓️", neu: "❄️", indiot: "🦃", puding: "🍮", avet: "🎄", tomba: "🪦", ball: "💃",
     // Anna de les Teules Verdes (Montgomery)
-    llacet: "🎀", pastanaga: "🥕", gerd: "🍓", lliri: "🪷", narcis: "🌼", amigues: "👭", vestit: "👗", pissarra: "🪧", cirerer: "🌸",
+    llacet: "🎀", pastanaga: "🥕", gerd: "🍓", lliri: "🪷", narcis: "🌼", amigues: "👭", vestit: "👗", pissarra: "🪧", cirerer: "🌸", maleta: "🧳", detectiu: "🕵️", trineu: "🛷", bitllets: "💷", jutge: "🧑‍⚖️", brúixola: "🧭",
     // El jardí amagat (Burnett)
     llavor: "🌱", heura: "🌿", landa: "🏞️", corda: "🪢", cadira: "🦽", musica: "🎶", jardiner: "🧑‍🌾", pitroig: "🐦",
     griva: "🐦", guineu: "🦊", corb: "🐦‍⬛", ruixat: "🌧️", flauta: "🎶", enfadat: "😠", dormir: "😴",

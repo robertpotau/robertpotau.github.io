@@ -485,7 +485,7 @@
    "ca": {
     "facil": "«Ja ho sé», va xiuxiuejar la Irene. «Però el fil va per aquí, i l'he de seguir.»",
     "normal": "«Ja ho sé», va xiuxiuejar la Irene. «Però el fil va per aquí, i l'he de seguir.»",
-    "ric": "«Prou que ho sé», va xiuxiuejar la Irene. «Però el meu fil tira cap aquí, i l'haig de seguir.»"
+    "ric": "«Prou que ho sé», va xiuxiuejar la Irene. «Però el meu fil tira cap aquí, i l'he de seguir.»"
    }
   },
   {
@@ -495,8 +495,8 @@
    "en": "'What nonsense the child talks!' said Curdie to himself. 'I must follow her, though, and see that she comes to no harm. She will soon find she can't get out that way, and then she will come with me.'",
    "ca": {
     "facil": "«Quines ximpleries diu aquesta nena!», va pensar en Curdie. «Però l'he de seguir, i vigilar que no prengui mal. Aviat veurà que per aquí no pot sortir, i llavors vindrà amb mi.»",
-    "normal": "«Quins disbarats que diu, aquesta nena!», es va dir en Curdie. «Però l'haig de seguir, per vigilar que no prengui mal. Aviat s'adonarà que per aquí no es pot sortir, i llavors vindrà amb mi.»",
-    "ric": "«Quines bajanades que diu aquesta criatura!», va rondinar en Curdie per dins. «Però l'haig de seguir, no fos cas que prengués mal. Ja veurà ella que per aquí no hi ha sortida, i aleshores vindrà amb mi.»"
+    "normal": "«Quins disbarats que diu, aquesta nena!», es va dir en Curdie. «Però l'he de seguir, per vigilar que no prengui mal. Aviat s'adonarà que per aquí no es pot sortir, i llavors vindrà amb mi.»",
+    "ric": "«Quines bajanades que diu aquesta criatura!», va rondinar en Curdie per dins. «Però l'he de seguir, no fos cas que prengués mal. Ja veurà ella que per aquí no hi ha sortida, i aleshores vindrà amb mi.»"
    }
   },
   {
@@ -1167,7 +1167,7 @@
    "ca": {
     "facil": "«I tant que sí. Però el pare i la mare estaran molt preocupats. M'he d'afanyar. Primer pujaré a la muntanya a dir-ho a la mare, i després tornaré a la mina per avisar el pare.»",
     "normal": "«I tant que en tinc. Però el pare i la mare estaran molt amoïnats per mi, i m'haig d'afanyar: primer muntanya amunt, a dir-ho a la mare, i després mina avall una altra vegada, perquè ho sàpiga el pare.»",
-    "ric": "«I tant que sí, tinc un forat a l'estómac. Però el pare i la mare deuen estar amb l'ai al cor per mi, i haig de córrer: primer muntanya amunt, a dir-ho a la mare, i després, mina avall un altre cop, perquè el pare ho sàpiga.»"
+    "ric": "«I tant que sí, tinc un forat a l'estómac. Però el pare i la mare deuen estar amb l'ai al cor per mi, i he de córrer: primer muntanya amunt, a dir-ho a la mare, i després, mina avall un altre cop, perquè el pare ho sàpiga.»"
    }
   },
   {
