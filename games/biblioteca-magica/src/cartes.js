@@ -82,6 +82,8 @@
     // En Nils i les oques salvatges (v1.17)
     oca: "🪿", follet: "🧌", cigonya: "🐦", grua: "🕊️", estatua: "🗿", aguila: "🦅", esclop: "👞", muntanya: "⛰️",
     ciutat: "🏙️", camp: "🌾", pare: "👨", mare: "👩", riure: "😄", ales: "🪽",
+    // La Heidi i les muntanyes (v1.19)
+    cabra: "🐐", avi: "👴", formatge: "🧀", xal: "🧣", doctor: "🩺", prat: "🌼", maleta: "🧳", campanar: "⛪",
   };
   const especialDe = (cap) => ({
     tipus: "especial", categoria: "especial", dificultat: 4, lema: cap.titol.ca, en: cap.titol.en,

@@ -26,10 +26,11 @@
     { id: "jardi",    titol: "The Secret Garden",                 curt: "Secret Garden", autor: "F. H. Burnett",   color: "#4f5f2a", emoji: "🗝️", disponible: true, cap1: { titol: "No hi queda ningú", ini: "Q" } },
     { id: "andersen", titol: "Andersen's Fairy Tales",            curt: "Andersen",      autor: "H. C. Andersen",  color: "#2f5f86", emoji: "❄️", disponible: true, cap1: { titol: "La reina de les neus (1): El mirall del follet", ini: "F" } },
     { id: "nils",     titol: "The Wonderful Adventures of Nils",  curt: "Nils",          autor: "Selma Lagerlöf",  color: "#3b6f9c", emoji: "🪿", disponible: true, cap1: { titol: "El follet", ini: "H" } },
+    { id: "heidi",    titol: "Heidi",                             curt: "Heidi",         autor: "Johanna Spyri",   color: "#8c3f4a", emoji: "🐐", disponible: true, cap1: { titol: "Muntanya amunt", ini: "D" } },
     { id: "willows",  titol: "The Wind in the Willows",           curt: "Willows",       autor: "Kenneth Grahame", color: "#4a6a2a", emoji: "🐸" },
     { id: "nesbit",   titol: "Five Children and It",              curt: "Five Children", autor: "E. Nesbit",       color: "#5e3a78", emoji: "✨" },
   ];
-  const ORDRE_3D = ["oz", "jungla", "peterpan", "mirall", "alice", "princep", "justso", "tresor", "pinotxo", "nadal", "anne", "jardi", "andersen", "nils", "willows", "nesbit"]; // Alícia al mig
+  const ORDRE_3D = ["oz", "jungla", "peterpan", "mirall", "alice", "princep", "justso", "tresor", "pinotxo", "nadal", "anne", "jardi", "andersen", "nils", "heidi", "willows", "nesbit"]; // Alícia al mig
   const PER_ID = Object.fromEntries(LLIBRES.map((l) => [l.id, l]));
 
   // --- preferències ---
@@ -245,6 +246,9 @@
       g.fillStyle = hx; g.fillRect(0, 0, w, h);
     });
 
+    // materials amb shader propi (materials-3d.js); sense WebGL2 o amb ?materials=classics, els d'abans
+    const MAT = window.MATERIALS_3D && window.MATERIALS_3D.actiu(renderer) ? window.MATERIALS_3D : null;
+
     // ---------- sala ----------
     const UNIT_W = 2.3, FONS = 0.45, PLANKA = 0.06;
     const yTop = (i) => 0.12 + 0.62 * i;
@@ -289,22 +293,42 @@
     // ---------- llibres de farciment (instanciats) ----------
     const PALETA = ["#5a2a27", "#2f4a3b", "#2c3e5c", "#6b4a2b", "#4a2c4f", "#7a6a3a", "#8a3b2a", "#264a50", "#3a3a46", "#a0773a", "#6e2f3f", "#3f5a2c"];
     const dades = [];
-    const reservaCentre = { fila: 2, x0: -0.58, x1: 0.58 }; // zona on van els llibres jugables
+    // llibres jugables: el gruix s'ajusta perquè hi càpiguen tots, i el seu tros de lleixa queda lliure de llibres de farciment
+    const SEPARA = 0.014, AMPLE_LLEIXA = UNIT_W - 0.07 - 0.04;
+    let gruixos = ORDRE_3D.map(() => rr(0.095, 0.125));
+    const ampleJugables = () => gruixos.reduce((a, g) => a + g + SEPARA, 0);
+    const maxGruixos = AMPLE_LLEIXA - ORDRE_3D.length * SEPARA;
+    const sumaGruixos = gruixos.reduce((a, g) => a + g, 0);
+    if (sumaGruixos > maxGruixos) gruixos = gruixos.map((g) => (g * maxGruixos) / sumaGruixos);
+    const reservaCentre = { fila: 2, x0: -ampleJugables() / 2 - 0.005, x1: ampleJugables() / 2 + 0.005 };
     [-UNIT_W - 0.07, 0, UNIT_W + 0.07].forEach((cx, u) => {
       const inner = UNIT_W - 0.07 - 0.02;
       for (let fila = 0; fila < 5; fila++) {
         let x = cx - inner / 2 + 0.02;
         const xFi = cx + inner / 2 - 0.02;
+        let buit = 0, anterior = null; // un llibre amb un buit a l'esquerra es pot recolzar en l'anterior
         while (x < xFi - 0.05) {
-          if (u === 1 && fila === reservaCentre.fila && x > reservaCentre.x0 - 0.04 && x < reservaCentre.x1) { x = reservaCentre.x1; continue; }
-          if (rnd() < 0.07) { x += rr(0.08, 0.18); continue; } // buit
-          const t = rr(0.045, 0.11), h = rr(0.3, 0.52), d = rr(0.24, 0.32);
+          if (u === 1 && fila === reservaCentre.fila && x > reservaCentre.x0 - 0.05 && x < reservaCentre.x1) { x = reservaCentre.x1; anterior = null; buit = 0; continue; }
+          if (rnd() < 0.07) { const b = rr(0.08, 0.18); x += b; buit += b; continue; } // buit
+          let t = rr(0.045, 0.11);
+          const h = rr(0.3, 0.52), d = rr(0.24, 0.32);
+          if (u === 1 && fila === reservaCentre.fila && x < reservaCentre.x0) t = Math.min(t, reservaCentre.x0 - x);
           if (x + t > xFi) break;
           dades.push({ x: x + t / 2, y: yTop(fila) + h / 2, z: -d / 2 + rr(-0.025, 0.015), sx: t, sy: h, sz: d, c: PALETA[Math.floor(rnd() * PALETA.length)], a: rnd() < 0.7 });
+          if (MAT && anterior && buit > 0.05 && buit < h * 0.42 && anterior.sy > h * 0.92) {
+            const l = dades[dades.length - 1], g = Math.asin(buit / h); // gira sobre la cantonada de baix a l'esquerra fins a tocar l'anterior
+            l.gir = g;
+            l.x = x + (t / 2) * Math.cos(g) - (h / 2) * Math.sin(g);
+            l.y = yTop(fila) + (t / 2) * Math.sin(g) + (h / 2) * Math.cos(g);
+            anterior = null;
+          } else anterior = dades[dades.length - 1];
+          buit = 0;
           x += t + rr(0.0, 0.006);
         }
       }
     });
+    if (MAT) sala.add(MAT.llibres(THREE, dades));
+    else (function () {
     const geoCub = new THREE.BoxGeometry(1, 1, 1);
     const instLlibres = new THREE.InstancedMesh(geoCub, new THREE.MeshStandardMaterial({ roughness: 0.62, metalness: 0.04 }), dades.length);
     const bandes = dades.filter((d) => d.a);
@@ -323,6 +347,7 @@
     });
     instLlibres.castShadow = instLlibres.receiveShadow = true;
     sala.add(instLlibres, instBandes);
+    })();
 
     // ---------- llibres jugables ----------
     const W = 0.38, H = 0.56, CT = 0.012;
@@ -359,7 +384,11 @@
     function textLlom(def) {
       return canvasTex(140, 720, (g, w, h) => {
         const gr = g.createLinearGradient(0, 0, w, 0);
-        gr.addColorStop(0, "#0d0a08"); gr.addColorStop(0.5, def.color); gr.addColorStop(1, "#0d0a08");
+        if (MAT) { // el llom ja és corbat; una mica més fosc que la tapa perquè el títol es llegeixi bé
+          const to = (k) => "#" + new THREE.Color(def.color).multiplyScalar(k).getHexString();
+          gr.addColorStop(0, to(0.3)); gr.addColorStop(0.25, to(0.62)); gr.addColorStop(0.75, to(0.62)); gr.addColorStop(1, to(0.3));
+        }
+        else { gr.addColorStop(0, "#0d0a08"); gr.addColorStop(0.5, def.color); gr.addColorStop(1, "#0d0a08"); }
         g.fillStyle = gr; g.fillRect(0, 0, w, h);
         g.fillStyle = "#e0b653";
         [34, 44, h - 44, h - 34].forEach((y) => g.fillRect(8, y, w - 16, y % 10 === 4 ? 6 : 3));
@@ -370,7 +399,7 @@
         let px = 60;
         g.font = `${px}px 'Alice', Georgia, serif`;
         while (g.measureText(def.curt).width > h - 200 && px > 20) { px -= 2; g.font = `${px}px 'Alice', Georgia, serif`; }
-        g.fillStyle = "#f1d68a";
+        g.fillStyle = MAT ? "#ffe9ae" : "#f1d68a";
         g.fillText(def.curt, 0, 0);
         g.restore();
         g.font = "34px 'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif";
@@ -421,7 +450,9 @@
       pag.position.x = (CT - 0.005) / 2;
       const dors = new THREE.Mesh(new THREE.BoxGeometry(W, H, CT), mCob);
       dors.position.z = -(t / 2 - CT / 2);
-      const llom = new THREE.Mesh(new THREE.BoxGeometry(CT, H, t), [mCob, mLlom, mCob, mCob, mCob, mCob]);
+      const geoLlom = new THREE.BoxGeometry(CT, H, t, 1, 1, MAT ? 12 : 1);
+      if (MAT) { MAT.corbaLlom(geoLlom, 0.016); MAT.pell(THREE, [mCob, mPortada, mLlom]); }
+      const llom = new THREE.Mesh(geoLlom, [mCob, mLlom, mCob, mCob, mCob, mCob]);
       llom.position.x = -W / 2 + CT / 2;
       const pivot = new THREE.Group();
       pivot.position.set(-W / 2, 0, t / 2 - CT / 2);
@@ -448,11 +479,9 @@
       return { g, pivot, fulls, mats: [mCob, mPortada, mLlom], t };
     }
 
-    // col·loca els 7 llibres al centre del moble central
+    // col·loca els llibres jugables al centre del moble central
     (function () {
-      const gruixos = ORDRE_3D.map(() => rr(0.095, 0.125));
-      const total = gruixos.reduce((a, b) => a + b + 0.014, 0);
-      let x = -total / 2;
+      let x = -ampleJugables() / 2;
       ORDRE_3D.forEach((id, i) => {
         const def = PER_ID[id], t = gruixos[i];
         const L = creaLlibre(def, t);
@@ -463,7 +492,7 @@
         L.g.position.set(L.baseX, L.baseY, L.baseZ);
         L.g.rotation.y = Math.PI / 2;
         L.pull = 0; L.lliure = false;
-        x += t + 0.014;
+        x += t + SEPARA;
         L.g.traverse((m) => { if (m.isMesh) { m.userData.llibre = L; meshosRay.push(m); } });
         sala.add(L.g);
         llibres[id] = L;
@@ -508,7 +537,11 @@
     const taula = new THREE.Group();
     taula.add(box(1.0, 0.06, 0.6, matFusta, 0, 0.82, 0));
     [[-0.45, -0.25], [0.45, -0.25], [-0.45, 0.25], [0.45, 0.25]].forEach(([x, z]) => taula.add(box(0.06, 0.8, 0.06, matFusta, x, 0.4, z)));
-    [[0.34, 0.06, 0.24, 0x7a2f2f, 0.25], [0.3, 0.055, 0.22, 0x2f5a46, -0.12], [0.26, 0.05, 0.2, 0x35507a, 0.08]].forEach(([w, h, d, c, r], i) => {
+    const apilats = [[0.34, 0.06, 0.24, 0x7a2f2f, 0.25], [0.3, 0.055, 0.22, 0x2f5a46, -0.12], [0.26, 0.05, 0.2, 0x35507a, 0.08]];
+    if (MAT) { // ajaguts: el gruix queda en vertical i el llom mira cap al lector
+      let y = 0.85;
+      taula.add(MAT.llibres(THREE, apilats.map(([w, h, d, c, r]) => { y += h; return { x: -0.18, y: y - h / 2, z: 0.02, sx: h, sy: w, sz: d, c, gir: Math.PI / 2, girY: r }; })));
+    } else apilats.forEach(([w, h, d, c, r], i) => {
       const b = box(w, h, d, new THREE.MeshStandardMaterial({ color: c, roughness: 0.6 }), -0.18, 0.85 + h / 2 + i * 0.058, 0.02);
       b.rotation.y = r;
       taula.add(b);
@@ -527,6 +560,8 @@
     taula.position.set(-1.35, 0, 1.0);
     taula.rotation.y = 0.18;
     sala.add(taula);
+
+    if (MAT) MAT.aplica({ THREE, sala, texFusta, paret });
 
     // ---------- llums ----------
     scene.add(new THREE.HemisphereLight(0xffe0b0, 0x2a1a10, 0.5));
@@ -723,7 +758,7 @@
     }
 
     // ---------- bucle ----------
-    let raf = 0, actiu = false, fpsN = 0, fpsT0 = 0, fpsAvisat = false;
+    let raf = 0, actiu = false, fpsN = 0, fpsT0 = 0, fpsAvisat = false, resReduida = false;
     function resize() {
       const w = canvas.clientWidth || window.innerWidth, h = canvas.clientHeight || window.innerHeight;
       renderer.setSize(w, h, false);
@@ -786,8 +821,16 @@
         if (!fpsT0) { fpsT0 = now; fpsN = 0; }
         fpsN++;
         if (now - fpsT0 > 3000) {
-          if (fpsN / ((now - fpsT0) / 1000) < 20) cb.lent();
-          fpsAvisat = true;
+          const fps = fpsN / ((now - fpsT0) / 1000);
+          if (MAT && fps < 40 && !resReduida) { // va just: primer baixem la resolució del 3D i tornem a mesurar
+            resReduida = true;
+            renderer.setPixelRatio(renderer.getPixelRatio() * 0.75);
+            resize();
+            fpsT0 = 0;
+          } else {
+            if (fps < 20) cb.lent();
+            fpsAvisat = true;
+          }
         }
       }
     }
@@ -907,7 +950,7 @@
 
   function avisAviat(def) {
     const a = $("bib-avis");
-    a.textContent = `«${def.titol}» arribarà aviat. De moment, pots llegir Alícia, A través del mirall, El Príncep Feliç, els Contes perquè sí, La Dorothy i el mag d'Oz, les Històries de la jungla, Peter Pan i la Wendy, L'illa del tresor, En Pinotxo, el titella de fusta, Una nadala de fantasmes, Anna de les Teules Verdes, El jardí amagat, La reina de les neus i altres contes o En Nils i les oques salvatges!`;
+    a.textContent = `«${def.titol}» arribarà aviat. De moment, pots llegir Alícia, A través del mirall, El Príncep Feliç, els Contes perquè sí, La Dorothy i el mag d'Oz, les Històries de la jungla, Peter Pan i la Wendy, L'illa del tresor, En Pinotxo, el titella de fusta, Una nadala de fantasmes, Anna de les Teules Verdes, El jardí amagat, La reina de les neus i altres contes, En Nils i les oques salvatges o La Heidi i les muntanyes!`;
     a.hidden = false;
     clearTimeout(avisAviat.t);
     avisAviat.t = setTimeout(() => { a.hidden = true; }, 3200);
