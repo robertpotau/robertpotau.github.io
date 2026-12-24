@@ -153,9 +153,9 @@
    "to": "alegre",
    "en": "\"That's right,\" she said. \"You're in the right humor. You go and scold him. Give him something new to think of. Do go, child, as quick as ever you can.\"",
    "ca": {
-    "facil": "«Molt bé», va dir. «Estàs ben enfadada. Vés-hi i renya'l. Així pensarà en una altra cosa. Corre, nena, ràpid!»",
-    "normal": "«Això, això», va dir. «Estàs en bona disposició. Vés-hi i {esbronca'l|esbroncar}. Dona-li alguna cosa nova en què pensar. Vés-hi, nena, tan de pressa com puguis.»",
-    "ric": "«Això, això», va dir. «Estàs en la disposició justa. Vés-hi i {esbronca'l|esbroncar}. Dona-li alguna cosa nova en què rumiar. Vés-hi, nena, el més de pressa que puguis.»"
+    "facil": "«Molt bé», va dir. «Estàs ben enfadada. Ves-hi i renya'l. Així pensarà en una altra cosa. Corre, nena, ràpid!»",
+    "normal": "«Això, això», va dir. «Estàs en bona disposició. Ves-hi i {esbronca'l|esbroncar}. Dona-li alguna cosa nova en què pensar. Ves-hi, nena, tan de pressa com puguis.»",
+    "ric": "«Això, això», va dir. «Estàs en la disposició justa. Ves-hi i {esbronca'l|esbroncar}. Dona-li alguna cosa nova en què rumiar. Ves-hi, nena, el més de pressa que puguis.»"
    }
   },
   {

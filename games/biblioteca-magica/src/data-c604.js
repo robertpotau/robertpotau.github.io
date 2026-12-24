@@ -1660,7 +1660,7 @@
    "dificultat": 4,
    "lema": "cave",
    "en": "Cave",
-   "definicio": "paraula llatina que vol dir «vés amb compte!»; l'estrella petita avisa així en Peter",
+   "definicio": "paraula llatina que vol dir «ves amb compte!»; l'estrella petita avisa així en Peter",
    "sinonim": "alerta",
    "exemple": "Va cridar «cave!» perquè venia el mestre.",
    "carta": {

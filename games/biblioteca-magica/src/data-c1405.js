@@ -208,9 +208,9 @@
    "to": "nerviós",
    "en": "\"Well now, of course I do. It's terrible lonesome downstairs without you. Just go and smooth things over--that's a good girl.\"",
    "ca": {
-    "facil": "«Home, és clar que sí. Aquí baix es fa molt sol sense tu. Vés a arreglar-ho, així, i seràs una bona nena.»",
-    "normal": "«Home, és clar que sí. Aquí baix es fa molt sol sense tu. Vés a arreglar-ho, així, i seràs una bona nena.»",
-    "ric": "«Home, és clar que sí. Aquí baix es fa molt sol sense tu. Vés a arreglar-ho, així, i seràs una bona nena.»"
+    "facil": "«Home, és clar que sí. Aquí baix es fa molt sol sense tu. Ves a arreglar-ho, així, i seràs una bona nena.»",
+    "normal": "«Home, és clar que sí. Aquí baix es fa molt sol sense tu. Ves a arreglar-ho, així, i seràs una bona nena.»",
+    "ric": "«Home, és clar que sí. Aquí baix es fa molt sol sense tu. Ves a arreglar-ho, així, i seràs una bona nena.»"
    }
   },
   {
@@ -417,9 +417,9 @@
    "to": "calm",
    "en": "\"Laws, yes, run along, child. And you can pick a bouquet of them white June lilies over in the corner if you like.\"",
    "ca": {
-    "facil": "«Ai, mare, és clar que sí, vés, nena. I si vols, pots collir un ramell d'aquells narcisos blancs del racó.»",
-    "normal": "«Ai, mare, és clar que sí, vés, nena. I si vols, pots collir un ramell d'aquells narcisos blancs del racó.»",
-    "ric": "«Ai, mare, és clar que sí, vés, nena. I si vols, pots collir un ramell d'aquells narcisos blancs del racó.»"
+    "facil": "«Ai, mare, és clar que sí, ves, nena. I si vols, pots collir un ramell d'aquells narcisos blancs del racó.»",
+    "normal": "«Ai, mare, és clar que sí, ves, nena. I si vols, pots collir un ramell d'aquells narcisos blancs del racó.»",
+    "ric": "«Ai, mare, és clar que sí, ves, nena. I si vols, pots collir un ramell d'aquells narcisos blancs del racó.»"
    }
   },
   {

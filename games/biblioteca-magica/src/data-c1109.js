@@ -1352,9 +1352,9 @@
    "to": "misteri",
    "en": "\"There is a cord hanging from it,\" said Colin. \"Go and pull it.\"",
    "ca": {
-    "facil": "«Hi ha un cordó penjat», va dir en Colin. «Vés-hi i estira'l.»",
-    "normal": "«Hi ha un cordó penjat», va dir en Colin. «Vés-hi i estira'l.»",
-    "ric": "«Hi ha un cordó penjat», va dir en Colin. «Vés-hi i estira'l.»"
+    "facil": "«Hi ha un cordó penjat», va dir en Colin. «Ves-hi i estira'l.»",
+    "normal": "«Hi ha un cordó penjat», va dir en Colin. «Ves-hi i estira'l.»",
+    "ric": "«Hi ha un cordó penjat», va dir en Colin. «Ves-hi i estira'l.»"
    }
   },
   {

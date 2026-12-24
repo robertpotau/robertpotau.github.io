@@ -84,6 +84,8 @@
     ciutat: "🏙️", camp: "🌾", pare: "👨", mare: "👩", riure: "😄", ales: "🪽",
     // La Heidi i les muntanyes (v1.19)
     cabra: "🐐", avi: "👴", formatge: "🧀", xal: "🧣", doctor: "🩺", prat: "🌼", maleta: "🧳", campanar: "⛪",
+    // La Irene i els follets de la mina (v1.20)
+    pic: "⛏️", torre: "🗼", colom: "🕊️", mina: "🪨", cabdell: "🧶",
   };
   const especialDe = (cap) => ({
     tipus: "especial", categoria: "especial", dificultat: 4, lema: cap.titol.ca, en: cap.titol.en,

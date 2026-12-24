@@ -153,9 +153,9 @@
    "to": "aventura",
    "en": "\"Nun, wenn es so steht, so will ich morgen Ihm und dem tapferen Johann zeigen, wie Gespenster beim Licht aussehen. Schäme Er sich, Sebastian, ein junger, kräftiger Bursch, wie Er ist, vor Gespenstern davonzulaufen! Nun geh Er unverzüglich zu meinem alten Freund, Doktor Classen: meine Empfehlung und er möchte unfehlbar heut Abend neun Uhr bei mir erscheinen; ich sei extra von Paris hergereist, um ihn zu konsultieren. Er müsse die Nacht bei mir wachen, so schlimm sei's; er solle sich richten! Verstanden, Sebastian?\"",
    "ca": {
-    "facil": "«Doncs si és així, demà us ensenyaré, a tu i al valent Johann, quin aspecte tenen els fantasmes amb llum. Fa vergonya, Sebastian! Un noi jove i fort com tu, i fugint de fantasmes! Ara vés de seguida a casa del meu vell amic, el doctor Classen. Saluda'l de part meva i digue-li que vingui sense falta avui a les nou. Digue-li que he vingut expressament de París per consultar-lo. Que ha de vetllar amb mi tota la nit, així de greu és la cosa. Que s'hi prepari! Entesos, Sebastian?»",
-    "normal": "«Doncs bé, si és així, demà us ensenyaré a tu i al valent Johann quina pinta tenen els fantasmes a la llum. Hauries d'avergonyir-te, Sebastian: un noi jove i fort com tu, i fugir de fantasmes! Ara vés sense perdre temps a casa del meu vell amic, el doctor Classen: presenta-li els meus respectes i digue-li que sense falta es presenti a casa aquest vespre a les nou. Que he vingut expressament de París per consultar-lo. Que ha de {vetllar|vetllar} amb mi tota la nit, de tan greu que és la cosa. Que vingui preparat! Entesos, Sebastian?»",
-    "ric": "«Doncs, si és així, demà us ensenyaré a tu i al brau Johann quina cara fan els fantasmes a plena llum. Vergonya t'hauria de fer, Sebastian: un xicot jove i cepat com tu, i fugint d'aparicions! Ara vés volant a casa del meu vell amic, el doctor Classen: saluda'l respectuosament i digue-li que sense falta es presenti aquest vespre a les nou. Que he vingut expressament de París per consultar-lo. Que ha de {vetllar|vetllar} amb mi tota la nit, de tan malament que van les coses. Que vingui ben preparat! Entesos, Sebastian?»"
+    "facil": "«Doncs si és així, demà us ensenyaré, a tu i al valent Johann, quin aspecte tenen els fantasmes amb llum. Fa vergonya, Sebastian! Un noi jove i fort com tu, i fugint de fantasmes! Ara ves de seguida a casa del meu vell amic, el doctor Classen. Saluda'l de part meva i digue-li que vingui sense falta avui a les nou. Digue-li que he vingut expressament de París per consultar-lo. Que ha de vetllar amb mi tota la nit, així de greu és la cosa. Que s'hi prepari! Entesos, Sebastian?»",
+    "normal": "«Doncs bé, si és així, demà us ensenyaré a tu i al valent Johann quina pinta tenen els fantasmes a la llum. Hauries d'avergonyir-te, Sebastian: un noi jove i fort com tu, i fugir de fantasmes! Ara ves sense perdre temps a casa del meu vell amic, el doctor Classen: presenta-li els meus respectes i digue-li que sense falta es presenti a casa aquest vespre a les nou. Que he vingut expressament de París per consultar-lo. Que ha de {vetllar|vetllar} amb mi tota la nit, de tan greu que és la cosa. Que vingui preparat! Entesos, Sebastian?»",
+    "ric": "«Doncs, si és així, demà us ensenyaré a tu i al brau Johann quina cara fan els fantasmes a plena llum. Vergonya t'hauria de fer, Sebastian: un xicot jove i cepat com tu, i fugint d'aparicions! Ara ves volant a casa del meu vell amic, el doctor Classen: saluda'l respectuosament i digue-li que sense falta es presenti aquest vespre a les nou. Que he vingut expressament de París per consultar-lo. Que ha de {vetllar|vetllar} amb mi tota la nit, de tan malament que van les coses. Que vingui ben preparat! Entesos, Sebastian?»"
    }
   },
   {
@@ -417,9 +417,9 @@
    "to": "calm",
    "en": "Jetzt trat der Doktor vor: \"Sesemann, der Fall gehört in mein Gebiet; geh, setz dich einstweilen in deinen Lehnstuhl drinnen, ich will vor allem das Kind hinbringen, wo es hingehört.\"",
    "ca": {
-    "facil": "Llavors el doctor va fer un pas endavant. «Sesemann, aquest cas és cosa meva. Vés, seu un moment a la teva butaca, allà dins. Primer vull portar la nena on li toca ser.»",
-    "normal": "Llavors el doctor es va avançar: «Sesemann, aquest cas és del meu terreny. Vés i seu de moment a la teva butaca, a dins. Abans que res vull portar la criatura allà on li toca.»",
-    "ric": "Llavors el doctor va fer un pas endavant: «Sesemann, aquest cas cau de ple dins el meu terreny. Vés i seu de moment a la butaca, allà dins. Abans de res, vull portar la criatura on li pertoca.»"
+    "facil": "Llavors el doctor va fer un pas endavant. «Sesemann, aquest cas és cosa meva. Ves, seu un moment a la teva butaca, allà dins. Primer vull portar la nena on li toca ser.»",
+    "normal": "Llavors el doctor es va avançar: «Sesemann, aquest cas és del meu terreny. Ves i seu de moment a la teva butaca, a dins. Abans que res vull portar la criatura allà on li toca.»",
+    "ric": "Llavors el doctor va fer un pas endavant: «Sesemann, aquest cas cau de ple dins el meu terreny. Ves i seu de moment a la butaca, allà dins. Abans de res, vull portar la criatura on li pertoca.»"
    }
   },
   {
@@ -913,7 +913,7 @@
   },
   "sense_demora": {
    "tipus": "vocabulari",
-   "categoria": "locució",
+   "categoria": "adverbi",
    "dificultat": 3,
    "lema": "sense demora",
    "en": "ohne Verzug",

@@ -330,8 +330,8 @@
    "en": "\"Well, do as you like,\" said Marilla, who was quite determined not to be surpassed by Mrs. Barry or anybody else. \"Only mind you leave enough room for the dishes and the food.\"",
    "ca": {
     "facil": "«Bé, fes el que vulguis», va dir la Marilla, que no volia quedar per sota de la senyora Barry. «Però deixa prou lloc per a la vaixella i el menjar.»",
-    "normal": "«Bé, fes el que vulguis», va dir la Marilla, que no volia deixar-se superar per la senyora Barry ni per ningú. «Només vés amb compte de deixar prou lloc per a la vaixella i el menjar.»",
-    "ric": "«Bé, fes el que vulguis», va concedir la Marilla, absolutament decidida a no deixar-se superar per la senyora Barry ni per ningú. «Només vés amb compte de deixar prou espai per a la vaixella i per al menjar.»"
+    "normal": "«Bé, fes el que vulguis», va dir la Marilla, que no volia deixar-se superar per la senyora Barry ni per ningú. «Només ves amb compte de deixar prou lloc per a la vaixella i el menjar.»",
+    "ric": "«Bé, fes el que vulguis», va concedir la Marilla, absolutament decidida a no deixar-se superar per la senyora Barry ni per ningú. «Només ves amb compte de deixar prou espai per a la vaixella i per al menjar.»"
    }
   },
   {
@@ -461,9 +461,9 @@
    "to": "indignat",
    "en": "\"Baking powder fiddlesticks! Go and bring me the bottle of vanilla you used.\"",
    "ca": {
-    "facil": "«{Deixa't de romanços|romancos} amb el llevat! Vés a buscar-me l'ampolla de vainilla que has fet servir.»",
-    "normal": "«{Deixa't de romanços|romancos} amb el llevat! Vés a buscar-me l'ampolla de vainilla que has fet servir.»",
-    "ric": "«{Deixa't de romanços|romancos} amb el llevat! Vés a cercar-me l'ampolla de vainilla que has fet servir!»"
+    "facil": "«{Deixa't de romanços|romancos} amb el llevat! Ves a buscar-me l'ampolla de vainilla que has fet servir.»",
+    "normal": "«{Deixa't de romanços|romancos} amb el llevat! Ves a buscar-me l'ampolla de vainilla que has fet servir.»",
+    "ric": "«{Deixa't de romanços|romancos} amb el llevat! Ves a cercar-me l'ampolla de vainilla que has fet servir!»"
    }
   },
   {

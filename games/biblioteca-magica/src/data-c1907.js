@@ -1220,7 +1220,7 @@
   },
   "safata": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "safata",
    "en": "Teebrett",
@@ -1233,7 +1233,7 @@
   },
   "argenteria": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "argenteria",
    "en": "Silberzeug",
@@ -1246,7 +1246,7 @@
   },
   "eixut": {
    "tipus": "vocabulari",
-   "categoria": "caràcter",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "eixut",
    "en": "barsch",
@@ -1259,7 +1259,7 @@
   },
   "apaivagar": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 3,
    "lema": "apaivagar",
    "en": "beschwichtigend",
@@ -1272,7 +1272,7 @@
   },
   "resignacio": {
    "tipus": "vocabulari",
-   "categoria": "sentiment",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "resignació",
    "en": "mit Ergebung",
@@ -1285,7 +1285,7 @@
   },
   "ampit": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "ampit",
    "en": "Gesims",
@@ -1298,7 +1298,7 @@
   },
   "decepcio": {
    "tipus": "vocabulari",
-   "categoria": "sentiment",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "decepció",
    "en": "Enttäuschung",
@@ -1311,7 +1311,7 @@
   },
   "campanar": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "campanar",
    "en": "Kirchturm",
@@ -1324,7 +1324,7 @@
   },
   "orguenet": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "orguenet",
    "en": "Drehorgel",
@@ -1337,7 +1337,7 @@
   },
   "estampa": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "estampa",
    "en": "Bildchen",
@@ -1350,7 +1350,7 @@
   },
   "garlanda": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "garlanda",
    "en": "Kränzchen",
@@ -1363,7 +1363,7 @@
   },
   "grinyolar": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "grinyolar",
    "en": "knarrende",
@@ -1376,7 +1376,7 @@
   },
   "campaner": {
    "tipus": "vocabulari",
-   "categoria": "persona",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "campaner",
    "en": "Türmer",
@@ -1389,7 +1389,7 @@
   },
   "faldo": {
    "tipus": "vocabulari",
-   "categoria": "roba",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "faldó",
    "en": "Rockschoß",
@@ -1402,7 +1402,7 @@
   },
   "implorant": {
    "tipus": "vocabulari",
-   "categoria": "sentiment",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "implorant",
    "en": "flehentlich",
@@ -1415,7 +1415,7 @@
   },
   "teulada": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "teulada",
    "en": "Dächern",
@@ -1428,7 +1428,7 @@
   },
   "desanimat": {
    "tipus": "vocabulari",
-   "categoria": "sentiment",
+   "categoria": "adjectiu",
    "dificultat": 1,
    "lema": "desanimat",
    "en": "niedergeschlagen",
@@ -1441,7 +1441,7 @@
   },
   "grunyir": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "grunyir",
    "en": "knurrte",
@@ -1454,7 +1454,7 @@
   },
   "enjogassat": {
    "tipus": "vocabulari",
-   "categoria": "caràcter",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "enjogassat",
    "en": "rastlos",
@@ -1467,7 +1467,7 @@
   },
   "desempallegar": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 4,
    "lema": "desempallegar-se",
    "en": "loszuwerden",
@@ -1480,7 +1480,7 @@
   },
   "amanyagar": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "amanyagar",
    "en": "streichelte",
@@ -1493,7 +1493,7 @@
   },
   "llauto": {
    "tipus": "vocabulari",
-   "categoria": "material",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "llautó",
    "en": "Messing",
@@ -1506,7 +1506,7 @@
   },
   "solemne": {
    "tipus": "vocabulari",
-   "categoria": "caràcter",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "solemne",
    "en": "feierlich-ernsten",
@@ -1519,7 +1519,7 @@
   },
   "inaudit": {
    "tipus": "vocabulari",
-   "categoria": "caràcter",
+   "categoria": "adjectiu",
    "dificultat": 4,
    "lema": "inaudit",
    "en": "beispiellose",
@@ -1532,7 +1532,7 @@
   },
   "abominable": {
    "tipus": "vocabulari",
-   "categoria": "caràcter",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "abominable",
    "en": "greulichen",
@@ -1545,7 +1545,7 @@
   },
   "forrellat": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "forrellat",
    "en": "riegelte die Türen zu",
@@ -1558,7 +1558,7 @@
   },
   "escletxa": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "escletxa",
    "en": "Spältchen",
@@ -1571,7 +1571,7 @@
   },
   "sermo": {
    "tipus": "vocabulari",
-   "categoria": "parlar",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "sermó",
    "en": "Strafrede",
@@ -1584,7 +1584,7 @@
   },
   "esgotat": {
    "tipus": "vocabulari",
-   "categoria": "sentiment",
+   "categoria": "adjectiu",
    "dificultat": 1,
    "lema": "esgotat",
    "en": "erschöpft",

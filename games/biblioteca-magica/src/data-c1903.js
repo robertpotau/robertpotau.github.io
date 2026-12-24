@@ -704,8 +704,8 @@
    "en": "\"Jetzt gehst du ins Wasser und ich in den Stall und hole Milch, und nachher kommen wir hinein zusammen in die Hütte und essen zu Nacht, dann sag ich dir's.\"",
    "ca": {
     "facil": "«Ara vas a rentar-te i jo vaig a l'estable a buscar llet. Després entrem a la cabana, sopem i t'ho explico.»",
-    "normal": "«Ara tu vés a rentar-te, que jo aniré a l'estable a buscar la llet, i després entrem plegats a la cabana i sopem, i llavors t'ho diré.»",
-    "ric": "«Ara tu vés a rentar-te, que jo aniré a l'estable a buscar la llet, i després entrem plegats a la cabana i sopem, i llavors t'ho diré.»"
+    "normal": "«Ara tu ves a rentar-te, que jo aniré a l'estable a buscar la llet, i després entrem plegats a la cabana i sopem, i llavors t'ho diré.»",
+    "ric": "«Ara tu ves a rentar-te, que jo aniré a l'estable a buscar la llet, i després entrem plegats a la cabana i sopem, i llavors t'ho diré.»"
    }
   },
   {
@@ -913,7 +913,7 @@
   },
   "calze": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "calze",
    "en": "Kelch",
@@ -926,7 +926,7 @@
   },
   "primavera": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "primavera",
    "en": "Himmelsschlüsselchen",
@@ -939,7 +939,7 @@
   },
   "genciana": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "genciana",
    "en": "Enzian",
@@ -952,7 +952,7 @@
   },
   "timba": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "timba",
    "en": "Felsenkluft",
@@ -965,7 +965,7 @@
   },
   "precipici": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "precipici",
    "en": "Abgrund",
@@ -978,7 +978,7 @@
   },
   "ratxada": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "ratxada",
    "en": "Windstoß",
@@ -991,7 +991,7 @@
   },
   "escarpat": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "escarpat",
    "en": "schroff",
@@ -1004,7 +1004,7 @@
   },
   "congesta": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "congesta",
    "en": "Schneefeld",
@@ -1017,7 +1017,7 @@
   },
   "campaneta": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "campaneta",
    "en": "Glockenblümchen",
@@ -1030,7 +1030,7 @@
   },
   "esgarip": {
    "tipus": "vocabulari",
-   "categoria": "so",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "esgarip",
    "en": "Geschrei",
@@ -1069,7 +1069,7 @@
   },
   "picarol": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "picarol",
    "en": "Glöckchen",
@@ -1082,7 +1082,7 @@
   },
   "indignat": {
    "tipus": "vocabulari",
-   "categoria": "sentiment",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "indignat",
    "en": "entrüstet",
@@ -1108,7 +1108,7 @@
   },
   "roent": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "roent",
    "en": "glühend",
@@ -1121,7 +1121,7 @@
   },
   "jac": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "jaç",
    "en": "Lager",
@@ -1134,7 +1134,7 @@
   },
   "resplendent": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "resplendent",
    "en": "leuchtend",
@@ -1173,7 +1173,7 @@
   },
   "fragancia": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "fragància",
    "en": "Wohlgeruch",
@@ -1199,7 +1199,7 @@
   },
   "agosarat": {
    "tipus": "vocabulari",
-   "categoria": "caràcter",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "agosarat",
    "en": "keck",
@@ -1238,7 +1238,7 @@
   },
   "esmorteit": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "esmorteït",
    "en": "erloschen",
@@ -1251,7 +1251,7 @@
   },
   "entrebanc": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "entrebanc",
    "en": "Anstoß",

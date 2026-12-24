@@ -65,9 +65,9 @@
    "to": "tensio",
    "en": "\"Go away!\" cried Mary. \"I don't want boys. Go away!\"",
    "ca": {
-    "facil": "«Vés-te'n!», va cridar la Mary. «No vull nens. Vés-te'n!»",
-    "normal": "«Vés-te'n!», va cridar la Mary. «No vull nens. Vés-te'n!»",
-    "ric": "«Vés-te'n!», va cridar la Mary. «No vull nens. Vés-te'n!»"
+    "facil": "«Ves-te'n!», va cridar la Mary. «No vull nens. Ves-te'n!»",
+    "normal": "«Ves-te'n!», va cridar la Mary. «No vull nens. Ves-te'n!»",
+    "ric": "«Ves-te'n!», va cridar la Mary. «No vull nens. Ves-te'n!»"
    }
   },
   {

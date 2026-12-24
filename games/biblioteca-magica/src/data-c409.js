@@ -142,9 +142,9 @@
    "to": "tensio",
    "en": "\"So I did. I don't care who kills her. But until she is dead I will not grant your wish. Now go, and do not seek me again until you have earned the brains you so greatly desire.\"",
    "ca": {
-    "facil": "«Així ho vaig fer. No m'importa qui la mati. Però fins que sigui morta no et concediré el desig. Ara vés-te'n, i no em tornis a buscar fins que t'hagis guanyat el cervell que tant desitges.»",
-    "normal": "«Així ho vaig fer. No m'importa qui la mati. Però fins que sigui morta no et concediré el desig. Ara vés-te'n, i no em tornis a buscar fins que t'hagis guanyat el cervell que tant desitges.»",
-    "ric": "«Així ho vaig fer. No m'importa qui la mati. Però fins que sigui morta no et concediré el desig. Ara vés-te'n, i no em tornis a buscar fins que t'hagis guanyat el cervell que tant {cobeges|cobejar}.»"
+    "facil": "«Així ho vaig fer. No m'importa qui la mati. Però fins que sigui morta no et concediré el desig. Ara ves-te'n, i no em tornis a buscar fins que t'hagis guanyat el cervell que tant desitges.»",
+    "normal": "«Així ho vaig fer. No m'importa qui la mati. Però fins que sigui morta no et concediré el desig. Ara ves-te'n, i no em tornis a buscar fins que t'hagis guanyat el cervell que tant desitges.»",
+    "ric": "«Així ho vaig fer. No m'importa qui la mati. Però fins que sigui morta no et concediré el desig. Ara ves-te'n, i no em tornis a buscar fins que t'hagis guanyat el cervell que tant {cobeges|cobejar}.»"
    }
   },
   {

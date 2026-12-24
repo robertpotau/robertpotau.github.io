@@ -528,7 +528,7 @@
    "en": "trampled upon",
    "definicio": "posar el peu a sobre d'alguna cosa o d'algú, i aixafar-lo",
    "sinonim": "xafar",
-   "exemple": "Vés amb compte de no trepitjar les flors.",
+   "exemple": "Ves amb compte de no trepitjar les flors.",
    "carta": {
     "motiu": "peu"
    }

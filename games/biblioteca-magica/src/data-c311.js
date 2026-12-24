@@ -582,9 +582,9 @@
    "to": "tensio",
    "en": "\"Take care of yourself!\" screamed the White Queen, seizing Alice's hair with both her hands. \"Something's going to happen!\"",
    "ca": {
-    "facil": "«Vés amb compte!», va cridar la Reina Blanca, agafant els cabells de l'Alícia amb les dues mans. «Alguna cosa passarà!»",
-    "normal": "«Vés amb compte!», va cridar la Reina Blanca, agafant els cabells de l'Alícia amb les dues mans. «Alguna cosa passarà!»",
-    "ric": "«Vés amb compte!», va cridar la Reina Blanca, agafant els cabells de l'Alícia amb les dues mans. «Alguna cosa passarà!»"
+    "facil": "«Ves amb compte!», va cridar la Reina Blanca, agafant els cabells de l'Alícia amb les dues mans. «Alguna cosa passarà!»",
+    "normal": "«Ves amb compte!», va cridar la Reina Blanca, agafant els cabells de l'Alícia amb les dues mans. «Alguna cosa passarà!»",
+    "ric": "«Ves amb compte!», va cridar la Reina Blanca, agafant els cabells de l'Alícia amb les dues mans. «Alguna cosa passarà!»"
    }
   },
   {

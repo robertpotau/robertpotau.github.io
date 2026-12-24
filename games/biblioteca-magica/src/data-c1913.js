@@ -451,7 +451,7 @@
   },
   "deu_vos_guard": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "Déu vos guard",
    "en": "Grüß Gott",
@@ -464,7 +464,7 @@
   },
   "jornaler_home": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "jornaler",
    "en": "Knecht, Tagelöhner",
@@ -477,7 +477,7 @@
   },
   "pellofa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "pellofa",
    "en": "Treber",
@@ -490,7 +490,7 @@
   },
   "penediment_noi": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "penediment",
    "en": "Reue",
@@ -503,7 +503,7 @@
   },
   "vedell_gras": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "vedell gras",
    "en": "das gemästete Kalb",
@@ -542,7 +542,7 @@
   },
   "parrac": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "parrac",
    "en": "Fetzen",
@@ -568,7 +568,7 @@
   },
   "escaleta_fusta": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "escaleta",
    "en": "die kleine Leiter",
@@ -581,7 +581,7 @@
   },
   "llumet_oli": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "llum d'oli",
    "en": "Lämpchen",
@@ -594,7 +594,7 @@
   },
   "mans_juntes": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "mans juntes",
    "en": "gefaltete Hände",
@@ -607,7 +607,7 @@
   },
   "cap_cot": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adverbi",
    "dificultat": 3,
    "lema": "cap cot",
    "en": "mit gesenktem Haupte",
@@ -620,7 +620,7 @@
   },
   "benaurat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 4,
    "lema": "benaurat",
    "en": "selig",
@@ -646,7 +646,7 @@
   },
   "repic": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "repic",
    "en": "Glocken, Geläut",
@@ -659,7 +659,7 @@
   },
   "casaca_jac": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "casaca",
    "en": "der Rock",
@@ -672,7 +672,7 @@
   },
   "cantor_cor": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "cantor",
    "en": "Vorsänger",
@@ -685,7 +685,7 @@
   },
   "lloanca": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "lloança",
    "en": "Loben",
@@ -698,7 +698,7 @@
   },
   "corpres_emocio": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 4,
    "lema": "corprès",
    "en": "ergriffen",
@@ -711,7 +711,7 @@
   },
   "rectoria_casa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "rectoria",
    "en": "Pfarrhaus",
@@ -724,7 +724,7 @@
   },
   "inusitat_fet": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 4,
    "lema": "inusitat",
    "en": "ungewohnt",
@@ -737,7 +737,7 @@
   },
   "acollida_rebuda": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "acollida",
    "en": "Empfang",
@@ -750,7 +750,7 @@
   },
   "rebec_vell": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "rebec",
    "en": "widerspenstig",
@@ -763,7 +763,7 @@
   },
   "delicada_nena": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 1,
    "lema": "delicat",
    "en": "zart",
@@ -776,7 +776,7 @@
   },
   "vetllada_hivern": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "vetllada",
    "en": "Winterabendstündchen",
@@ -789,7 +789,7 @@
   },
   "guirigall": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "guirigall",
    "en": "ein rechter Lärm",
@@ -802,7 +802,7 @@
   },
   "prec_demanda": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "prec",
    "en": "Bitte",
@@ -815,7 +815,7 @@
   },
   "greuge_mal": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "greuge",
    "en": "zuleid getan",
@@ -841,7 +841,7 @@
   },
   "sentencia_judici": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "sentència",
    "en": "Urteil",
@@ -854,7 +854,7 @@
   },
   "complaenca": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "complaença",
    "en": "wohlgefällig",
@@ -867,7 +867,7 @@
   },
   "avinentesa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "avinentesa",
    "en": "Gelegenheit",
@@ -880,7 +880,7 @@
   },
   "atrafegat_noi": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "atrafegat",
    "en": "pressiert",
@@ -893,7 +893,7 @@
   },
   "endiumenjat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "endiumenjat",
    "en": "sonntäglich",

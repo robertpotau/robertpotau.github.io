@@ -571,9 +571,9 @@
    "to": "tensio",
    "en": "\"Now look here!\" he said sharply. \"Don't tha' ask so many questions. Tha'rt th' worst wench for askin' questions I've ever come across. Get thee gone an' play thee. I've done talkin' for today.\"",
    "ca": {
-    "facil": "«Escolta!», va dir amb duresa. «No em facis tantes preguntes! Ets qui més en fa de totes les que conec. Vés-te'n a {escampar la boira|escampar_la_boira} i juga. Per avui ja he parlat prou.»",
-    "normal": "«Escolta!», va dir amb duresa. «No em facis tantes preguntes. Ets la nena que més preguntes fa que he vist mai. Vés a {escampar la boira|escampar_la_boira} i juga. Per avui ja he acabat de parlar.»",
-    "ric": "«Escolta!», va dir amb aspror. «No em facis tantes preguntes. Ets la xicota més preguntadora que he conegut mai. Vés a {escampar la boira|escampar_la_boira} i juga. Per avui ja n'he tingut prou, de xerrar.»"
+    "facil": "«Escolta!», va dir amb duresa. «No em facis tantes preguntes! Ets qui més en fa de totes les que conec. Ves-te'n a {escampar la boira|escampar_la_boira} i juga. Per avui ja he parlat prou.»",
+    "normal": "«Escolta!», va dir amb duresa. «No em facis tantes preguntes. Ets la nena que més preguntes fa que he vist mai. Ves a {escampar la boira|escampar_la_boira} i juga. Per avui ja he acabat de parlar.»",
+    "ric": "«Escolta!», va dir amb aspror. «No em facis tantes preguntes. Ets la xicota més preguntadora que he conegut mai. Ves a {escampar la boira|escampar_la_boira} i juga. Per avui ja n'he tingut prou, de xerrar.»"
    }
   },
   {
@@ -1300,7 +1300,7 @@
    "en": "get thee gone",
    "definicio": "marxar d'un lloc; es diu a algú a qui es fa fora perquè fa nosa",
    "sinonim": "marxar",
-   "exemple": "Ja n'estic cansat: vés a escampar la boira!",
+   "exemple": "Ja n'estic cansat: ves a escampar la boira!",
    "carta": {
     "motiu": "vent"
    }

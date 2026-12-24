@@ -395,9 +395,9 @@
    "to": "calm",
    "en": "Then the Woman laughed and said, 'You are the Cat who walks by himself, and all places are alike to you. Your are neither a friend nor a servant. You have said it yourself. Go away and walk by yourself in all places alike.'",
    "ca": {
-    "facil": "Aleshores la Dona va riure i va dir: «Tu ets el Gat que va tot sol, i tots els llocs són iguals per a tu. No ets ni amic ni servent. Ho has dit tu mateix. Vés-te'n i camina tot sol per tots els llocs per igual.»",
-    "normal": "Llavors la Dona va riure i va dir: «Tu ets el Gat que va tot sol, i tots els llocs són iguals per a tu. No ets ni amic ni servent. Ho has dit tu mateix. Vés-te'n i camina tot sol per tots els llocs per igual.»",
-    "ric": "Llavors la Dona va riure i va dir: «Tu ets el Gat que va tot sol, i tots els llocs són iguals per a tu. No ets ni amic ni servent. Ho has dit tu mateix. Vés-te'n, doncs, i camina tot sol per tots els llocs per igual.»"
+    "facil": "Aleshores la Dona va riure i va dir: «Tu ets el Gat que va tot sol, i tots els llocs són iguals per a tu. No ets ni amic ni servent. Ho has dit tu mateix. Ves-te'n i camina tot sol per tots els llocs per igual.»",
+    "normal": "Llavors la Dona va riure i va dir: «Tu ets el Gat que va tot sol, i tots els llocs són iguals per a tu. No ets ni amic ni servent. Ho has dit tu mateix. Ves-te'n i camina tot sol per tots els llocs per igual.»",
+    "ric": "Llavors la Dona va riure i va dir: «Tu ets el Gat que va tot sol, i tots els llocs són iguals per a tu. No ets ni amic ni servent. Ho has dit tu mateix. Ves-te'n, doncs, i camina tot sol per tots els llocs per igual.»"
    }
   },
   {

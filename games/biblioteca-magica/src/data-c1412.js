@@ -45,7 +45,7 @@
    "ca": {
     "facil": "«S'ha {desmaiat|desmaiar}», va dir la Marilla, sense alè. «Anna, corre a buscar en Martin, de pressa, de pressa! És a la quadra!»",
     "normal": "«S'ha {desmaiat|desmaiar}», va dir la Marilla, panteixant. «Anna, corre a buscar en Martin, depressa, depressa! És a la quadra!»",
-    "ric": "«S'ha {desmaiat|desmaiar}», va dir la Marilla entre esbufecs. «Anna, vés a buscar en Martin, corre, corre! És a la quadra!»"
+    "ric": "«S'ha {desmaiat|desmaiar}», va dir la Marilla entre esbufecs. «Anna, ves a buscar en Martin, corre, corre! És a la quadra!»"
    }
   },
   {

@@ -251,9 +251,9 @@
    "to": "tensio",
    "en": "“Well, it’s got no business there, at any rate: go and take it away!”",
    "ca": {
-    "facil": "«Bé, doncs allà no hi ha de ser! Vés i treu-lo!»",
-    "normal": "«Bé, sigui com sigui, no hi pinta res, allà; vés i treu-lo!»",
-    "ric": "«Bé, sigui com sigui, allà no {hi pinta res|no_hi_pinta_res}; vés i fes-lo fora!»"
+    "facil": "«Bé, doncs allà no hi ha de ser! Ves i treu-lo!»",
+    "normal": "«Bé, sigui com sigui, no hi pinta res, allà; ves i treu-lo!»",
+    "ric": "«Bé, sigui com sigui, allà no {hi pinta res|no_hi_pinta_res}; ves i fes-lo fora!»"
    }
   },
   {

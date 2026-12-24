@@ -549,9 +549,9 @@
    "to": "tensio",
    "en": "\"I do not know,\" said the Head; \"but that is my answer, and until the Wicked Witch dies you will not see your uncle and aunt again. Remember that the Witch is Wicked—tremendously Wicked—and ought to be killed. Now go, and do not ask to see me again until you have done your task.\"",
    "ca": {
-    "facil": "«No ho sé», va dir el Cap; «però aquesta és la meva resposta, i fins que la Bruixa Dolenta no mori no tornaràs a veure el teu oncle i la teva tia. Recorda que la Bruixa és Dolenta, terriblement Dolenta, i que cal matar-la. Ara vés-te'n, i no demanis veure'm més fins que hagis fet la teva tasca.»",
-    "normal": "«No ho sé», va dir el Cap; «però aquesta és la meva resposta, i fins que la Bruixa Dolenta no mori no tornaràs a veure el teu oncle i la teva tia. Recorda que la Bruixa és Dolenta, terriblement Dolenta, i que cal matar-la. Ara vés-te'n, i no demanis veure'm més fins que hagis fet la teva tasca.»",
-    "ric": "«No ho sé», va dir el Cap; «però aquesta és la meva resposta, i fins que la Bruixa Dolenta no sigui morta no tornaràs a veure el teu oncle i la teva tia. Recorda que la Bruixa és Dolenta, terriblement Dolenta, i que mereix la mort. Ara vés-te'n, i no demanis tornar-me a veure fins que hagis complert la teva missió.»"
+    "facil": "«No ho sé», va dir el Cap; «però aquesta és la meva resposta, i fins que la Bruixa Dolenta no mori no tornaràs a veure el teu oncle i la teva tia. Recorda que la Bruixa és Dolenta, terriblement Dolenta, i que cal matar-la. Ara ves-te'n, i no demanis veure'm més fins que hagis fet la teva tasca.»",
+    "normal": "«No ho sé», va dir el Cap; «però aquesta és la meva resposta, i fins que la Bruixa Dolenta no mori no tornaràs a veure el teu oncle i la teva tia. Recorda que la Bruixa és Dolenta, terriblement Dolenta, i que cal matar-la. Ara ves-te'n, i no demanis veure'm més fins que hagis fet la teva tasca.»",
+    "ric": "«No ho sé», va dir el Cap; «però aquesta és la meva resposta, i fins que la Bruixa Dolenta no sigui morta no tornaràs a veure el teu oncle i la teva tia. Recorda que la Bruixa és Dolenta, terriblement Dolenta, i que mereix la mort. Ara ves-te'n, i no demanis tornar-me a veure fins que hagis complert la teva missió.»"
    }
   },
   {

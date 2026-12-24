@@ -494,9 +494,9 @@
    "to": "misteri",
    "en": "\"Beware the Jabberwock, my son!\nThe jaws that bite, the claws that catch!\nBeware the Jubjub bird, and shun\nThe frumious Bandersnatch!\"",
    "ca": {
-    "facil": "Vés amb compte amb el {Xerrafera|xerrafera}, fill meu!\nTé dents que mosseguen, urpes per agafar!\nFuig de l'ocell {Jubjub|jubjub}, que és perill greu,\ni del furiós {Bandersnatch|bandersnatch}, no et deixis atrapar!",
-    "normal": "Vés amb compte amb el {Xerrafera|xerrafera}, fill meu!\nTé dents que mosseguen, urpes per agafar!\nFuig de l'ocell {Jubjub|jubjub}, que és perill greu,\ni del furiós {Bandersnatch|bandersnatch}, no et deixis atrapar!",
-    "ric": "Vés amb compte amb el {Xerrafera|xerrafera}, fill meu!\nTé dents que mosseguen, urpes per agafar!\nFuig de l'ocell {Jubjub|jubjub}, que és perill greu,\ni del furiós {Bandersnatch|bandersnatch}, no et deixis atrapar!"
+    "facil": "Ves amb compte amb el {Xerrafera|xerrafera}, fill meu!\nTé dents que mosseguen, urpes per agafar!\nFuig de l'ocell {Jubjub|jubjub}, que és perill greu,\ni del furiós {Bandersnatch|bandersnatch}, no et deixis atrapar!",
+    "normal": "Ves amb compte amb el {Xerrafera|xerrafera}, fill meu!\nTé dents que mosseguen, urpes per agafar!\nFuig de l'ocell {Jubjub|jubjub}, que és perill greu,\ni del furiós {Bandersnatch|bandersnatch}, no et deixis atrapar!",
+    "ric": "Ves amb compte amb el {Xerrafera|xerrafera}, fill meu!\nTé dents que mosseguen, urpes per agafar!\nFuig de l'ocell {Jubjub|jubjub}, que és perill greu,\ni del furiós {Bandersnatch|bandersnatch}, no et deixis atrapar!"
    }
   },
   {

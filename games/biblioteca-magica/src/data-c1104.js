@@ -407,7 +407,7 @@
    "en": "\"He's a conceited one,\" he chuckled. \"He likes to hear folk talk about him. An' curious--bless me, there never was his like for curiosity an' meddlin'. He's always comin' to see what I'm plantin'. He knows all th' things Mester Craven never troubles hissel' to find out. He's th' head gardener, he is.\"",
    "ca": {
     "facil": "«És molt {cofoi|cofoi}», va riure. «Li agrada que la gent parli d'ell. I és molt {tafaner|tafaner}. Sempre ve a veure què planto. Sap tot el que el senyor Craven no s'ha molestat mai d'esbrinar. El jardiner en cap és ell.»",
-    "normal": "«És un {cofoi|cofoi}», va riure per sota el nas. «Li agrada sentir que la gent parla d'ell. I curiós… ai, mare, no se n'ha vist mai cap altre de tan {tafaner|tafaner}. Sempre ve a veure què planto. Sap totes les coses que el senyor Craven no s'ha preocupat mai d'esbrinar. El jardiner en cap és ell, vés.»",
+    "normal": "«És un {cofoi|cofoi}», va riure per sota el nas. «Li agrada sentir que la gent parla d'ell. I curiós… ai, mare, no se n'ha vist mai cap altre de tan {tafaner|tafaner}. Sempre ve a veure què planto. Sap totes les coses que el senyor Craven no s'ha preocupat mai d'esbrinar. El jardiner en cap és ell, ves.»",
     "ric": "«És un {cofoi|cofoi} de mena», va riure sota el nas. «Es delecta que la gent parli d'ell. I curiós… ai, mare, no n'hi ha hagut mai cap altre de tan {tafaner|tafaner}. Sempre ve a veure què planto. Sap totes les coses que el senyor Craven no s'ha dignat mai a esbrinar. El jardiner en cap és ell, ben mirat.»"
    }
   },
@@ -813,9 +813,9 @@
    "to": "serio",
    "en": "\"None as anyone can find, an' none as is anyone's business. Don't you be a meddlesome wench an' poke your nose where it's no cause to go. Here, I must go on with my work. Get you gone an' play you. I've no more time.\"",
    "ca": {
-    "facil": "«Cap que ningú pugui trobar, i no és cosa de ningú. No siguis una nena {tafanera|tafaner}, ni {fiquis el nas|ficar_el_nas} on no et toca. Vés-te'n a jugar. No tinc temps.»",
-    "normal": "«Cap que ningú pugui trobar, i cap que sigui cosa de ningú. No siguis una nena {tafanera|tafaner} ni vagis a {ficar el nas|ficar_el_nas} on no et toca. Au, que he de continuar la feina. Vés-te'n a jugar. No tinc més temps.»",
-    "ric": "«Cap que ningú pugui trobar, ni cap que sigui cosa de ningú. No siguis una nena {tafanera|tafaner} ni vagis a {ficar el nas|ficar_el_nas} on no et toca. Au, que he de seguir amb la feina. Vés-te'n a jugar, vinga, que no tinc més temps.»"
+    "facil": "«Cap que ningú pugui trobar, i no és cosa de ningú. No siguis una nena {tafanera|tafaner}, ni {fiquis el nas|ficar_el_nas} on no et toca. Ves-te'n a jugar. No tinc temps.»",
+    "normal": "«Cap que ningú pugui trobar, i cap que sigui cosa de ningú. No siguis una nena {tafanera|tafaner} ni vagis a {ficar el nas|ficar_el_nas} on no et toca. Au, que he de continuar la feina. Ves-te'n a jugar. No tinc més temps.»",
+    "ric": "«Cap que ningú pugui trobar, ni cap que sigui cosa de ningú. No siguis una nena {tafanera|tafaner} ni vagis a {ficar el nas|ficar_el_nas} on no et toca. Au, que he de seguir amb la feina. Ves-te'n a jugar, vinga, que no tinc més temps.»"
    }
   },
   {

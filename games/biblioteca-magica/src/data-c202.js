@@ -340,9 +340,9 @@
    "to": "misteri",
    "en": "'That's made a-purpose,' said the Djinn, 'all because you missed those three days. You will be able to work now for three days without eating, because you can live on your humph; and don't you ever say I never did anything for you. Come out of the Desert and go to the Three, and behave. Humph yourself!'",
    "ca": {
-    "facil": "«Està feta expressament», va dir el Geni, «per aquells tres dies que has perdut. Ara podràs treballar tres dies sense menjar, perquè pots viure de la gepa. I no diguis mai que no he fet res per tu. Surt del Desert, vés cap als Tres i porta't bé. Gepa't tu mateix!»",
-    "normal": "«Està feta expressament», va dir el Geni, «per aquells tres dies que has perdut. Ara podràs treballar tres dies sense menjar, perquè pots viure de la gepa; i no diguis mai que no he fet res per tu. Surt del Desert, vés cap als Tres i porta't bé. Gepa't tu mateix!»",
-    "ric": "«Està feta expressament», va dir el Geni, «per aquells tres dies que has perdut. Ara podràs treballar tres dies sense menjar, perquè pots viure de la gepa; i no diguis mai que no he fet res per tu. Surt del Desert, vés cap als Tres i porta't bé. Gepa't tu mateix!»"
+    "facil": "«Està feta expressament», va dir el Geni, «per aquells tres dies que has perdut. Ara podràs treballar tres dies sense menjar, perquè pots viure de la gepa. I no diguis mai que no he fet res per tu. Surt del Desert, ves cap als Tres i porta't bé. Gepa't tu mateix!»",
+    "normal": "«Està feta expressament», va dir el Geni, «per aquells tres dies que has perdut. Ara podràs treballar tres dies sense menjar, perquè pots viure de la gepa; i no diguis mai que no he fet res per tu. Surt del Desert, ves cap als Tres i porta't bé. Gepa't tu mateix!»",
+    "ric": "«Està feta expressament», va dir el Geni, «per aquells tres dies que has perdut. Ara podràs treballar tres dies sense menjar, perquè pots viure de la gepa; i no diguis mai que no he fet res per tu. Surt del Desert, ves cap als Tres i porta't bé. Gepa't tu mateix!»"
    }
   },
   {

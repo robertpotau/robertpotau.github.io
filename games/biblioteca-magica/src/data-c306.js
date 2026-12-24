@@ -1275,9 +1275,9 @@
    "to": "misteri",
    "en": "The little fishes' answer was\n'We cannot do it, Sir, because—'\"",
    "ca": {
-    "facil": "La resposta dels peixets, vés a saber què:\n«No podem fer-ho, senyor, perquè…»",
-    "normal": "La resposta dels peixets, vés a saber què:\n«No podem fer-ho, senyor, perquè…»",
-    "ric": "La resposta dels peixets, vés a saber què:\n«No podem fer-ho, senyor, perquè…»"
+    "facil": "La resposta dels peixets, ves a saber què:\n«No podem fer-ho, senyor, perquè…»",
+    "normal": "La resposta dels peixets, ves a saber què:\n«No podem fer-ho, senyor, perquè…»",
+    "ric": "La resposta dels peixets, ves a saber què:\n«No podem fer-ho, senyor, perquè…»"
    }
   },
   {

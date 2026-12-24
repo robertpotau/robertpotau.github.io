@@ -362,9 +362,9 @@
    "to": "alegre",
    "en": "\"Put on tha' things and run an' skip out o' doors,\" said Martha. \"Mother said I must tell you to keep out o' doors as much as you could, even when it rains a bit, so as tha' wrap up warm.\"",
    "ca": {
-    "facil": "«Posa't l'abric i vés a saltar a fora», va dir la Martha. «La mare diu que surtis tant com puguis, encara que plogui una mica. Però abriga't bé.»",
-    "normal": "«Posa't les teves coses i vés a córrer i a saltar a fora», va dir la Martha. «La mare m'ha dit que et digués que sortissis a l'aire lliure tant com puguis, fins i tot quan plou una mica, però que t'abriguis bé.»",
-    "ric": "«Posa't les teves coses i vés a córrer i a saltar a fora», va dir la Martha. «La mare m'ha dit que et digués que sortissis a l'aire lliure tant com puguis, fins i tot quan plou una mica, però que t'abriguis bé.»"
+    "facil": "«Posa't l'abric i ves a saltar a fora», va dir la Martha. «La mare diu que surtis tant com puguis, encara que plogui una mica. Però abriga't bé.»",
+    "normal": "«Posa't les teves coses i ves a córrer i a saltar a fora», va dir la Martha. «La mare m'ha dit que et digués que sortissis a l'aire lliure tant com puguis, fins i tot quan plou una mica, però que t'abriguis bé.»",
+    "ric": "«Posa't les teves coses i ves a córrer i a saltar a fora», va dir la Martha. «La mare m'ha dit que et digués que sortissis a l'aire lliure tant com puguis, fins i tot quan plou una mica, però que t'abriguis bé.»"
    }
   },
   {
@@ -450,9 +450,9 @@
    "to": "alegre",
    "en": "\"Nay, not me,\" she answered. \"If tha' was different, p'raps tha'd want to thysel'. But tha' isn't. Run off outside an' play with thy rope.\"",
    "ca": {
-    "facil": "«No, a mi no», va dir. «Si fossis diferent, potser sí. Però no ho ets. Vés a fora a jugar amb la corda.»",
-    "normal": "«No, a mi no», va respondre. «Si fossis diferent, potser en tindries ganes tu mateixa. Però no ho ets. Vés a fora i juga amb la teva corda.»",
-    "ric": "«No, a mi no», va respondre. «Si fossis diferent, potser en tindries ganes tu mateixa. Però no ho ets. Vés a fora i juga amb la teva corda.»"
+    "facil": "«No, a mi no», va dir. «Si fossis diferent, potser sí. Però no ho ets. Ves a fora a jugar amb la corda.»",
+    "normal": "«No, a mi no», va respondre. «Si fossis diferent, potser en tindries ganes tu mateixa. Però no ho ets. Ves a fora i juga amb la teva corda.»",
+    "ric": "«No, a mi no», va respondre. «Si fossis diferent, potser en tindries ganes tu mateixa. Però no ho ets. Ves a fora i juga amb la teva corda.»"
    }
   },
   {
@@ -473,8 +473,8 @@
    "en": "\"Well!\" he exclaimed. \"Upon my word. P'raps tha' art a young 'un, after all, an' p'raps tha's got child's blood in thy veins instead of sour buttermilk. Tha's skipped red into thy cheeks as sure as my name's Ben Weatherstaff. I wouldn't have believed tha' could do it.\"",
    "ca": {
     "facil": "«Mira!», va dir. «Potser sí que ets una criatura! Potser tens sang a les venes i no {sang d'orxata|sang_dorxata}. Tens les galtes vermelles de saltar. No m'ho hauria cregut.»",
-    "normal": "«Vaja, vaja!», va exclamar. «Potser sí que ets una criatura, vés per on. Potser tens sang de criatura a les venes i no {sang d'orxata|sang_dorxata}. Tens el vermell a les galtes de saltar, tan cert com que em dic Ben Weatherstaff. No m'ho hauria cregut pas.»",
-    "ric": "«Vaja, vaja!», va exclamar. «Potser sí que ets una criatura, vés per on. Potser tens sang de criatura a les venes i no {sang d'orxata|sang_dorxata}. Tens el vermell a les galtes de saltar, tan cert com que em dic Ben Weatherstaff. No m'ho hauria cregut pas.»"
+    "normal": "«Vaja, vaja!», va exclamar. «Potser sí que ets una criatura, ves per on. Potser tens sang de criatura a les venes i no {sang d'orxata|sang_dorxata}. Tens el vermell a les galtes de saltar, tan cert com que em dic Ben Weatherstaff. No m'ho hauria cregut pas.»",
+    "ric": "«Vaja, vaja!», va exclamar. «Potser sí que ets una criatura, ves per on. Potser tens sang de criatura a les venes i no {sang d'orxata|sang_dorxata}. Tens el vermell a les galtes de saltar, tan cert com que em dic Ben Weatherstaff. No m'ho hauria cregut pas.»"
    }
   },
   {
@@ -494,9 +494,9 @@
    "to": "humor",
    "en": "\"Tha' keep on,\" said Ben. \"Tha' shapes well enough at it for a young 'un that's lived with heathen. Just see how he's watchin' thee,\" jerking his head toward the robin. \"He followed after thee yesterday. He'll be at it again today. He'll be bound to find out what th' skippin'-rope is. He's never seen one. Eh!\" shaking his head at the bird, \"tha' curiosity will be th' death of thee sometime if tha' doesn't look sharp.\"",
    "ca": {
-    "facil": "«Continua», va dir en Ben. «Per ser una nena que ha viscut tan lluny, ho fas prou bé. Mira com et mira l'ocell. Ahir et va seguir. Avui ho tornarà a fer. Vol saber què és la corda. Ai! {La curiositat va matar el gat|curiositat_gat}, ocellet. Vés amb compte.»",
-    "normal": "«Continua», va dir en Ben. «Per ser una criatura que ha viscut tan lluny, no ho fas gens malament. Mira com et mira», va afegir, fent un gest amb el cap cap al pit-roig. «Ahir et va seguir. Avui ho tornarà a fer. Voldrà saber què és això de la corda. No n'ha vist mai cap. Ai! {La curiositat va matar el gat|curiositat_gat}, ocellet. Vés amb ull, que un dia et passarà a tu.»",
-    "ric": "«Continua», va dir en Ben. «Per ser una criatura que ha viscut tan lluny, no ho fas gens malament. Mira com et mira», va afegir, fent un gest amb el cap cap al pit-roig. «Ahir et va seguir. Avui ho tornarà a fer. Voldrà saber què és això de la corda. No n'ha vist mai cap. Ai! {La curiositat va matar el gat|curiositat_gat}, ocellet. Vés amb ull, que un dia et passarà a tu.»"
+    "facil": "«Continua», va dir en Ben. «Per ser una nena que ha viscut tan lluny, ho fas prou bé. Mira com et mira l'ocell. Ahir et va seguir. Avui ho tornarà a fer. Vol saber què és la corda. Ai! {La curiositat va matar el gat|curiositat_gat}, ocellet. Ves amb compte.»",
+    "normal": "«Continua», va dir en Ben. «Per ser una criatura que ha viscut tan lluny, no ho fas gens malament. Mira com et mira», va afegir, fent un gest amb el cap cap al pit-roig. «Ahir et va seguir. Avui ho tornarà a fer. Voldrà saber què és això de la corda. No n'ha vist mai cap. Ai! {La curiositat va matar el gat|curiositat_gat}, ocellet. Ves amb ull, que un dia et passarà a tu.»",
+    "ric": "«Continua», va dir en Ben. «Per ser una criatura que ha viscut tan lluny, no ho fas gens malament. Mira com et mira», va afegir, fent un gest amb el cap cap al pit-roig. «Ahir et va seguir. Avui ho tornarà a fer. Voldrà saber què és això de la corda. No n'ha vist mai cap. Ai! {La curiositat va matar el gat|curiositat_gat}, ocellet. Ves amb ull, que un dia et passarà a tu.»"
    }
   },
   {

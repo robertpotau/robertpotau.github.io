@@ -1035,7 +1035,7 @@
   },
   "palpentes": {
    "tipus": "vocabulari",
-   "categoria": "locució",
+   "categoria": "adverbi",
    "dificultat": 3,
    "lema": "a les palpentes",
    "en": "befühlte",

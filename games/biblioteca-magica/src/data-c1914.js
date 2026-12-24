@@ -675,7 +675,7 @@
   },
   "centaura": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "centaura",
    "en": "Tausendgüldenkraut",
@@ -688,7 +688,7 @@
   },
   "translucid": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "translúcid",
    "en": "durchscheinend",
@@ -701,7 +701,7 @@
   },
   "comitiva": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "comitiva",
    "en": "Zug",
@@ -714,7 +714,7 @@
   },
   "cadira_mans": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "cadira de mans",
    "en": "Tragsessel",
@@ -727,7 +727,7 @@
   },
   "imponent": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "imponent",
    "en": "stattlich",
@@ -740,7 +740,7 @@
   },
   "traginador": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "traginador",
    "en": "Träger",
@@ -753,7 +753,7 @@
   },
   "casa_pairal": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "casa pairal",
    "en": "Herrensitz",
@@ -766,7 +766,7 @@
   },
   "poncella": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "poncella",
    "en": "Monatsröschen",
@@ -779,7 +779,7 @@
   },
   "infermera": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "infermera",
    "en": "Wärterin",
@@ -792,7 +792,7 @@
   },
   "combat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "combat",
    "en": "Gefecht",
@@ -805,7 +805,7 @@
   },
   "sere": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "serè",
    "en": "wolkenlos",
@@ -818,7 +818,7 @@
   },
   "soca": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "soca",
    "en": "Säulenstämme",
@@ -831,7 +831,7 @@
   },
   "pom": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "pom",
    "en": "Strauß",
@@ -844,7 +844,7 @@
   },
   "reflex": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "reflex",
    "en": "Widerschein",
@@ -857,7 +857,7 @@
   },
   "embranzida": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "embranzida",
    "en": "Anlauf",
@@ -870,7 +870,7 @@
   },
   "brasa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "brasa",
    "en": "Glut",
@@ -883,7 +883,7 @@
   },
   "airet": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "airet",
    "en": "milder Wind",
@@ -896,7 +896,7 @@
   },
   "llesca": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "llesca",
    "en": "Brotschnitte",
@@ -909,7 +909,7 @@
   },
   "apat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "àpat",
    "en": "Mahl",
@@ -922,7 +922,7 @@
   },
   "flaire": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "flaire",
    "en": "Duft",
@@ -935,7 +935,7 @@
   },
   "intrepid": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "intrèpid",
    "en": "unerschrocken",
@@ -948,7 +948,7 @@
   },
   "amfitrio": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "amfitrió",
    "en": "Wirt",
@@ -961,7 +961,7 @@
   },
   "campanya": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "campanya",
    "en": "Feldzug",
@@ -974,7 +974,7 @@
   },
   "previsio": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "previsió",
    "en": "Vorsicht",
@@ -987,7 +987,7 @@
   },
   "contratemps": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "contratemps",
    "en": "Ungemach",
@@ -1000,7 +1000,7 @@
   },
   "xafec": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "xàfec",
    "en": "Wolkenbruch",
@@ -1013,7 +1013,7 @@
   },
   "fortalesa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "fortalesa",
    "en": "Festung",
@@ -1026,7 +1026,7 @@
   },
   "impenetrable": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "impenetrable",
    "en": "undurchdringlich",
@@ -1039,7 +1039,7 @@
   },
   "regnes": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "regnes",
    "en": "Zügel",

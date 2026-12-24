@@ -285,9 +285,9 @@
    "to": "alegre",
    "en": "\"Is it?\" said Scrooge. \"Go and buy it.\"",
    "ca": {
-    "facil": "«De veritat?», va dir en Scrooge. «Vés a comprar-lo.»",
-    "normal": "«De veritat?», va dir en Scrooge. «Vés a comprar-lo.»",
-    "ric": "«De veritat?», va dir en Scrooge. «Vés a comprar-lo.»"
+    "facil": "«De veritat?», va dir en Scrooge. «Ves a comprar-lo.»",
+    "normal": "«De veritat?», va dir en Scrooge. «Ves a comprar-lo.»",
+    "ric": "«De veritat?», va dir en Scrooge. «Ves a comprar-lo.»"
    }
   },
   {
@@ -307,9 +307,9 @@
    "to": "alegre",
    "en": "\"No, no,\" said Scrooge, \"I am in earnest. Go and buy it, and tell 'em to bring it here, that I may give them the direction where to take it. Come back with the man, and I'll give you a shilling. Come back with him in less than five minutes and I'll give you half-a-crown!\"",
    "ca": {
-    "facil": "«No, no», va dir en Scrooge, «ho dic de debò. Vés a comprar-lo i digues que me'l portin aquí, que ja els diré on l'han de dur. Torna amb l'home i et donaré un xíling. Si tornes amb ell en menys de cinc minuts, et donaré mitja corona!»",
-    "normal": "«No, no», va dir en Scrooge, «ho dic de debò. Vés a comprar-lo i digues que me'l portin aquí, que ja els diré on l'han de dur. Torna amb l'home i et donaré un xíling. Si tornes amb ell en menys de cinc minuts, et donaré mitja corona!»",
-    "ric": "«No, no», va dir en Scrooge, «parlo seriosament. Vés a comprar-lo i digues que me'l portin aquí, que els donaré l'adreça on l'han de dur. Torna amb l'home i et donaré un xíling. Si tornes amb ell en menys de cinc minuts, et donaré mitja corona!»"
+    "facil": "«No, no», va dir en Scrooge, «ho dic de debò. Ves a comprar-lo i digues que me'l portin aquí, que ja els diré on l'han de dur. Torna amb l'home i et donaré un xíling. Si tornes amb ell en menys de cinc minuts, et donaré mitja corona!»",
+    "normal": "«No, no», va dir en Scrooge, «ho dic de debò. Ves a comprar-lo i digues que me'l portin aquí, que ja els diré on l'han de dur. Torna amb l'home i et donaré un xíling. Si tornes amb ell en menys de cinc minuts, et donaré mitja corona!»",
+    "ric": "«No, no», va dir en Scrooge, «parlo seriosament. Ves a comprar-lo i digues que me'l portin aquí, que els donaré l'adreça on l'han de dur. Torna amb l'home i et donaré un xíling. Si tornes amb ell en menys de cinc minuts, et donaré mitja corona!»"
    }
   },
   {
@@ -1313,7 +1313,7 @@
    "en": "loitered",
    "definicio": "mirar sense fer res, entretenint-se a veure què passa",
    "sinonim": "mirar",
-   "exemple": "No et quedis aquí badant: vés a fer els deures!",
+   "exemple": "No et quedis aquí badant: ves a fer els deures!",
    "carta": {
     "motiu": "ull"
    }

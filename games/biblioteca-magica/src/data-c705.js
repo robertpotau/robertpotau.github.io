@@ -199,7 +199,7 @@
    "ca": {
     "facil": "«Ah, sí?», va cridar en Silver. «A casa meva! Ben, corre i ajuda en Harry. Un d'aquests {brètols|bretol}, era? Eres tu, Morgan, que bevies amb ell? Vine aquí.»",
     "normal": "«Ah, sí?», va cridar en Silver. «A casa meva! Ben, corre i ajuda en Harry. Un d'aquests {brètols|bretol}, era? Eres tu, Morgan, que bevies amb ell? Vine aquí.»",
-    "ric": "«Ah, sí?», va cridar en Silver. «A casa meva! Ben, vés a ajudar en Harry. Un d'aquests {brètols|bretol}, era? Eres tu, Morgan, que bevies amb ell? Vine, acosta't.»"
+    "ric": "«Ah, sí?», va cridar en Silver. «A casa meva! Ben, ves a ajudar en Harry. Un d'aquests {brètols|bretol}, era? Eres tu, Morgan, que bevies amb ell? Vine, acosta't.»"
    }
   },
   {

@@ -453,7 +453,7 @@
   },
   "costerut": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "costerut",
    "en": "steil",
@@ -466,7 +466,7 @@
   },
   "clotada": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "clotada",
    "en": "Vertiefung",
@@ -479,7 +479,7 @@
   },
   "ponent": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "ponent",
    "en": "Abendsonne",
@@ -492,7 +492,7 @@
   },
   "lluissor": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "lluïssor",
    "en": "Schimmer",
@@ -505,7 +505,7 @@
   },
   "cingle": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "cingle",
    "en": "Felshörner",
@@ -518,7 +518,7 @@
   },
   "esplendor": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "esplendor",
    "en": "Herrlichkeit",
@@ -531,7 +531,7 @@
   },
   "cimall": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "cimall",
    "en": "Wipfel",
@@ -544,7 +544,7 @@
   },
   "incandescent": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "incandescent",
    "en": "glühte",
@@ -596,7 +596,7 @@
   },
   "benediccio": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "benedicció",
    "en": "Segen",
@@ -609,7 +609,7 @@
   },
   "rinxol": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "rínxol",
    "en": "Kraushaare",
@@ -635,7 +635,7 @@
   },
   "estupor": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "estupor",
    "en": "Erstaunen",
@@ -661,7 +661,7 @@
   },
   "presumit": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "presumit",
    "en": "hoffärtig",
@@ -687,7 +687,7 @@
   },
   "avidesa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "avidesa",
    "en": "Begierde",
@@ -700,7 +700,7 @@
   },
   "delit": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "delit",
    "en": "Köstliches",
@@ -713,7 +713,7 @@
   },
   "consternacio": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "consternat",
    "en": "Betroffenheit",
@@ -726,7 +726,7 @@
   },
   "cartutx": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "cartutx",
    "en": "Rolle",
@@ -752,7 +752,7 @@
   },
   "estrident": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "estrident",
    "en": "schriller",
@@ -765,7 +765,7 @@
   },
   "bot": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "bot",
    "en": "Sätze",
@@ -791,7 +791,7 @@
   },
   "tossut": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "tossut",
    "en": "eigensinnig",
@@ -804,7 +804,7 @@
   },
   "insolencia": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "insolència",
    "en": "Frechheit",
@@ -817,7 +817,7 @@
   },
   "aldarull": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "aldarull",
    "en": "wie wild durcheinander",
@@ -830,7 +830,7 @@
   },
   "flairos": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "flairós",
    "en": "duftend",
@@ -882,7 +882,7 @@
   },
   "anhel": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "anhel",
    "en": "Verlangen",
