@@ -197,9 +197,9 @@
    "to": "calm",
    "en": "— Aspetto la mezzanotte, per partire....",
    "ca": {
-    "facil": "«Espero que sigui mitjanit per marxar...»",
-    "normal": "«Espero que sigui mitjanit per marxar...»",
-    "ric": "«Espero que sigui mitjanit per marxar...»"
+    "facil": "«Espero que sigui mitjanit per marxar…»",
+    "normal": "«Espero que sigui mitjanit per marxar…»",
+    "ric": "«Espero que sigui mitjanit per marxar…»"
    }
   },
   {
@@ -230,9 +230,9 @@
    "to": "sorpresa",
    "en": "— E io che son venuto a cercarti a casa tre volte!...",
    "ca": {
-    "facil": "«I jo que he anat a buscar-te a casa tres vegades!...»",
-    "normal": "«I jo que he anat a buscar-te a casa tres vegades!...»",
-    "ric": "«I jo que he anat a buscar-te a casa tres vegades!...»"
+    "facil": "«I jo que he anat a buscar-te a casa tres vegades!…»",
+    "normal": "«I jo que he anat a buscar-te a casa tres vegades!…»",
+    "ric": "«I jo que he anat a buscar-te a casa tres vegades!…»"
    }
   },
   {
@@ -351,9 +351,9 @@
    "to": "alegre",
    "en": "— Vado ad abitare in un paese.... che è il più bel paese di questo mondo: una vera cuccagna!...",
    "ca": {
-    "facil": "«Vaig a viure en un país... que és el més bonic d'aquest món! Un país on tot és festa!...»",
-    "normal": "«Vaig a viure a un país... que és el país més bonic d'aquest món: una autèntica {Cucanya|pais_de_cucanya}!...»",
-    "ric": "«Vaig a viure a un país... que és el país més bell d'aquest món: una veritable {Cucanya|pais_de_cucanya}!...»"
+    "facil": "«Vaig a viure en un país… que és el més bonic d'aquest món! Un país on tot és festa!…»",
+    "normal": "«Vaig a viure a un país… que és el país més bonic d'aquest món: una autèntica {Cucanya|pais_de_cucanya}!…»",
+    "ric": "«Vaig a viure a un país… que és el país més bell d'aquest món: una veritable {Cucanya|pais_de_cucanya}!…»"
    }
   },
   {
@@ -395,9 +395,9 @@
    "to": "alegre",
    "en": "— Hai torto, Pinocchio! Credilo a me, che se non vieni, te ne pentirai. Dove vuoi trovare un paese più sano per noialtri ragazzi? Lì non vi sono scuole: lì non vi sono maestri; lì non vi sono libri. In quel paese benedetto non si studia mai. Il giovedì non si fa scuola: e ogni settimana è composta di sei giovedì e di una domenica. Figurati che le vacanze dell'autunno cominciano col primo di gennaio e finiscono coll'ultimo di dicembre. Ecco un paese, come piace veramente a me! Ecco come dovrebbero essere tutti i paesi civili!...",
    "ca": {
-    "facil": "«Fas mal fet, Pinotxo! Creu-me: si no vens, te'n penediràs. On vols trobar un país més sa per als nois com nosaltres? Allà no hi ha escoles. Allà no hi ha mestres. Allà no hi ha llibres. En aquell país beneït no s'estudia mai. El dijous no hi ha classe, i cada setmana té sis dijous i un diumenge. Imagina't que les vacances de la tardor comencen el primer de gener i acaben l'últim de desembre. Això sí que és un país com m'agrada! Així haurien de ser tots els països civilitzats!...»",
-    "normal": "«Fas mal fet, Pinotxo! Creu-me, que si no vens, te'n penediràs. On vols trobar un país més sa per a nosaltres, els nois? Allà no hi ha escoles; allà no hi ha mestres; allà no hi ha llibres. En aquell país beneït no s'estudia mai. El dijous no es fa classe, i cada setmana consta de sis dijous i un diumenge. Imagina't que les vacances de la tardor comencen el primer de gener i acaben l'últim de desembre. Aquest és un país com m'agrada de debò! Així haurien de ser tots els països civilitzats!...»",
-    "ric": "«Fas mal fet, Pinotxo! Creu-me, que si no vens, te'n penediràs. On vols trobar un país més sa per a nosaltres, els nois? Allà no hi ha escoles, ni mestres, ni llibres. En aquell país beneït no s'estudia mai, mai. El dijous no es fa classe, i cada setmana consta de sis dijous i un diumenge. Fixa-t'hi: les vacances de la tardor comencen el primer de gener i acaben l'últim de desembre. Aquest sí que és un país a la meva mida! Així haurien de ser tots els països civilitzats!...»"
+    "facil": "«Fas mal fet, Pinotxo! Creu-me: si no vens, te'n penediràs. On vols trobar un país més sa per als nois com nosaltres? Allà no hi ha escoles. Allà no hi ha mestres. Allà no hi ha llibres. En aquell país beneït no s'estudia mai. El dijous no hi ha classe, i cada setmana té sis dijous i un diumenge. Imagina't que les vacances de la tardor comencen el primer de gener i acaben l'últim de desembre. Això sí que és un país com m'agrada! Així haurien de ser tots els països civilitzats!…»",
+    "normal": "«Fas mal fet, Pinotxo! Creu-me, que si no vens, te'n penediràs. On vols trobar un país més sa per a nosaltres, els nois? Allà no hi ha escoles; allà no hi ha mestres; allà no hi ha llibres. En aquell país beneït no s'estudia mai. El dijous no es fa classe, i cada setmana consta de sis dijous i un diumenge. Imagina't que les vacances de la tardor comencen el primer de gener i acaben l'últim de desembre. Aquest és un país com m'agrada de debò! Així haurien de ser tots els països civilitzats!…»",
+    "ric": "«Fas mal fet, Pinotxo! Creu-me, que si no vens, te'n penediràs. On vols trobar un país més sa per a nosaltres, els nois? Allà no hi ha escoles, ni mestres, ni llibres. En aquell país beneït no s'estudia mai, mai. El dijous no es fa classe, i cada setmana consta de sis dijous i un diumenge. Fixa-t'hi: les vacances de la tardor comencen el primer de gener i acaben l'últim de desembre. Aquest sí que és un país a la meva mida! Així haurien de ser tots els països civilitzats!…»"
    }
   },
   {
@@ -428,9 +428,9 @@
    "to": "pensatiu",
    "en": "— Uhm!... — fece Pinocchio; e tentennò leggermente il capo, come dire: — È una vita che la farei volentieri anch'io.",
    "ca": {
-    "facil": "«Mmm!...», va fer en Pinotxo, i va moure una mica el cap, com per dir: «Una vida així també la faria de bon grat.»",
-    "normal": "«Mmm!...», va fer en Pinotxo, i va bellugar lleugerament el cap, com per dir: «És una vida que jo també faria de bon grat.»",
-    "ric": "«Mmm!...», va fer en Pinotxo, i va moure lleugerament el cap amb un aire indecís, com si volgués dir: «Mira, aquesta vida també la faria jo de bon grat.»"
+    "facil": "«Mmm!…», va fer en Pinotxo, i va moure una mica el cap, com per dir: «Una vida així també la faria de bon grat.»",
+    "normal": "«Mmm!…», va fer en Pinotxo, i va bellugar lleugerament el cap, com per dir: «És una vida que jo també faria de bon grat.»",
+    "ric": "«Mmm!…», va fer en Pinotxo, i va moure lleugerament el cap amb un aire indecís, com si volgués dir: «Mira, aquesta vida també la faria jo de bon grat.»"
    }
   },
   {
@@ -582,9 +582,9 @@
    "to": "alegre",
    "en": "— Che cosa pagherei che il carro passasse ora!...",
    "ca": {
-    "facil": "«Què pagaria perquè el carro passés ara!...»",
-    "normal": "«Què pagaria perquè el carro passés ara!...»",
-    "ric": "«Què pagaria perquè el carro passés ara!...»"
+    "facil": "«Què pagaria perquè el carro passés ara!…»",
+    "normal": "«Què pagaria perquè el carro passés ara!…»",
+    "ric": "«Què pagaria perquè el carro passés ara!…»"
    }
   },
   {
@@ -670,9 +670,9 @@
    "to": "curiositat",
    "en": "— Ma dunque, — soggiunse Pinocchio — tu sei veramente sicuro che in quel paese non ci sono punte scuole?...",
    "ca": {
-    "facil": "«Però, doncs», va afegir en Pinotxo, «estàs ben segur que en aquell país no hi ha cap escola?...»",
-    "normal": "«Però, doncs», va afegir en Pinotxo, «estàs realment segur que en aquell país no hi ha ni una escola?...»",
-    "ric": "«Però, doncs», va afegir en Pinotxo, «n'estàs ben segur, que en aquell país no hi ha cap escola, ni una de sola?...»"
+    "facil": "«Però, doncs», va afegir en Pinotxo, «estàs ben segur que en aquell país no hi ha cap escola?…»",
+    "normal": "«Però, doncs», va afegir en Pinotxo, «estàs realment segur que en aquell país no hi ha ni una escola?…»",
+    "ric": "«Però, doncs», va afegir en Pinotxo, «n'estàs ben segur, que en aquell país no hi ha cap escola, ni una de sola?…»"
    }
   },
   {
@@ -736,9 +736,9 @@
    "to": "alegre",
    "en": "— Che bel paese! — disse Pinocchio, sentendo venirsi l'acquolina in bocca. — Che bel paese! Io non ci sono stato mai, ma me lo figuro!...",
    "ca": {
-    "facil": "«Quin país tan bonic!», va dir en Pinotxo, i es va llepar els llavis. «Quin país tan bonic! Jo no hi he estat mai, però me'l figuro!...»",
-    "normal": "«Quin país tan bonic!», va dir en Pinotxo, i es va llepar els llavis. «Quin país tan bonic! Jo no hi he estat mai, però me'l figuro!...»",
-    "ric": "«Quin país tan bonic!», va dir en Pinotxo, mentre se li feia aigua la boca. «Quin país tan bonic! Jo no hi he estat mai, però me'l figuro!...»"
+    "facil": "«Quin país tan bonic!», va dir en Pinotxo, i es va llepar els llavis. «Quin país tan bonic! Jo no hi he estat mai, però me'l figuro!…»",
+    "normal": "«Quin país tan bonic!», va dir en Pinotxo, i es va llepar els llavis. «Quin país tan bonic! Jo no hi he estat mai, però me'l figuro!…»",
+    "ric": "«Quin país tan bonic!», va dir en Pinotxo, mentre se li feia aigua la boca. «Quin país tan bonic! Jo no hi he estat mai, però me'l figuro!…»"
    }
   },
   {
@@ -769,9 +769,9 @@
    "to": "humor",
    "en": "— Dunque addio, e salutami tanto le scuole ginnasiali!... e anche quelle liceali, se le incontri per la strada.",
    "ca": {
-    "facil": "«Adeu, doncs, i saluda de part meva les escoles de grau mitjà!... i també les d'institut, si te les trobes pel carrer.»",
-    "normal": "«Adeu, doncs, i saluda de part meva les escoles de grau mitjà!... i també les d'institut, si te les trobes pel carrer.»",
-    "ric": "«Adeu, doncs, i dona molts records de part meva a les escoles de grau mitjà!... i també a les d'institut, si te les trobes pel camí.»"
+    "facil": "«Adeu, doncs, i saluda de part meva les escoles de grau mitjà!… i també les d'institut, si te les trobes pel carrer.»",
+    "normal": "«Adeu, doncs, i saluda de part meva les escoles de grau mitjà!… i també les d'institut, si te les trobes pel carrer.»",
+    "ric": "«Adeu, doncs, i dona molts records de part meva a les escoles de grau mitjà!… i també a les d'institut, si te les trobes pel camí.»"
    }
   },
   {
@@ -923,9 +923,9 @@
    "to": "pensatiu",
    "en": "— Oramai ho fatto tardi!... e tornare a casa un'ora prima o un'ora dopo è lo stesso.",
    "ca": {
-    "facil": "«Ja m'he fet tard!... i tornar a casa una hora abans o una hora després és el mateix.»",
-    "normal": "«Ja m'he fet tard!... i tornar a casa una hora abans o una hora després és el mateix.»",
-    "ric": "«Ja m'he fet tard!... i tornar a casa una hora abans o una hora després és el mateix.»"
+    "facil": "«Ja m'he fet tard!… i tornar a casa una hora abans o una hora després és el mateix.»",
+    "normal": "«Ja m'he fet tard!… i tornar a casa una hora abans o una hora després és el mateix.»",
+    "ric": "«Ja m'he fet tard!… i tornar a casa una hora abans o una hora després és el mateix.»"
    }
   },
   {
@@ -956,9 +956,9 @@
    "to": "tensio",
    "en": "Intanto si era già fatta notte e notte buia: quando a un tratto videro muoversi in lontananza un lumicino.... e sentirono un suono di bubboli e uno squillo di trombetta, così piccolino e soffocato, che pareva il sibilo di una zanzara.",
    "ca": {
-    "facil": "Mentrestant ja era de nit, una nit fosca. De cop van veure moure's un llumet a la llunyania.... I van sentir un so de picarols i un toc de trompeta, tan petit i ofegat que semblava el brunzit d'un mosquit.",
-    "normal": "Mentrestant ja havia caigut la nit, una nit fosca, quan de sobte van veure moure's un llumet a la llunyania.... i van sentir un so de {picarols|picarol} i un toc de trompeta, tan petit i ofegat que semblava el brunzit d'un mosquit.",
-    "ric": "Mentrestant s'havia fet de nit, de nit closa, quan de sobte van veure bellugar-se un llumet a la llunyania.... i van sentir un so de {picarols|picarol} i un toc de trompeta, tan menut i ofegat que semblava el brunzit d'un mosquit."
+    "facil": "Mentrestant ja era de nit, una nit fosca. De cop van veure moure's un llumet a la llunyania… I van sentir un so de picarols i un toc de trompeta, tan petit i ofegat que semblava el brunzit d'un mosquit.",
+    "normal": "Mentrestant ja havia caigut la nit, una nit fosca, quan de sobte van veure moure's un llumet a la llunyania… i van sentir un so de {picarols|picarol} i un toc de trompeta, tan petit i ofegat que semblava el brunzit d'un mosquit.",
+    "ric": "Mentrestant s'havia fet de nit, de nit closa, quan de sobte van veure bellugar-se un llumet a la llunyania… i van sentir un so de {picarols|picarol} i un toc de trompeta, tan menut i ofegat que semblava el brunzit d'un mosquit."
    }
   },
   {
@@ -1022,9 +1022,9 @@
    "to": "alegre",
    "en": "— Che bel paese!... che bel paese!... Che bel paese!... —",
    "ca": {
-    "facil": "«Quin país tan bonic!... Quin país tan bonic!... Quin país tan bonic!...»",
-    "normal": "«Quin país tan bonic!... Quin país tan bonic!... Quin país tan bonic!...»",
-    "ric": "«Quin país tan bonic!... Quin país tan bonic!... Quin país tan bonic!...»"
+    "facil": "«Quin país tan bonic!… Quin país tan bonic!… Quin país tan bonic!…»",
+    "normal": "«Quin país tan bonic!… Quin país tan bonic!… Quin país tan bonic!…»",
+    "ric": "«Quin país tan bonic!… Quin país tan bonic!… Quin país tan bonic!…»"
    }
   },
   {
@@ -1077,9 +1077,9 @@
    "to": "curiositat",
    "en": "E il conduttore del carro?...",
    "ca": {
-    "facil": "I el conductor del carro?...",
-    "normal": "I el conductor del carro?...",
-    "ric": "I qui el conduïa, el carro?..."
+    "facil": "I el conductor del carro?…",
+    "normal": "I el conductor del carro?…",
+    "ric": "I qui el conduïa, el carro?…"
    }
   },
   {
@@ -1154,9 +1154,9 @@
    "to": "tendresa",
    "en": "— Ma ti avverto, carino mio, che nel carro non c'è più posto. Come vedi, è tutto pieno!...",
    "ca": {
-    "facil": "«Però t'adverteixo, maco meu, que al carro ja no hi ha lloc. Com veus, és ple del tot!...»",
-    "normal": "«Però t'adverteixo, maco meu, que al carro ja no hi ha lloc. Com veus, és ple del tot!...»",
-    "ric": "«Però t'adverteixo, maco meu, que al carro ja no hi ha lloc. Com veus, és ple del tot!...»"
+    "facil": "«Però t'adverteixo, maco meu, que al carro ja no hi ha lloc. Com veus, és ple del tot!…»",
+    "normal": "«Però t'adverteixo, maco meu, que al carro ja no hi ha lloc. Com veus, és ple del tot!…»",
+    "ric": "«Però t'adverteixo, maco meu, que al carro ja no hi ha lloc. Com veus, és ple del tot!…»"
    }
   },
   {
@@ -1176,9 +1176,9 @@
    "to": "tendresa",
    "en": "— E tu amor mio, — disse l'omino volgendosi tutto complimentoso a Pinocchio — che intendi fare? Vieni con noi o rimani?...",
    "ca": {
-    "facil": "«I tu, amor meu», va dir l'Homenet, girant-se tot cerimoniós cap a en Pinotxo, «què penses fer? Vens amb nosaltres o et quedes?...»",
-    "normal": "«I tu, amor meu», va dir l'Homenet, girant-se tot cerimoniós cap a en Pinotxo, «què penses fer? Vens amb nosaltres o et quedes?...»",
-    "ric": "«I tu, amor meu», va dir l'Homenet, girant-se cap a en Pinotxo tot cerimoniós i llagoter, «què penses fer? Vens amb nosaltres o et quedes?...»"
+    "facil": "«I tu, amor meu», va dir l'Homenet, girant-se tot cerimoniós cap a en Pinotxo, «què penses fer? Vens amb nosaltres o et quedes?…»",
+    "normal": "«I tu, amor meu», va dir l'Homenet, girant-se tot cerimoniós cap a en Pinotxo, «què penses fer? Vens amb nosaltres o et quedes?…»",
+    "ric": "«I tu, amor meu», va dir l'Homenet, girant-se cap a en Pinotxo tot cerimoniós i llagoter, «què penses fer? Vens amb nosaltres o et quedes?…»"
    }
   },
   {
@@ -1286,9 +1286,9 @@
    "to": "tendresa",
    "en": "— Fatemi un po' di posto: voglio venire anch'io!...",
    "ca": {
-    "facil": "«Feu-me una mica de lloc: jo també vull venir!...»",
-    "normal": "«Feu-me una mica de lloc: jo també vull venir!...»",
-    "ric": "«Feu-me una mica de lloc: jo també vull venir!...»"
+    "facil": "«Feu-me una mica de lloc: jo també vull venir!…»",
+    "normal": "«Feu-me una mica de lloc: jo també vull venir!…»",
+    "ric": "«Feu-me una mica de lloc: jo també vull venir!…»"
    }
   },
   {
@@ -1451,9 +1451,9 @@
    "to": "calm",
    "en": "Tutti la notte dormono E io non dormo mai....",
    "ca": {
-    "facil": "Tothom dorm quan és de nit\ni jo no dormo mai....",
-    "normal": "Tothom dorm quan és de nit\ni jo no dormo mai....",
-    "ric": "Tothom dorm quan és de nit\ni jo no dormo mai...."
+    "facil": "Tothom dorm quan és de nit\ni jo no dormo mai…",
+    "normal": "Tothom dorm quan és de nit\ni jo no dormo mai…",
+    "ric": "Tothom dorm quan és de nit\ni jo no dormo mai…"
    }
   },
   {
@@ -1473,9 +1473,9 @@
    "to": "trist",
    "en": "— Tienlo a mente, grullerello! I ragazzi che smettono di studiare e voltano le spalle ai libri, alle scuole e ai maestri, per darsi interamente ai balocchi e ai divertimenti, non possono far altro che una fine disgraziata! Io lo so per prova, e te lo posso dire!... Verrà un giorno che piangerai anche tu, come oggi piango io.... ma allora sarà tardi!... —",
    "ca": {
-    "facil": "«Recorda-ho, ximplet! Els nois que deixen d'estudiar i {giren l'esquena|girar_l_esquena} als llibres, a les escoles i als mestres, per dedicar-se només a les joguines i a les diversions, només poden acabar malament! Ho sé per experiència, i t'ho puc dir!... Vindrà un dia que tu també ploraràs, com avui ploro jo... però llavors serà tard!...»",
-    "normal": "«Tingues-ho present, ximplet! Els nois que deixen d'estudiar i {giren l'esquena|girar_l_esquena} als llibres, a les escoles i als mestres, per lliurar-se del tot a les joguines i a les diversions, no poden tenir altre final que una desgràcia! Ho sé per experiència, i t'ho puc dir!... Vindrà un dia que tu també ploraràs, com avui ploro jo... però llavors serà tard!...»",
-    "ric": "«Tingues-ho present, ximplet! Els nois que deixen d'estudiar i {giren l'esquena|girar_l_esquena} als llibres, a les escoles i als mestres, per lliurar-se del tot a les joguines i a les diversions, només poden acabar d'una manera desgraciada! Ho sé per experiència, i t'ho puc dir!... Un dia ploraràs tu també, com avui ploro jo... però llavors serà tard!...»"
+    "facil": "«Recorda-ho, ximplet! Els nois que deixen d'estudiar i {giren l'esquena|girar_l_esquena} als llibres, a les escoles i als mestres, per dedicar-se només a les joguines i a les diversions, només poden acabar malament! Ho sé per experiència, i t'ho puc dir!… Vindrà un dia que tu també ploraràs, com avui ploro jo… però llavors serà tard!…»",
+    "normal": "«Tingues-ho present, ximplet! Els nois que deixen d'estudiar i {giren l'esquena|girar_l_esquena} als llibres, a les escoles i als mestres, per lliurar-se del tot a les joguines i a les diversions, no poden tenir altre final que una desgràcia! Ho sé per experiència, i t'ho puc dir!… Vindrà un dia que tu també ploraràs, com avui ploro jo… però llavors serà tard!…»",
+    "ric": "«Tingues-ho present, ximplet! Els nois que deixen d'estudiar i {giren l'esquena|girar_l_esquena} als llibres, a les escoles i als mestres, per lliurar-se del tot a les joguines i a les diversions, només poden acabar d'una manera desgraciada! Ho sé per experiència, i t'ho puc dir!… Un dia ploraràs tu també, com avui ploro jo… però llavors serà tard!…»"
    }
   },
   {
@@ -1495,9 +1495,9 @@
    "to": "trist",
    "en": "E immaginatevi come restò, quando s'accòrse che il suo ciuchino piangeva.... e piangeva proprio come un ragazzo!",
    "ca": {
-    "facil": "I imagineu-vos com va quedar quan es va adonar que el seu aset plorava... i plorava exactament com un nen!",
-    "normal": "I imagineu-vos com es va quedar quan va veure que el seu aset plorava... i plorava exactament com un noi!",
-    "ric": "I figureu-vos com es va quedar, quan es va adonar que el seu aset plorava... i plorava ben bé com un noi!"
+    "facil": "I imagineu-vos com va quedar quan es va adonar que el seu aset plorava… i plorava exactament com un nen!",
+    "normal": "I imagineu-vos com es va quedar quan va veure que el seu aset plorava… i plorava exactament com un noi!",
+    "ric": "I figureu-vos com es va quedar, quan es va adonar que el seu aset plorava… i plorava ben bé com un noi!"
    }
   },
   {
@@ -1550,9 +1550,9 @@
    "to": "trist",
    "en": "— Povera bestia!...",
    "ca": {
-    "facil": "«Pobra bèstia!...»",
-    "normal": "«Pobra bèstia!...»",
-    "ric": "«Pobra bèstia!...»"
+    "facil": "«Pobra bèstia!…»",
+    "normal": "«Pobra bèstia!…»",
+    "ric": "«Pobra bèstia!…»"
    }
   },
   {
@@ -1561,9 +1561,9 @@
    "to": "calm",
    "en": "— Via, via.... — disse l'omino — non perdiamo il nostro tempo a vedere piangere un ciuco. Rimonta a cavallo, e andiamo: la nottata è fresca, e la strada è lunga. —",
    "ca": {
-    "facil": "«Au, au...», va dir l'Homenet, «no perdem el temps veient plorar un ruc. Torna a pujar i anem: la nit és fresca i el camí és llarg.»",
-    "normal": "«Au, au...», va dir l'Homenet, «no perdem el temps veient plorar un ruc. Torna a pujar i anem: la nit és fresca i el camí és llarg.»",
-    "ric": "«Au, au...», va dir l'Homenet, «no perdem el temps mirant com plora un ruc. Torna a muntar i som-hi: la nit és fresca i el camí és llarg.»"
+    "facil": "«Au, au…», va dir l'Homenet, «no perdem el temps veient plorar un ruc. Torna a pujar i anem: la nit és fresca i el camí és llarg.»",
+    "normal": "«Au, au…», va dir l'Homenet, «no perdem el temps veient plorar un ruc. Torna a pujar i anem: la nit és fresca i el camí és llarg.»",
+    "ric": "«Au, au…», va dir l'Homenet, «no perdem el temps mirant com plora un ruc. Torna a muntar i som-hi: la nit és fresca i el camí és llarg.»"
    }
   },
   {
@@ -1627,9 +1627,9 @@
    "to": "alegre",
    "en": "— È vero, Lucignolo! Se oggi io sono un ragazzo veramente contento, è tutto merito tuo. E il maestro, invece, sai che cosa mi diceva, parlando di te? Mi diceva sempre: «Non praticare quella birba di Lucignolo, perchè Lucignolo è un cattivo compagno, e non può consigliarti altro che a far del male!...»",
    "ca": {
-    "facil": "«És veritat, Ble! Si avui estic ben content, és tot mèrit teu. I el mestre, en canvi, saps què em deia de tu? Sempre em deia: “No tractis aquell bergant d'en Ble, perquè és un mal company i només et pot aconsellar que facis el mal!...”»",
-    "normal": "«És veritat, Ble! Si avui estic ben content, és tot mèrit teu. I el mestre, en canvi, saps què em deia de tu? Sempre em deia: “No tractis aquell bergant d'en Ble, perquè és un mal company i només et pot aconsellar que facis el mal!...”»",
-    "ric": "«És veritat, Ble! Si avui estic ben content, és tot mèrit teu. I el mestre, en canvi, saps què em deia de tu? Sempre em repetia: “No tractis aquell bergant d'en Ble, que és un mal company i només et pot aconsellar que facis el mal!...”»"
+    "facil": "«És veritat, Ble! Si avui estic ben content, és tot mèrit teu. I el mestre, en canvi, saps què em deia de tu? Sempre em deia: “No tractis aquell bergant d'en Ble, perquè és un mal company i només et pot aconsellar que facis el mal!…”»",
+    "normal": "«És veritat, Ble! Si avui estic ben content, és tot mèrit teu. I el mestre, en canvi, saps què em deia de tu? Sempre em deia: “No tractis aquell bergant d'en Ble, perquè és un mal company i només et pot aconsellar que facis el mal!…”»",
+    "ric": "«És veritat, Ble! Si avui estic ben content, és tot mèrit teu. I el mestre, en canvi, saps què em deia de tu? Sempre em repetia: “No tractis aquell bergant d'en Ble, que és un mal company i només et pot aconsellar que facis el mal!…”»"
    }
   },
   {

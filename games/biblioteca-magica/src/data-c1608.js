@@ -153,9 +153,9 @@
    "to": "divertit",
    "en": "— Prima voglio la pallina di zucchero, e poi beverò quell'acquaccia amara....",
    "ca": {
-    "facil": "«Primer vull la boleta de sucre, i després em beuré aquella aigua dolenta...»",
-    "normal": "«Primer vull la boleta de sucre, i després em beuré aquell {beuratge|beuratge} amarg...»",
-    "ric": "«Primer vull la boleta de sucre, i després em beuré aquell {beuratge|beuratge} amarg i lleig...»"
+    "facil": "«Primer vull la boleta de sucre, i després em beuré aquella aigua dolenta…»",
+    "normal": "«Primer vull la boleta de sucre, i després em beuré aquell {beuratge|beuratge} amarg…»",
+    "ric": "«Primer vull la boleta de sucre, i després em beuré aquell {beuratge|beuratge} amarg i lleig…»"
    }
   },
   {
@@ -175,9 +175,9 @@
    "to": "divertit",
    "en": "— Sì.... —",
    "ca": {
-    "facil": "«Sí...»",
-    "normal": "«Sí...»",
-    "ric": "«Sí...»"
+    "facil": "«Sí…»",
+    "normal": "«Sí…»",
+    "ric": "«Sí…»"
    }
   },
   {
@@ -197,9 +197,9 @@
    "to": "divertit",
    "en": "— Bella cosa se anche lo zucchero fosse una medicina!... Mi purgherei tutt'i giorni.",
    "ca": {
-    "facil": "«Quina meravella, si el sucre també fos una medicina!... Me'n prendria cada dia.»",
-    "normal": "«Quina cosa més bona, si el sucre també fos una medicina!... Em purgaria cada dia.»",
-    "ric": "«Quina meravella, si el sucre també fos una medicina!... Em purgaria cada dia que Déu fa.»"
+    "facil": "«Quina meravella, si el sucre també fos una medicina!… Me'n prendria cada dia.»",
+    "normal": "«Quina cosa més bona, si el sucre també fos una medicina!… Em purgaria cada dia.»",
+    "ric": "«Quina meravella, si el sucre també fos una medicina!… Em purgaria cada dia que Déu fa.»"
    }
   },
   {
@@ -252,9 +252,9 @@
    "to": "divertit",
    "en": "— Me lo figuro! L'ho sentita all'odore. Voglio prima un'altra pallina di zucchero.... e poi la beverò! —",
    "ca": {
-    "facil": "«Me la imagino! N'he sentit l'olor. Primer vull una altra boleta de sucre... i després me la beuré!»",
-    "normal": "«Me la imagino! Ja n'he sentit l'olor. Primer vull una altra boleta de sucre... i després me la beuré!»",
-    "ric": "«Me la imagino! M'ha arribat l'olor. Primer vull una altra boleta de sucre... i després, sí, me la beuré!»"
+    "facil": "«Me la imagino! N'he sentit l'olor. Primer vull una altra boleta de sucre… i després me la beuré!»",
+    "normal": "«Me la imagino! Ja n'he sentit l'olor. Primer vull una altra boleta de sucre… i després me la beuré!»",
+    "ric": "«Me la imagino! M'ha arribat l'olor. Primer vull una altra boleta de sucre… i després, sí, me la beuré!»"
    }
   },
   {
@@ -362,9 +362,9 @@
    "to": "tensio",
    "en": "— Insomma, — gridò Pinocchio dando in uno scoppio di pianto — quest'acquaccia amara, non la voglio bere, no, no, no!...",
    "ca": {
-    "facil": "«Ja n'hi ha prou!», va cridar en Pinotxo, i va esclatar a plorar. «Aquesta aigua amarga no me la vull beure, no, no, no!...»",
-    "normal": "«En fi», va cridar en Pinotxo, esclatant en plors, «aquesta aigua amarga no me la vull beure, no, no, no!...»",
-    "ric": "«En una paraula», va exclamar en Pinotxo, esclatant en plors, «aquesta aigua amarga no me la vull beure, no, no, no!...»"
+    "facil": "«Ja n'hi ha prou!», va cridar en Pinotxo, i va esclatar a plorar. «Aquesta aigua amarga no me la vull beure, no, no, no!…»",
+    "normal": "«En fi», va cridar en Pinotxo, esclatant en plors, «aquesta aigua amarga no me la vull beure, no, no, no!…»",
+    "ric": "«En una paraula», va exclamar en Pinotxo, esclatant en plors, «aquesta aigua amarga no me la vull beure, no, no, no!…»"
    }
   },
   {
@@ -373,9 +373,9 @@
    "to": "calm",
    "en": "— Ragazzo mio, te ne pentirai....",
    "ca": {
-    "facil": "«Fill meu, te'n penediràs...»",
-    "normal": "«Fill meu, te'n penediràs...»",
-    "ric": "«Fill meu, te'n repentiràs...»"
+    "facil": "«Fill meu, te'n penediràs…»",
+    "normal": "«Fill meu, te'n penediràs…»",
+    "ric": "«Fill meu, te'n repentiràs…»"
    }
   },
   {
@@ -386,7 +386,7 @@
    "ca": {
     "facil": "«No m'importa...»",
     "normal": "«No m'importa...»",
-    "ric": "«{Tant me fa|tant_me_fa}...»"
+    "ric": "«{Tant me fa|tant_me_fa}…»"
    }
   },
   {
@@ -408,7 +408,7 @@
    "ca": {
     "facil": "«No m'importa...»",
     "normal": "«No m'importa...»",
-    "ric": "«Tant me fa...»"
+    "ric": "«Tant me fa…»"
    }
   },
   {
@@ -417,9 +417,9 @@
    "to": "tensio",
    "en": "— La febbre ti porterà in poche ore all'altro mondo....",
    "ca": {
-    "facil": "«En poques hores la febre se t'emportarà a l'altre món...»",
-    "normal": "«La febre et portarà en poques hores a l'altre món...»",
-    "ric": "«La febre et trametrà en poques hores {a l'altre barri|a_l_altre_barri}...»"
+    "facil": "«En poques hores la febre se t'emportarà a l'altre món…»",
+    "normal": "«La febre et portarà en poques hores a l'altre món…»",
+    "ric": "«La febre et trametrà en poques hores {a l'altre barri|a_l_altre_barri}…»"
    }
   },
   {
@@ -430,7 +430,7 @@
    "ca": {
     "facil": "«No m'importa...»",
     "normal": "«No m'importa...»",
-    "ric": "«Tant me fa...»"
+    "ric": "«Tant me fa…»"
    }
   },
   {
@@ -494,9 +494,9 @@
    "to": "sorpresa",
    "en": "— A prendermi? Ma io non sono ancora morto!...",
    "ca": {
-    "facil": "«A buscar-me? Però si encara no soc mort!...»",
-    "normal": "«A buscar-me? Però si encara no soc mort!...»",
-    "ric": "«A endur-me? Però si encara no soc mort!...»"
+    "facil": "«A buscar-me? Però si encara no soc mort!…»",
+    "normal": "«A buscar-me? Però si encara no soc mort!…»",
+    "ric": "«A endur-me? Però si encara no soc mort!…»"
    }
   },
   {
@@ -516,9 +516,9 @@
    "to": "tensio",
    "en": "— O Fata mia, o Fata mia! — cominciò allora a strillare il burattino — datemi subito quel bicchiere.... Spicciatevi, per carità, perchè non voglio morire, no.... non voglio morire. —",
    "ca": {
-    "facil": "«Ai, Fada meva, Fada meva!», va començar a cridar el titella. «Dona'm ara mateix aquell got!... Afanya't, per caritat, que no vull morir, no... no vull morir!»",
-    "normal": "«Ai, Fada meva, Fada meva!», va començar a cridar el titella. «Dona'm ara mateix aquell got!... Afanya't, per caritat, que no vull morir, no... no vull morir!»",
-    "ric": "«Ai, Fada meva, Fada meva!», va començar a esgargamellar-se el titella, «dona'm ara mateix aquell got!... Afanya't, per caritat, que no vull morir, no... no vull morir!»"
+    "facil": "«Ai, Fada meva, Fada meva!», va començar a cridar el titella. «Dona'm ara mateix aquell got!… Afanya't, per caritat, que no vull morir, no… no vull morir!»",
+    "normal": "«Ai, Fada meva, Fada meva!», va començar a cridar el titella. «Dona'm ara mateix aquell got!… Afanya't, per caritat, que no vull morir, no… no vull morir!»",
+    "ric": "«Ai, Fada meva, Fada meva!», va començar a esgargamellar-se el titella, «dona'm ara mateix aquell got!… Afanya't, per caritat, que no vull morir, no… no vull morir!»"
    }
   },
   {
@@ -615,9 +615,9 @@
    "to": "calm",
    "en": "— Vergogna! I ragazzi dovrebbero sapere che un buon medicamento preso a tempo, può salvarli da una grave malattia e fors'anche dalla morte....",
    "ca": {
-    "facil": "«Vergonya! Els nens haurien de saber que un bon medicament, pres a temps, els pot salvar d'una malaltia greu, i potser fins i tot de la mort...»",
-    "normal": "«Vergonya! Els nens haurien de saber que un bon medicament, pres a temps, els pot salvar d'una malaltia greu, i potser fins i tot de la mort...»",
-    "ric": "«Vergonya! Els nens haurien de saber que un bon medicament, pres a temps, els pot salvar d'una malaltia greu i fins i tot, potser, de la mort...»"
+    "facil": "«Vergonya! Els nens haurien de saber que un bon medicament, pres a temps, els pot salvar d'una malaltia greu, i potser fins i tot de la mort…»",
+    "normal": "«Vergonya! Els nens haurien de saber que un bon medicament, pres a temps, els pot salvar d'una malaltia greu, i potser fins i tot de la mort…»",
+    "ric": "«Vergonya! Els nens haurien de saber que un bon medicament, pres a temps, els pot salvar d'una malaltia greu i fins i tot, potser, de la mort…»"
    }
   },
   {
@@ -626,9 +626,9 @@
    "to": "divertit",
    "en": "— Oh! ma un'altra volta non mi farò tanto pregare! Mi rammenterò di quei conigli neri, con la bara sulle spalle.... e allora piglierò subito il bicchiere in mano e giù....",
    "ca": {
-    "facil": "«Oh! Però una altra vegada no em faré pregar tant! Em recordaré d'aquells conills negres, amb el taüt a l'espatlla... i aleshores agafaré el got de seguida i... cap a dins!»",
-    "normal": "«Oh! Però una altra vegada no em faré pregar tant! Em recordaré d'aquells conills negres, amb el taüt a l'espatlla... i aleshores agafaré el got de seguida i... cap a dins!»",
-    "ric": "«Oh! Però una altra vegada no em faré pregar tant! Me'n recordaré, d'aquells conills negres amb el taüt a coll... i aleshores agafaré el got de seguida i... cap a dins!»"
+    "facil": "«Oh! Però una altra vegada no em faré pregar tant! Em recordaré d'aquells conills negres, amb el taüt a l'espatlla… i aleshores agafaré el got de seguida i… cap a dins!»",
+    "normal": "«Oh! Però una altra vegada no em faré pregar tant! Em recordaré d'aquells conills negres, amb el taüt a l'espatlla… i aleshores agafaré el got de seguida i… cap a dins!»",
+    "ric": "«Oh! Però una altra vegada no em faré pregar tant! Me'n recordaré, d'aquells conills negres amb el taüt a coll… i aleshores agafaré el got de seguida i… cap a dins!»"
    }
   },
   {
@@ -846,9 +846,9 @@
    "to": "alegre",
    "en": "— Ti voglio bene anch'io, — rispose la Fata — e se tu vuoi rimanere con me, tu sarai il mio fratellino e io la tua buona sorellina....",
    "ca": {
-    "facil": "«Jo també t'estimo a tu», va respondre la Fada. «I si et vols quedar amb mi, seràs el meu germanet i jo seré la teva bona germaneta...»",
-    "normal": "«Jo també t'estimo a tu», va respondre la Fada, «i si et vols quedar amb mi, seràs el meu {germanet|germanet} i jo la teva bona germaneta...»",
-    "ric": "«Jo també t'estimo a tu», va respondre la Fada, «i, si et vols quedar amb mi, seràs el meu {germanet|germanet} i jo la teva bona germaneta...»"
+    "facil": "«Jo també t'estimo a tu», va respondre la Fada. «I si et vols quedar amb mi, seràs el meu germanet i jo seré la teva bona germaneta…»",
+    "normal": "«Jo també t'estimo a tu», va respondre la Fada, «i si et vols quedar amb mi, seràs el meu {germanet|germanet} i jo la teva bona germaneta…»",
+    "ric": "«Jo també t'estimo a tu», va respondre la Fada, «i, si et vols quedar amb mi, seràs el meu {germanet|germanet} i jo la teva bona germaneta…»"
    }
   },
   {
@@ -857,9 +857,9 @@
    "to": "trist",
    "en": "— Io resterei volentieri.... ma il mio povero babbo?",
    "ca": {
-    "facil": "«Em quedaria de gust... però i el meu pobre pare?»",
-    "normal": "«Em quedaria de gust... però i el meu pobre pare?»",
-    "ric": "«Em quedaria de gust... però i el meu pobre pare?»"
+    "facil": "«Em quedaria de gust… però i el meu pobre pare?»",
+    "normal": "«Em quedaria de gust… però i el meu pobre pare?»",
+    "ric": "«Em quedaria de gust… però i el meu pobre pare?»"
    }
   },
   {
@@ -901,9 +901,9 @@
    "to": "alegre",
    "en": "Pinocchio partì: e appena entrato nel bosco, cominciò a correre come un capriòlo. Ma quando fu arrivato a un certo punto, quasi in faccia alla Quercia grande, si fermò, perchè gli parve di aver sentito gente fra mezzo alle frasche. Difatti vide apparire sulla strada, indovinate chi?... la Volpe e il Gatto, ossia i due compagni di viaggio coi quali aveva cenato all'osteria del Gambero rosso.",
    "ca": {
-    "facil": "En Pinotxo va marxar. Tot just va entrar al bosc, va començar a córrer com un {cabirol|cabirol}. Però en arribar a un cert lloc, quasi davant del Roure Gran, es va aturar, perquè li va semblar que sentia gent entre les branques. I, efectivament, va veure aparèixer pel camí, endevineu qui?... La Guineu i el Gat, els dos companys de viatge amb qui havia sopat a l'hostal del Cranc Vermell.",
-    "normal": "En Pinotxo va marxar i, tot just va entrar al bosc, va començar a córrer com un {cabirol|cabirol}. Però quan va arribar a un cert punt, quasi davant del Roure Gran, es va aturar, perquè li va semblar que havia sentit gent entre les branques. En efecte, va veure aparèixer pel camí, endevineu qui?... La Guineu i el Gat, és a dir, els dos companys de viatge amb qui havia sopat a l'hostal del Cranc Vermell.",
-    "ric": "En Pinotxo va partir i, tot just va entrar al bosc, va començar a córrer com un {cabirol|cabirol}. Però quan va arribar a un cert punt, quasi davant del Roure Gran, es va aturar, perquè li va semblar que havia sentit gent entre el brancatge. En efecte, va veure aparèixer pel camí, endevineu qui?... La Guineu i el Gat, o sigui, els dos companys de viatge amb qui havia sopat a l'hostal del Cranc Vermell."
+    "facil": "En Pinotxo va marxar. Tot just va entrar al bosc, va començar a córrer com un {cabirol|cabirol}. Però en arribar a un cert lloc, quasi davant del Roure Gran, es va aturar, perquè li va semblar que sentia gent entre les branques. I, efectivament, va veure aparèixer pel camí, endevineu qui?… La Guineu i el Gat, els dos companys de viatge amb qui havia sopat a l'hostal del Cranc Vermell.",
+    "normal": "En Pinotxo va marxar i, tot just va entrar al bosc, va començar a córrer com un {cabirol|cabirol}. Però quan va arribar a un cert punt, quasi davant del Roure Gran, es va aturar, perquè li va semblar que havia sentit gent entre les branques. En efecte, va veure aparèixer pel camí, endevineu qui?… La Guineu i el Gat, és a dir, els dos companys de viatge amb qui havia sopat a l'hostal del Cranc Vermell.",
+    "ric": "En Pinotxo va partir i, tot just va entrar al bosc, va començar a córrer com un {cabirol|cabirol}. Però quan va arribar a un cert punt, quasi davant del Roure Gran, es va aturar, perquè li va semblar que havia sentit gent entre el brancatge. En efecte, va veure aparèixer pel camí, endevineu qui?… La Guineu i el Gat, o sigui, els dos companys de viatge amb qui havia sopat a l'hostal del Cranc Vermell."
    }
   },
   {
@@ -934,9 +934,9 @@
    "to": "calm",
    "en": "— È una storia lunga — disse il burattino — e ve la racconterò a comodo. Sappiate però che l'altra notte, quando mi avete lasciato solo nell'osteria ho trovato gli assassini per la strada....",
    "ca": {
-    "facil": "«És una història llarga», va dir el titella, «i us l'explicaré amb calma. Però sapigueu que l'altra nit, quan em vau deixar sol a l'hostal, vaig trobar els assassins pel camí...»",
-    "normal": "«És una història llarga», va dir el titella, «i us l'explicaré amb calma. Però sapigueu que l'altra nit, quan em vau deixar sol a l'hostal, vaig trobar els assassins pel camí...»",
-    "ric": "«És una història llarga», va dir el titella, «i us l'explicaré amb calma. Però sapigueu que, l'altra nit, quan em vau deixar sol a l'hostal, vaig trobar els assassins pel camí...»"
+    "facil": "«És una història llarga», va dir el titella, «i us l'explicaré amb calma. Però sapigueu que l'altra nit, quan em vau deixar sol a l'hostal, vaig trobar els assassins pel camí…»",
+    "normal": "«És una història llarga», va dir el titella, «i us l'explicaré amb calma. Però sapigueu que l'altra nit, quan em vau deixar sol a l'hostal, vaig trobar els assassins pel camí…»",
+    "ric": "«És una història llarga», va dir el titella, «i us l'explicaré amb calma. Però sapigueu que, l'altra nit, quan em vau deixar sol a l'hostal, vaig trobar els assassins pel camí…»"
    }
   },
   {
@@ -945,9 +945,9 @@
    "to": "sorpresa",
    "en": "— Gli assassini?... Oh povero amico! E che cosa volevano?",
    "ca": {
-    "facil": "«Els assassins?... Oh, pobre amic! I què volien?»",
-    "normal": "«Els assassins?... Oh, pobre amic! I què volien?»",
-    "ric": "«Els assassins?... Oh, pobre amic! I què volien?»"
+    "facil": "«Els assassins?… Oh, pobre amic! I què volien?»",
+    "normal": "«Els assassins?… Oh, pobre amic! I què volien?»",
+    "ric": "«Els assassins?… Oh, pobre amic! I què volien?»"
    }
   },
   {
@@ -967,9 +967,9 @@
    "to": "tensio",
    "en": "— Infami!... — disse la Volpe.",
    "ca": {
-    "facil": "«Infames!...», va dir la Guineu.",
-    "normal": "«Infames!...», va dir la Guineu.",
-    "ric": "«Infames!...», va dir la Guineu."
+    "facil": "«Infames!…», va dir la Guineu.",
+    "normal": "«Infames!…», va dir la Guineu.",
+    "ric": "«Infames!…», va dir la Guineu."
    }
   },
   {
@@ -989,9 +989,9 @@
    "to": "tensio",
    "en": "— Ma io cominciai a scappare — continuò a dire il burattino — e loro sempre dietro: finchè mi raggiunsero e m'impiccarono a un ramo di quella quercia.... —",
    "ca": {
-    "facil": "«Però jo vaig començar a escapar», va continuar dient el titella, «i ells sempre al darrere, fins que em van atrapar i em van penjar d'una branca d'aquell roure...»",
-    "normal": "«Però jo vaig començar a escapar», va continuar dient el titella, «i ells sempre al darrere, fins que em van atrapar i em van penjar d'una branca d'aquell roure...»",
-    "ric": "«Però jo vaig començar a fugir», va continuar el titella, «i ells sempre als meus talons, fins que em van atrapar i em van penjar d'una branca d'aquell roure...»"
+    "facil": "«Però jo vaig començar a escapar», va continuar dient el titella, «i ells sempre al darrere, fins que em van atrapar i em van penjar d'una branca d'aquell roure…»",
+    "normal": "«Però jo vaig començar a escapar», va continuar dient el titella, «i ells sempre al darrere, fins que em van atrapar i em van penjar d'una branca d'aquell roure…»",
+    "ric": "«Però jo vaig començar a fugir», va continuar el titella, «i ells sempre als meus talons, fins que em van atrapar i em van penjar d'una branca d'aquell roure…»"
    }
   },
   {

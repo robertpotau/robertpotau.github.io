@@ -1113,7 +1113,7 @@
   },
   "a_cavall": {
    "tipus": "vocabulari",
-   "categoria": "locució",
+   "categoria": "adverbi",
    "dificultat": 2,
    "lema": "a cavall de",
    "en": "astride",

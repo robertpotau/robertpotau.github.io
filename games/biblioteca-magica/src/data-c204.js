@@ -164,9 +164,9 @@
    "to": "pensatiu",
    "en": "'That is odd,' said the Elephant's Child, 'because my father and my mother, and my uncle and my aunt, not to mention my other aunt, the Hippopotamus, and my other uncle, the Baboon, have all spanked me for my 'satiable curtiosity--and I suppose this is the same thing.",
    "ca": {
-    "facil": "«Això és estrany», va dir l'Elefantet, «perquè el meu pare i la meva mare, el meu oncle i la meva tia, i també l'altra tia, la Hipopòtam, i l'altre oncle, el Babuí, m'han donat natjades per la meva curiositat insaciable... i suposo que això és el mateix.»",
-    "normal": "«Això és curiós», va dir l'Elefantet, «perquè el meu pare i la meva mare, el meu oncle i la meva tia, sense comptar l'altra tia, la Hipopòtam, ni l'altre oncle, el Babuí, m'han donat natjades per la meva curiositat insaciable... i suposo que això és el mateix.»",
-    "ric": "«Això és ben estrany», va dir l'Elefantet, «perquè el meu pare i la meva mare, el meu oncle i la meva tia, sense comptar-hi l'altra tia, la Hipopòtam, ni l'altre oncle, el Babuí, m'han omplert de natjades per la meva curiositat insaciable... i em fa l'efecte que això és el mateix.»"
+    "facil": "«Això és estrany», va dir l'Elefantet, «perquè el meu pare i la meva mare, el meu oncle i la meva tia, i també l'altra tia, la Hipopòtam, i l'altre oncle, el Babuí, m'han donat natjades per la meva curiositat insaciable… i suposo que això és el mateix.»",
+    "normal": "«Això és curiós», va dir l'Elefantet, «perquè el meu pare i la meva mare, el meu oncle i la meva tia, sense comptar l'altra tia, la Hipopòtam, ni l'altre oncle, el Babuí, m'han donat natjades per la meva curiositat insaciable… i suposo que això és el mateix.»",
+    "ric": "«Això és ben estrany», va dir l'Elefantet, «perquè el meu pare i la meva mare, el meu oncle i la meva tia, sense comptar-hi l'altra tia, la Hipopòtam, ni l'altre oncle, el Babuí, m'han omplert de natjades per la meva curiositat insaciable… i em fa l'efecte que això és el mateix.»"
    }
   },
   {
@@ -186,9 +186,9 @@
    "to": "misteri",
    "en": "But it was really the Crocodile, O Best Beloved, and the Crocodile winked one eye--like this!",
    "ca": {
-    "facil": "Però en realitat era el Cocodril, oh, Tresor meu, i el Cocodril va fer l'ullet... així!",
-    "normal": "Però en realitat era el Cocodril, oh, Tresor meu, i el Cocodril va {fer l'ullet|el_fer_l_ullet} amb un ull... així!",
-    "ric": "Però en veritat era el Cocodril, oh, Tresor meu, i el Cocodril va {fer l'ullet|el_fer_l_ullet} amb un ull... així!"
+    "facil": "Però en realitat era el Cocodril, oh, Tresor meu, i el Cocodril va fer l'ullet… així!",
+    "normal": "Però en realitat era el Cocodril, oh, Tresor meu, i el Cocodril va {fer l'ullet|el_fer_l_ullet} amb un ull… així!",
+    "ric": "Però en veritat era el Cocodril, oh, Tresor meu, i el Cocodril va {fer l'ullet|el_fer_l_ullet} amb un ull… així!"
    }
   },
   {
@@ -340,9 +340,9 @@
    "to": "tensio",
    "en": "And the Elephant's Child's nose kept on stretching; and the Elephant's Child spread all his little four legs and pulled, and pulled, and pulled, and his nose kept on stretching; and the Crocodile threshed his tail like an oar, and he pulled, and pulled, and pulled, and at each pull the Elephant's Child's nose grew longer and longer--and it hurt him hijjus!",
    "ca": {
-    "facil": "I el nas de l'Elefantet continuava allargant-se. L'Elefantet va obrir les seves quatre potetes i va estirar, i va estirar, i va estirar, i el nas continuava allargant-se. El Cocodril batia la cua com un rem, i estirava, i estirava, i estirava, i a cada estirada el nas de l'Elefantet s'allargava més i més... i li feia molt de mal!",
-    "normal": "I el nas de l'Elefantet continuava allargant-se. L'Elefantet va obrir les seves quatre potetes i va estirar, i va estirar, i va estirar, i el nas continuava allargant-se. El Cocodril batia la cua com un rem, i estirava, i estirava, i estirava, i a cada estirada el nas de l'Elefantet s'allargava més i més... i li feia un mal horrorós!",
-    "ric": "I el nas de l'Elefantet no parava d'allargar-se. L'Elefantet va clavar les seves quatre potetes a terra i va estirar, i va estirar, i va estirar, i el nas continuava allargant-se. El Cocodril batia la cua com un rem, i estirava, i estirava, i estirava, i a cada estirada el nas de l'Elefantet s'allargava més i més... i li feia un mal de mil dimonis!"
+    "facil": "I el nas de l'Elefantet continuava allargant-se. L'Elefantet va obrir les seves quatre potetes i va estirar, i va estirar, i va estirar, i el nas continuava allargant-se. El Cocodril batia la cua com un rem, i estirava, i estirava, i estirava, i a cada estirada el nas de l'Elefantet s'allargava més i més… i li feia molt de mal!",
+    "normal": "I el nas de l'Elefantet continuava allargant-se. L'Elefantet va obrir les seves quatre potetes i va estirar, i va estirar, i va estirar, i el nas continuava allargant-se. El Cocodril batia la cua com un rem, i estirava, i estirava, i estirava, i a cada estirada el nas de l'Elefantet s'allargava més i més… i li feia un mal horrorós!",
+    "ric": "I el nas de l'Elefantet no parava d'allargar-se. L'Elefantet va clavar les seves quatre potetes a terra i va estirar, i va estirar, i va estirar, i el nas continuava allargant-se. El Cocodril batia la cua com un rem, i estirava, i estirava, i estirava, i a cada estirada el nas de l'Elefantet s'allargava més i més… i li feia un mal de mil dimonis!"
    }
   },
   {

@@ -22,8 +22,8 @@
    "en": "Of course the first thing to do was to make a grand survey of the country she was going to travel through. \"It's something very like learning geography,\" thought Alice, as she stood on tiptoe in hopes of being able to see a little further. \"Principal rivers—there are none. Principal mountains—I'm on the only one, but I don't think it's got any name. Principal towns—why, what are those creatures, making honey down there? They can't be bees—nobody ever saw bees a mile off, you know—\" and for some time she stood silent, watching one of them that was bustling about among the flowers, poking its proboscis into them, \"just as if it was a regular bee,\" thought Alice.",
    "ca": {
     "facil": "Evidentment, el primer que havia de fer era mirar bé el país per on viatjaria. «Això s'assembla molt a estudiar {geografia|geografia}», va pensar l'Alícia, posada de puntetes per veure una mica més lluny. «Rius: no n'hi ha cap. Muntanyes: soc a l'única que hi ha, però no crec que tingui nom. Ciutats: vaja, què són aquelles bestioles que fan mel allà baix? No poden ser abelles: ningú no veu una abella a un quilòmetre!» Es va quedar callada una estona, mirant-ne una que anava d'una flor a l'altra i hi ficava la {trompa|trompa}. «Sembla una abella normal i corrent», va pensar.",
-    "normal": "Naturalment, el primer que havia de fer era fer una bona ullada al país pel qual havia de viatjar. «És una cosa molt semblant a estudiar {geografia|geografia}», va pensar l'Alícia, posada de puntetes per veure una mica més lluny. «Rius principals: no n'hi ha cap. Muntanyes principals: soc a l'única que hi ha, però no crec que tingui nom. Ciutats principals: vaja, quines criatures són aquelles que fan mel allà baix? No poden ser abelles: ningú no ha vist mai una abella a una milla de distància, ja se sap...» Es va quedar callada una estona, mirant-ne una que anava d'ací d'allà entre les flors i hi ficava la {trompa|trompa}. «Com si fos una abella normal i corrent», va pensar l'Alícia.",
-    "ric": "Naturalment, el primer que calia fer era {escrutar|escrutar} amb deteniment el país pel qual havia d'emprendre el viatge. «Això s'assembla de ben a prop a estudiar {geografia|geografia}», va rumiar l'Alícia, posada de puntetes per albirar una mica més lluny. «Rius principals: ni un. Muntanyes principals: soc a l'única que hi ha, però dubto que tingui nom. Ciutats principals: vaja, quines criatures són aquelles que fan mel allà baix? No poden ser abelles: ningú no ha vist mai una abella a una milla de distància, ja se sap...» Va romandre callada una estona, observant-ne una que anava i venia entre les flors i hi ficava la {trompa|trompa}. «Talment una abella ben normal», va pensar l'Alícia."
+    "normal": "Naturalment, el primer que havia de fer era fer una bona ullada al país pel qual havia de viatjar. «És una cosa molt semblant a estudiar {geografia|geografia}», va pensar l'Alícia, posada de puntetes per veure una mica més lluny. «Rius principals: no n'hi ha cap. Muntanyes principals: soc a l'única que hi ha, però no crec que tingui nom. Ciutats principals: vaja, quines criatures són aquelles que fan mel allà baix? No poden ser abelles: ningú no ha vist mai una abella a una milla de distància, ja se sap…» Es va quedar callada una estona, mirant-ne una que anava d'ací d'allà entre les flors i hi ficava la {trompa|trompa}. «Com si fos una abella normal i corrent», va pensar l'Alícia.",
+    "ric": "Naturalment, el primer que calia fer era {escrutar|escrutar} amb deteniment el país pel qual havia d'emprendre el viatge. «Això s'assembla de ben a prop a estudiar {geografia|geografia}», va rumiar l'Alícia, posada de puntetes per albirar una mica més lluny. «Rius principals: ni un. Muntanyes principals: soc a l'única que hi ha, però dubto que tingui nom. Ciutats principals: vaja, quines criatures són aquelles que fan mel allà baix? No poden ser abelles: ningú no ha vist mai una abella a una milla de distància, ja se sap…» Va romandre callada una estona, observant-ne una que anava i venia entre les flors i hi ficava la {trompa|trompa}. «Talment una abella ben normal», va pensar l'Alícia."
    }
   },
   {
@@ -32,9 +32,9 @@
    "to": "sorpresa",
    "en": "However, this was anything but a regular bee: in fact it was an elephant—as Alice soon found out, though the idea quite took her breath away at first. \"And what enormous flowers they must be!\" was her next idea. \"Something like cottages with the roofs taken off, and stalks put to them—and what quantities of honey they must make! I think I'll go down and—no, I won't just yet,\" she went on, checking herself just as she was beginning to run down the hill, and trying to find some excuse for turning shy so suddenly. \"It'll never do to go down among them without a good long branch to brush them away—and what fun it'll be when they ask me how I like my walk. I shall say—'Oh, I like it well enough—'\" (here came the favourite little toss of the head), \"'only it was so dusty and hot, and the elephants did tease so!'\"",
    "ca": {
-    "facil": "Però no era gens una abella normal: era un elefant! L'Alícia ho va descobrir de seguida, tot i que al principi gairebé {es va quedar sense alè|deixar_sense_ale}. «Quines flors tan enormes que han de ser!», va pensar. «Semblen cases sense teulada, amb una tija. I quanta mel que han de fer! Baixaré i... no, encara no», va dir, parant-se just quan començava a córrer pel pendent. Buscava una {excusa|excusa} per no baixar. «Hi hauria d'anar amb una branca llarga per apartar-los. Quina gràcia, quan em preguntin què tal la passejada! Diré: “Bé, però feia molta calor i els elefants no paraven de molestar-me!”»",
-    "normal": "Però allò no tenia res d'abella normal i corrent: de fet, era un elefant, cosa que l'Alícia va descobrir de seguida, tot i que la idea gairebé {la va deixar sense alè|deixar_sense_ale} al principi. «I quines flors tan enormes que han de ser!», va pensar després. «Com cabanes sense teulada i amb una tija afegida... i quanta mel que han de fer! Crec que baixaré i... no, encara no», va continuar, aturant-se just quan començava a córrer pel pendent i buscant alguna {excusa|excusa} per haver-se tornat tímida de cop. «No convé gens baixar-hi sense una bona branca llarga per apartar-los... i que divertit serà quan em preguntin què tal m'ha anat la passejada! Jo diré: “Oh, no ha estat gens malament...”» (aquí va venir el seu gest favorit de llençar el cap enrere) «“només que feia una pols i una calor, i els elefants no paraven de molestar-me!”»",
-    "ric": "Però allò no tenia res d'abella com cal: en realitat era un elefant, cosa que l'Alícia va descobrir de seguida, encara que al principi la idea {la va deixar sense alè|deixar_sense_ale}. «I quines flors tan descomunals que han de ser!», va pensar tot seguit. «Com cabanes a les quals han llevat la teulada i han afegit una tija... i quanta mel que deuen fer! Crec que baixaré i... no, encara no», va dir, frenant-se just quan començava a davallar pel pendent i cercant alguna {excusa|excusa} per haver-se tornat tímida de cop. «No convé gens abaixar-s'hi sense una bona branca llarga per apartar-los... i quina gràcia, quan em preguntin què tal la passejada! Jo diré: “Oh, no ha estat gens malament...”» (aquí va aparèixer el seu gest favorit de llençar el cap enrere) «“només que feia una pols i una calor, i els elefants no paraven de {fer-me la guitza|fer_la_guitza}!”»"
+    "facil": "Però no era gens una abella normal: era un elefant! L'Alícia ho va descobrir de seguida, tot i que al principi gairebé {es va quedar sense alè|deixar_sense_ale}. «Quines flors tan enormes que han de ser!», va pensar. «Semblen cases sense teulada, amb una tija. I quanta mel que han de fer! Baixaré i… no, encara no», va dir, parant-se just quan començava a córrer pel pendent. Buscava una {excusa|excusa} per no baixar. «Hi hauria d'anar amb una branca llarga per apartar-los. Quina gràcia, quan em preguntin què tal la passejada! Diré: “Bé, però feia molta calor i els elefants no paraven de molestar-me!”»",
+    "normal": "Però allò no tenia res d'abella normal i corrent: de fet, era un elefant, cosa que l'Alícia va descobrir de seguida, tot i que la idea gairebé {la va deixar sense alè|deixar_sense_ale} al principi. «I quines flors tan enormes que han de ser!», va pensar després. «Com cabanes sense teulada i amb una tija afegida… i quanta mel que han de fer! Crec que baixaré i… no, encara no», va continuar, aturant-se just quan començava a córrer pel pendent i buscant alguna {excusa|excusa} per haver-se tornat tímida de cop. «No convé gens baixar-hi sense una bona branca llarga per apartar-los… i que divertit serà quan em preguntin què tal m'ha anat la passejada! Jo diré: “Oh, no ha estat gens malament…”» (aquí va venir el seu gest favorit de llençar el cap enrere) «“només que feia una pols i una calor, i els elefants no paraven de molestar-me!”»",
+    "ric": "Però allò no tenia res d'abella com cal: en realitat era un elefant, cosa que l'Alícia va descobrir de seguida, encara que al principi la idea {la va deixar sense alè|deixar_sense_ale}. «I quines flors tan descomunals que han de ser!», va pensar tot seguit. «Com cabanes a les quals han llevat la teulada i han afegit una tija… i quanta mel que deuen fer! Crec que baixaré i… no, encara no», va dir, frenant-se just quan començava a davallar pel pendent i cercant alguna {excusa|excusa} per haver-se tornat tímida de cop. «No convé gens abaixar-s'hi sense una bona branca llarga per apartar-los… i quina gràcia, quan em preguntin què tal la passejada! Jo diré: “Oh, no ha estat gens malament…”» (aquí va aparèixer el seu gest favorit de llençar el cap enrere) «“només que feia una pols i una calor, i els elefants no paraven de {fer-me la guitza|fer_la_guitza}!”»"
    }
   },
   {
@@ -208,9 +208,9 @@
    "to": "misteri",
    "en": "Alice couldn't see who was sitting beyond the Beetle, but a hoarse voice spoke next. \"Change engines—\" it said, and was obliged to leave off.",
    "ca": {
-    "facil": "L'Alícia no podia veure qui seia més enllà de l'Escarabat, però de seguida va parlar una veu ronca. «Canvieu de màquina...», va dir, i es va haver d'aturar.",
-    "normal": "L'Alícia no podia veure qui seia més enllà de l'Escarabat, però de seguida va parlar una veu ronca. «Canvieu de màquina...», va dir, i va haver de callar.",
-    "ric": "L'Alícia no podia distingir qui seia més enllà de l'Escarabat, però de seguida va parlar una veu enrogallada. «Canvieu de màquina...», va dir, i es va quedar sense veu."
+    "facil": "L'Alícia no podia veure qui seia més enllà de l'Escarabat, però de seguida va parlar una veu ronca. «Canvieu de màquina…», va dir, i es va haver d'aturar.",
+    "normal": "L'Alícia no podia veure qui seia més enllà de l'Escarabat, però de seguida va parlar una veu ronca. «Canvieu de màquina…», va dir, i va haver de callar.",
+    "ric": "L'Alícia no podia distingir qui seia més enllà de l'Escarabat, però de seguida va parlar una veu enrogallada. «Canvieu de màquina…», va dir, i es va quedar sense veu."
    }
   },
   {
@@ -219,9 +219,9 @@
    "to": "humor",
    "en": "\"It sounds like a horse,\" Alice thought to herself. And an extremely small voice, close to her ear, said, \"You might make a joke on that—something about 'horse' and 'hoarse,' you know.\"",
    "ca": {
-    "facil": "«Té la veu d'un cavall», va pensar l'Alícia. I una veu molt petita, a prop de l'orella, va dir: «Hi podries fer una broma: alguna cosa amb “{a cavall regalat|cavall_regalat}...”, ja saps.»",
-    "normal": "«Té la veu d'un cavall», va pensar l'Alícia. I una veu extremament petita, a prop de l'orella, va dir: «Hi podries fer una broma: alguna cosa amb “{a cavall regalat|cavall_regalat}...”, ja saps.»",
-    "ric": "«Té veu de cavall», va pensar l'Alícia. I una veu minúscula, ben a prop de l'orella, va dir: «Hi podries fer una broma: alguna cosa amb “{a cavall regalat|cavall_regalat}...”, ja saps.»"
+    "facil": "«Té la veu d'un cavall», va pensar l'Alícia. I una veu molt petita, a prop de l'orella, va dir: «Hi podries fer una broma: alguna cosa amb “{a cavall regalat|cavall_regalat}…”, ja saps.»",
+    "normal": "«Té la veu d'un cavall», va pensar l'Alícia. I una veu extremament petita, a prop de l'orella, va dir: «Hi podries fer una broma: alguna cosa amb “{a cavall regalat|cavall_regalat}…”, ja saps.»",
+    "ric": "«Té veu de cavall», va pensar l'Alícia. I una veu minúscula, ben a prop de l'orella, va dir: «Hi podries fer una broma: alguna cosa amb “{a cavall regalat|cavall_regalat}…”, ja saps.»"
    }
   },
   {
@@ -230,9 +230,9 @@
    "to": "humor",
    "en": "Then a very gentle voice in the distance said, \"She must be labelled 'Lass, with care,' you know—\"",
    "ca": {
-    "facil": "Aleshores una veu molt suau, a la llunyania, va dir: «S'ha de posar una {etiqueta|etiquetar} a la nena: “Fràgil, tracteu-la amb cura”, ja ho saps...»",
-    "normal": "Aleshores una veu molt suau, a la llunyania, va dir: «L'hauríem d'{etiquetar|etiquetar}: “Nena: fràgil, manipular amb cura”, ja ho saps...»",
-    "ric": "Aleshores una veu molt dolça, des de la llunyania, va dir: «L'hauríem d'{etiquetar|etiquetar}: “Nena: fràgil, manipular amb cura”, ja ho saps...»"
+    "facil": "Aleshores una veu molt suau, a la llunyania, va dir: «S'ha de posar una {etiqueta|etiquetar} a la nena: “Fràgil, tracteu-la amb cura”, ja ho saps…»",
+    "normal": "Aleshores una veu molt suau, a la llunyania, va dir: «L'hauríem d'{etiquetar|etiquetar}: “Nena: fràgil, manipular amb cura”, ja ho saps…»",
+    "ric": "Aleshores una veu molt dolça, des de la llunyania, va dir: «L'hauríem d'{etiquetar|etiquetar}: “Nena: fràgil, manipular amb cura”, ja ho saps…»"
    }
   },
   {
@@ -241,9 +241,9 @@
    "to": "humor",
    "en": "And after that other voices went on (\"What a number of people there are in the carriage!\" thought Alice), saying, \"She must go by post, as she's got a head on her—\" \"She must be sent as a message by the telegraph—\" \"She must draw the train herself the rest of the way—\" and so on.",
    "ca": {
-    "facil": "I després altres veus van continuar (quanta gent que hi havia al vagó, va pensar l'Alícia): «Ha d'anar per correu, que ja té el cap fet: només cal posar-hi un {segell|segell}...» «Cal enviar-la per {telègraf|telegraf}...» «Ha d'estirar ella el tren la resta del camí...» i així successivament.",
-    "normal": "I després altres veus van continuar («Quanta gent que hi ha al vagó!», va pensar l'Alícia). Deien: «Ha d'anar per correu, que ja té el cap fet: només cal enganxar-hi un {segell|segell}...» «Cal enviar-la com a missatge pel {telègraf|telegraf}...» «Ha d'estirar ella mateixa el tren la resta del camí...» i així successivament.",
-    "ric": "I després altres veus van prendre el relleu («Quanta gent que hi ha al vagó!», va pensar l'Alícia). Deien: «Ha d'anar per correu, que ja té el cap fet: només cal enganxar-hi un {segell|segell}...» «Cal trametre-la com a missatge pel {telègraf|telegraf}...» «Ha de tirar ella mateixa del tren la resta del camí...» i així successivament."
+    "facil": "I després altres veus van continuar (quanta gent que hi havia al vagó, va pensar l'Alícia): «Ha d'anar per correu, que ja té el cap fet: només cal posar-hi un {segell|segell}…» «Cal enviar-la per {telègraf|telegraf}…» «Ha d'estirar ella el tren la resta del camí…» i així successivament.",
+    "normal": "I després altres veus van continuar («Quanta gent que hi ha al vagó!», va pensar l'Alícia). Deien: «Ha d'anar per correu, que ja té el cap fet: només cal enganxar-hi un {segell|segell}…» «Cal enviar-la com a missatge pel {telègraf|telegraf}…» «Ha d'estirar ella mateixa el tren la resta del camí…» i així successivament.",
+    "ric": "I després altres veus van prendre el relleu («Quanta gent que hi ha al vagó!», va pensar l'Alícia). Deien: «Ha d'anar per correu, que ja té el cap fet: només cal enganxar-hi un {segell|segell}…» «Cal trametre-la com a missatge pel {telègraf|telegraf}…» «Ha de tirar ella mateixa del tren la resta del camí…» i així successivament."
    }
   },
   {
@@ -329,9 +329,9 @@
    "to": "sorpresa",
    "en": "\"What, then you don't—\" the little voice began, when it was drowned by a shrill scream from the engine, and everybody jumped up in alarm, Alice among the rest.",
    "ca": {
-    "facil": "«Com, doncs no...», va començar la veueta, quan la va tapar un xiulet molt agut de la {locomotora|locomotora}. Tothom va botar d'espant, l'Alícia també.",
-    "normal": "«Com, doncs no...», va començar la veueta, quan la va ofegar un xiulet estrident de la {locomotora|locomotora}, i tothom va botar d'espant, l'Alícia també.",
-    "ric": "«Com, doncs no...», va començar la veueta, quan un xiulet estrident de la {locomotora|locomotora} la va ofegar, i tothom va botar d'esglai, l'Alícia també."
+    "facil": "«Com, doncs no…», va començar la veueta, quan la va tapar un xiulet molt agut de la {locomotora|locomotora}. Tothom va botar d'espant, l'Alícia també.",
+    "normal": "«Com, doncs no…», va començar la veueta, quan la va ofegar un xiulet estrident de la {locomotora|locomotora}, i tothom va botar d'espant, l'Alícia també.",
+    "ric": "«Com, doncs no…», va començar la veueta, quan un xiulet estrident de la {locomotora|locomotora} la va ofegar, i tothom va botar d'esglai, l'Alícia també."
    }
   },
   {
@@ -406,9 +406,9 @@
    "to": "humor",
    "en": "\"—then you don't like all insects?\" the Gnat went on, as quietly as if nothing had happened.",
    "ca": {
-    "facil": "«...doncs no t'agraden tots els insectes?», va continuar el Mosquit, {fent-se el desentès|fer_se_el_desentes}, tan tranquil com si no hagués passat res.",
-    "normal": "«...doncs no t'agraden tots els insectes?», va continuar el Mosquit, {fent-se el desentès|fer_se_el_desentes}, tan tranquil com si no hagués passat res.",
-    "ric": "«...doncs no t'agraden tots els insectes?», va continuar el Mosquit, tan plàcid com si no hagués passat res, {fent-se el desentès|fer_se_el_desentes}."
+    "facil": "«…doncs no t'agraden tots els insectes?», va continuar el Mosquit, {fent-se el desentès|fer_se_el_desentes}, tan tranquil com si no hagués passat res.",
+    "normal": "«…doncs no t'agraden tots els insectes?», va continuar el Mosquit, {fent-se el desentès|fer_se_el_desentes}, tan tranquil com si no hagués passat res.",
+    "ric": "«…doncs no t'agraden tots els insectes?», va continuar el Mosquit, tan plàcid com si no hagués passat res, {fent-se el desentès|fer_se_el_desentes}."
    }
   },
   {
@@ -714,9 +714,9 @@
    "to": "humor",
    "en": "\"And yet I don't know,\" the Gnat went on in a careless tone: \"only think how convenient it would be if you could manage to go home without it! For instance, if the governess wanted to call you to your lessons, she would call out 'come here—,' and there she would have to leave off, because there wouldn't be any name for her to call, and of course you wouldn't have to go, you know.\"",
    "ca": {
-    "facil": "«I tanmateix, no ho sé», va continuar el Mosquit, distret: «pensa que còmode seria poder tornar a casa sense nom! Per exemple, si la {governanta|governanta} et volgués cridar a classe, diria “vine aquí...”, i s'hauria d'aturar, perquè no tindria cap nom per cridar. I tu, és clar, no hauries d'anar-hi, saps?»",
-    "normal": "«I tanmateix, no ho sé», va continuar el Mosquit amb to distret: «només cal pensar que còmode seria si poguessis tornar a casa sense nom! Per exemple, si la {governanta|governanta} et volgués cridar a la lliçó, diria “vine aquí...”, i s'hauria de quedar aquí, perquè no tindria cap nom per cridar, i, és clar, tu no hauries d'anar-hi, saps?»",
-    "ric": "«I tanmateix, no ho sé», va continuar el Mosquit amb aire distret: «només cal pensar quina comoditat seria poder tornar a casa sense nom! Per exemple, si la {governanta|governanta} et volgués cridar a la lliçó, diria “vine aquí...”, i s'hauria d'aturar, perquè no tindria cap nom per cridar, i, és clar, tu no hauries d'anar-hi, saps?»"
+    "facil": "«I tanmateix, no ho sé», va continuar el Mosquit, distret: «pensa que còmode seria poder tornar a casa sense nom! Per exemple, si la {governanta|governanta} et volgués cridar a classe, diria “vine aquí…”, i s'hauria d'aturar, perquè no tindria cap nom per cridar. I tu, és clar, no hauries d'anar-hi, saps?»",
+    "normal": "«I tanmateix, no ho sé», va continuar el Mosquit amb to distret: «només cal pensar que còmode seria si poguessis tornar a casa sense nom! Per exemple, si la {governanta|governanta} et volgués cridar a la lliçó, diria “vine aquí…”, i s'hauria de quedar aquí, perquè no tindria cap nom per cridar, i, és clar, tu no hauries d'anar-hi, saps?»",
+    "ric": "«I tanmateix, no ho sé», va continuar el Mosquit amb aire distret: «només cal pensar quina comoditat seria poder tornar a casa sense nom! Per exemple, si la {governanta|governanta} et volgués cridar a la lliçó, diria “vine aquí…”, i s'hauria d'aturar, perquè no tindria cap nom per cridar, i, és clar, tu no hauries d'anar-hi, saps?»"
    }
   },
   {
@@ -813,9 +813,9 @@
    "to": "misteri",
    "en": "She was rambling on in this way when she reached the wood: it looked very cool and shady. \"Well, at any rate it's a great comfort,\" she said as she stepped under the trees, \"after being so hot, to get into the—into what?\" she went on, rather surprised at not being able to think of the word. \"I mean to get under the—under the—under this, you know!\" putting her hand on the trunk of the tree. \"What does it call itself, I wonder? I do believe it's got no name—why, to be sure it hasn't!\"",
    "ca": {
-    "facil": "Va continuar rumiant així fins que va arribar al bosc: semblava fresc i ombrívol. «Bé, almenys és un gran consol», va dir en entrar sota els arbres, «després de tanta calor, entrar al... al què?», va continuar, sorpresa de no trobar la paraula. «Vull dir, entrar sota el... sota el... sota això, ja m'entens!», amb la mà al tronc. «Com es diu? Crec que no té nom: és clar, no en té!»",
-    "normal": "Va continuar rumiant així fins que va arribar al bosc: semblava molt fresc i ombrívol. «Bé, en tot cas és un gran consol», va dir en entrar sota els arbres, «després de tanta calor, entrar al... al què?», va continuar, sorpresa de no poder pensar la paraula. «Vull dir, entrar sota el... sota el... sota això, ja m'entens!», posant la mà al tronc de l'arbre. «Com es diu, ell? Crec que no té nom: és clar, no en té!»",
-    "ric": "Va continuar rumiant d'aquesta manera fins que va arribar al bosc: semblava molt fresc i ombrívol. «Bé, en tot cas és un gran consol», va dir en entrar sota els arbres, «després de tanta calor, entrar al... al què?», va continuar, sorpresa de no poder pensar la paraula. «Vull dir, entrar sota el... sota el... sota això, ja m'entens!», posant la mà al tronc de l'arbre. «Com es diu, ell? Crec que no té nom: és clar, no en té!»"
+    "facil": "Va continuar rumiant així fins que va arribar al bosc: semblava fresc i ombrívol. «Bé, almenys és un gran consol», va dir en entrar sota els arbres, «després de tanta calor, entrar al… al què?», va continuar, sorpresa de no trobar la paraula. «Vull dir, entrar sota el… sota el… sota això, ja m'entens!», amb la mà al tronc. «Com es diu? Crec que no té nom: és clar, no en té!»",
+    "normal": "Va continuar rumiant així fins que va arribar al bosc: semblava molt fresc i ombrívol. «Bé, en tot cas és un gran consol», va dir en entrar sota els arbres, «després de tanta calor, entrar al… al què?», va continuar, sorpresa de no poder pensar la paraula. «Vull dir, entrar sota el… sota el… sota això, ja m'entens!», posant la mà al tronc de l'arbre. «Com es diu, ell? Crec que no té nom: és clar, no en té!»",
+    "ric": "Va continuar rumiant d'aquesta manera fins que va arribar al bosc: semblava molt fresc i ombrívol. «Bé, en tot cas és un gran consol», va dir en entrar sota els arbres, «després de tanta calor, entrar al… al què?», va continuar, sorpresa de no poder pensar la paraula. «Vull dir, entrar sota el… sota el… sota això, ja m'entens!», posant la mà al tronc de l'arbre. «Com es diu, ell? Crec que no té nom: és clar, no en té!»"
    }
   },
   {
@@ -824,9 +824,9 @@
    "to": "misteri",
    "en": "She stood silent for a minute, thinking: then she suddenly began again. \"Then it really has happened, after all! And now, who am I? I will remember, if I can! I'm determined to do it!\" But being determined didn't help much, and all she could say, after a great deal of puzzling, was, \"L, I know it begins with L!\"",
    "ca": {
-    "facil": "Es va quedar callada un moment, pensant. Després, de sobte, va tornar a parlar: «Així que ha passat de debò! I ara, qui soc? Ho recordaré, si puc! Estic decidida a aconseguir-ho!» Però estar decidida no la va ajudar gaire, i només va poder dir: «L... ho tinc a la {punta de la llengua|punta_llengua}! Sé que comença per L!»",
-    "normal": "Es va quedar callada un moment, pensant; després, de sobte, va tornar a començar. «Així que ha passat de debò, després de tot! I ara, qui soc? Ho recordaré, si puc! Estic decidida a aconseguir-ho!» Però estar decidida no va ajudar gaire, i tot el que va poder dir, després de molt rumiar, va ser: «L... ho tinc a la {punta de la llengua|punta_llengua}! Sé que comença per L!»",
-    "ric": "Es va quedar callada un moment, cavil·lant; després, de sobte, va tornar a començar. «Així que ha passat de debò, després de tot! I ara, qui soc? Ho recordaré, si puc! Estic decidida a aconseguir-ho!» Però la decisió no la va ajudar gaire, i tot el que va poder dir, després de molt rumiar, va ser: «L... ho tinc a la {punta de la llengua|punta_llengua}! Sé que comença per L!»"
+    "facil": "Es va quedar callada un moment, pensant. Després, de sobte, va tornar a parlar: «Així que ha passat de debò! I ara, qui soc? Ho recordaré, si puc! Estic decidida a aconseguir-ho!» Però estar decidida no la va ajudar gaire, i només va poder dir: «L… ho tinc a la {punta de la llengua|punta_llengua}! Sé que comença per L!»",
+    "normal": "Es va quedar callada un moment, pensant; després, de sobte, va tornar a començar. «Així que ha passat de debò, després de tot! I ara, qui soc? Ho recordaré, si puc! Estic decidida a aconseguir-ho!» Però estar decidida no va ajudar gaire, i tot el que va poder dir, després de molt rumiar, va ser: «L… ho tinc a la {punta de la llengua|punta_llengua}! Sé que comença per L!»",
+    "ric": "Es va quedar callada un moment, cavil·lant; després, de sobte, va tornar a començar. «Així que ha passat de debò, després de tot! I ara, qui soc? Ho recordaré, si puc! Estic decidida a aconseguir-ho!» Però la decisió no la va ajudar gaire, i tot el que va poder dir, després de molt rumiar, va ser: «L… ho tinc a la {punta de la llengua|punta_llengua}! Sé que comença per L!»"
    }
   },
   {
@@ -912,9 +912,9 @@
    "to": "trist",
    "en": "Alice stood looking after it, almost ready to cry with vexation at having lost her dear little fellow-traveller so suddenly. \"However, I know my name now.\" she said, \"that's some comfort. Alice—Alice—I won't forget it again. And now, which of these finger-posts ought I to follow, I wonder?\"",
    "ca": {
-    "facil": "L'Alícia es va quedar mirant com marxava, a punt de plorar de disgust per haver perdut el seu estimat company de viatge. «De totes maneres, ja sé com em dic», va dir, «això és un consol. Alícia... Alícia... no ho tornaré a oblidar. I ara, quin d'aquests {pals indicadors|pal_indicador} he de seguir?»",
-    "normal": "L'Alícia es va quedar mirant-lo mentre marxava, a punt de plorar de disgust per haver perdut tan de cop el seu estimat company de viatge. «De totes maneres, ja sé com em dic», va dir, «això és un consol. Alícia... Alícia... no ho tornaré a oblidar. I ara, quin d'aquests {pals indicadors|pal_indicador} he de seguir, em pregunto?»",
-    "ric": "L'Alícia es va quedar mirant-lo mentre marxava, a punt de plorar de disgust per haver perdut tan de cop el seu estimat company de viatge. «De totes maneres, ja sé com em dic», va dir, «i això és un consol. Alícia... Alícia... no ho tornaré a oblidar. I ara, quin d'aquests {pals indicadors|pal_indicador} he de seguir, em pregunto?»"
+    "facil": "L'Alícia es va quedar mirant com marxava, a punt de plorar de disgust per haver perdut el seu estimat company de viatge. «De totes maneres, ja sé com em dic», va dir, «això és un consol. Alícia… Alícia… no ho tornaré a oblidar. I ara, quin d'aquests {pals indicadors|pal_indicador} he de seguir?»",
+    "normal": "L'Alícia es va quedar mirant-lo mentre marxava, a punt de plorar de disgust per haver perdut tan de cop el seu estimat company de viatge. «De totes maneres, ja sé com em dic», va dir, «això és un consol. Alícia… Alícia… no ho tornaré a oblidar. I ara, quin d'aquests {pals indicadors|pal_indicador} he de seguir, em pregunto?»",
+    "ric": "L'Alícia es va quedar mirant-lo mentre marxava, a punt de plorar de disgust per haver perdut tan de cop el seu estimat company de viatge. «De totes maneres, ja sé com em dic», va dir, «i això és un consol. Alícia… Alícia… no ho tornaré a oblidar. I ara, quin d'aquests {pals indicadors|pal_indicador} he de seguir, em pregunto?»"
    }
   },
   {
@@ -945,9 +945,9 @@
    "to": "humor",
    "en": "\"I do believe,\" said Alice at last, \"that they live in the same house! I wonder I never thought of that before—But I can't stay there long. I'll just call and say 'how d'you do?' and ask them the way out of the wood. If I could only get to the Eighth Square before it gets dark!\" So she wandered on, talking to herself as she went, till, on turning a sharp corner, she came upon two fat little men, so suddenly that she could not help starting back, but in another moment she recovered herself, feeling sure that they must be",
    "ca": {
-    "facil": "«Crec de debò», va dir finalment l'Alícia, «que viuen a la mateixa casa! Com és que no hi havia pensat abans...? Però no m'hi puc quedar gaire. Només passaré a dir-los “bon dia” i a preguntar-los com es surt del bosc. Si pogués arribar a la vuitena casella abans que es faci fosc!» I va continuar caminant, parlant sola, fins que, en girar un revolt tancat, es va trobar de cop amb dos homenets grassonets, tan de sobte que va fer un pas enrere. Però un moment després es va refer, convençuda que havien de ser",
-    "normal": "«Crec de debò», va dir finalment l'Alícia, «que viuen a la mateixa casa! Em pregunto com és que no hi havia pensat abans... Però no m'hi puc quedar gaire. Només passaré a dir-los “bon dia” i a preguntar-los com se surt del bosc. Si pogués arribar a la vuitena casella abans que es faci fosc!» I així va continuar caminant, parlant sola. En girar un revolt tancat, es va trobar de cop amb dos homenets grassonets, tan de sobte que no va poder evitar fer un pas enrere. Però un moment després es va refer, convençuda que havien de ser",
-    "ric": "«Crec de debò», va dir finalment l'Alícia, «que viuen a la mateixa casa! Em pregunto com és que no hi havia caigut abans... Però no m'hi puc quedar gaire. Només passaré a dir-los “bon dia” i a preguntar-los com se surt del bosc. Si pogués arribar a la vuitena casella abans que es faci fosc!» I així va seguir endavant, parlant sola. En girar un revolt tancat, es va trobar de cop amb dos homenets grassonets, tan de sobte que no va poder evitar fer un pas enrere. Però un moment després es va refer, convençuda que havien de ser"
+    "facil": "«Crec de debò», va dir finalment l'Alícia, «que viuen a la mateixa casa! Com és que no hi havia pensat abans…? Però no m'hi puc quedar gaire. Només passaré a dir-los “bon dia” i a preguntar-los com es surt del bosc. Si pogués arribar a la vuitena casella abans que es faci fosc!» I va continuar caminant, parlant sola, fins que, en girar un revolt tancat, es va trobar de cop amb dos homenets grassonets, tan de sobte que va fer un pas enrere. Però un moment després es va refer, convençuda que havien de ser",
+    "normal": "«Crec de debò», va dir finalment l'Alícia, «que viuen a la mateixa casa! Em pregunto com és que no hi havia pensat abans… Però no m'hi puc quedar gaire. Només passaré a dir-los “bon dia” i a preguntar-los com se surt del bosc. Si pogués arribar a la vuitena casella abans que es faci fosc!» I així va continuar caminant, parlant sola. En girar un revolt tancat, es va trobar de cop amb dos homenets grassonets, tan de sobte que no va poder evitar fer un pas enrere. Però un moment després es va refer, convençuda que havien de ser",
+    "ric": "«Crec de debò», va dir finalment l'Alícia, «que viuen a la mateixa casa! Em pregunto com és que no hi havia caigut abans… Però no m'hi puc quedar gaire. Només passaré a dir-los “bon dia” i a preguntar-los com se surt del bosc. Si pogués arribar a la vuitena casella abans que es faci fosc!» I així va seguir endavant, parlant sola. En girar un revolt tancat, es va trobar de cop amb dos homenets grassonets, tan de sobte que no va poder evitar fer un pas enrere. Però un moment després es va refer, convençuda que havien de ser"
    }
   }
  ],

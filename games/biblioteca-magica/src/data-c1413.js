@@ -43,9 +43,9 @@
    "to": "emotiu",
    "en": "\"Yes--no--I don't know,\" said Marilla wearily, looking up. \"I suppose I am tired but I haven't thought about it. It's not that.\"",
    "ca": {
-    "facil": "«Sí... no... no ho sé», va dir la Marilla, alçant la vista. «Suposo que estic cansada. Però no és això.»",
-    "normal": "«Sí... no... no ho sé», va dir la Marilla, cansada, alçant la vista. «Suposo que estic cansada, però no hi he pensat. No és això.»",
-    "ric": "«Sí... no... no ho sé», va dir la Marilla amb veu cansada, alçant la mirada. «Deu ser que estic cansada, però no m'hi he parat a pensar. No és això.»"
+    "facil": "«Sí… no… no ho sé», va dir la Marilla, alçant la vista. «Suposo que estic cansada. Però no és això.»",
+    "normal": "«Sí… no… no ho sé», va dir la Marilla, cansada, alçant la vista. «Suposo que estic cansada, però no hi he pensat. No és això.»",
+    "ric": "«Sí… no… no ho sé», va dir la Marilla amb veu cansada, alçant la mirada. «Deu ser que estic cansada, però no m'hi he parat a pensar. No és això.»"
    }
   },
   {
@@ -99,8 +99,8 @@
    "en": "\"I don't call it much hope,\" said Marilla bitterly. \"What am I to live for if I can't read or sew or do anything like that? I might as well be blind--or dead. And as for crying, I can't help that when I get lonesome. But there, it's no good talking about it. If you'll get me a cup of tea I'll be thankful. I'm about done out. Don't say anything about this to any one for a spell yet, anyway. I can't bear that folks should come here to question and sympathize and talk about it.\"",
    "ca": {
     "facil": "«No em sembla gaire esperança», va dir la Marilla amargament. «Per què he de viure, si no puc llegir ni cosir? Tant se val ser cega o morta. Plorar tampoc no ho puc evitar quan em sento sola. Però no serveix de res parlar-ne. Porta'm una tassa de te, si us plau. Estic {feta pols|estar_fet_pols}. No diguis res a ningú. No vull que la gent vingui a fer preguntes i a compadir-me.»",
-    "normal": "«A mi no em sembla gaire esperança», va dir la Marilla amargament. «Per què he de viure, si no puc llegir ni cosir ni res d'això? Tant se val ser cega... o morta. Pel que fa a plorar, no ho puc evitar quan em sento sola. Però bé, no serveix de res parlar-ne. Si em portes una tassa de te, t'ho agrairé. Estic {feta pols|estar_fet_pols}. De moment no en diguis res a ningú. No puc suportar que la gent vingui aquí a fer preguntes, a compadir-me i a parlar-ne.»",
-    "ric": "«A mi no em sembla gaire esperança», va dir la Marilla amargament. «Per què he de viure, si no puc llegir ni cosir ni res d'això? Tant se val ser cega... o morta. Pel que fa a plorar, no ho puc evitar quan em sento sola. Però bé, no serveix de res parlar-ne. Si em portes una tassa de te, t'ho agrairé. Estic {feta pols|estar_fet_pols}. De moment no en diguis res a ningú. No puc suportar que la gent vingui aquí a fer preguntes, a compadir-me i a parlar-ne.»"
+    "normal": "«A mi no em sembla gaire esperança», va dir la Marilla amargament. «Per què he de viure, si no puc llegir ni cosir ni res d'això? Tant se val ser cega… o morta. Pel que fa a plorar, no ho puc evitar quan em sento sola. Però bé, no serveix de res parlar-ne. Si em portes una tassa de te, t'ho agrairé. Estic {feta pols|estar_fet_pols}. De moment no en diguis res a ningú. No puc suportar que la gent vingui aquí a fer preguntes, a compadir-me i a parlar-ne.»",
+    "ric": "«A mi no em sembla gaire esperança», va dir la Marilla amargament. «Per què he de viure, si no puc llegir ni cosir ni res d'això? Tant se val ser cega… o morta. Pel que fa a plorar, no ho puc evitar quan em sento sola. Però bé, no serveix de res parlar-ne. Si em portes una tassa de te, t'ho agrairé. Estic {feta pols|estar_fet_pols}. De moment no en diguis res a ningú. No puc suportar que la gent vingui aquí a fer preguntes, a compadir-me i a parlar-ne.»"
    }
   },
   {
@@ -209,8 +209,8 @@
    "en": "\"Oh, Anne, I wish I didn't have to. But you can see for yourself. I can't stay here alone. I'd go crazy with trouble and loneliness. And my sight would go--I know it would.\"",
    "ca": {
     "facil": "«Ai, Anna, tant de bo no hagués de fer-ho. Però no puc quedar-me aquí sola. Em tornaria boja de preocupació i de solitud. I perdria la vista, n'estic segura.»",
-    "normal": "«Ai, Anna, tant de bo no hagués de fer-ho. Però tu mateixa ho veus. No puc quedar-me aquí sola. Em tornaria boja de preocupació i de solitud. I perdria la vista... sé que la perdria.»",
-    "ric": "«Ai, Anna, tant de bo no hagués de fer-ho. Però tu mateixa ho veus. No puc quedar-me aquí sola. Em tornaria boja de preocupació i de solitud. I perdria la vista... sé que la perdria.»"
+    "normal": "«Ai, Anna, tant de bo no hagués de fer-ho. Però tu mateixa ho veus. No puc quedar-me aquí sola. Em tornaria boja de preocupació i de solitud. I perdria la vista… sé que la perdria.»",
+    "ric": "«Ai, Anna, tant de bo no hagués de fer-ho. Però tu mateixa ho veus. No puc quedar-me aquí sola. Em tornaria boja de preocupació i de solitud. I perdria la vista… sé que la perdria.»"
    }
   },
   {
@@ -242,8 +242,8 @@
    "en": "\"Just what I say. I'm not going to take the scholarship. I decided so the night after you came home from town. You surely don't think I could leave you alone in your trouble, Marilla, after all you've done for me. I've been thinking and planning. Let me tell you my plans. Mr. Barry wants to rent the farm for next year. So you won't have any bother over that. And I'm going to teach. I've applied for the school here--but I don't expect to get it for I understand the trustees have promised it to Gilbert Blythe. But I can have the Carmody school--Mr. Blair told me so last night at the store. Of course that won't be quite as nice or convenient as if I had the Avonlea school. But I can board home and drive myself over to Carmody and back, in the warm weather at least. And even in winter I can come home Fridays. We'll keep a horse for that. Oh, I have it all planned out, Marilla. And I'll read to you and keep you cheered up. You sha'n't be dull or lonesome. And we'll be real cozy and happy here together, you and I.\"",
    "ca": {
     "facil": "«Exactament el que dic. No agafaré la beca. Ho vaig decidir la nit que vostè va tornar de la ciutat. No pensarà que la podria deixar sola amb la seva pena, després de tot el que ha fet per mi. Tinc uns plans. El senyor Barry vol {arrendar|arrendar} la granja l'any que ve; així vostè no s'haurà de preocupar. I jo faré de mestra. He demanat l'escola d'aquí, però no crec que me la donin, perquè l'havien promesa a en Gilbert Blythe. Però puc tenir l'escola de Carmody: el senyor Blair m'ho va dir ahir a la botiga. No serà tan còmoda, però viuré a casa i hi aniré amb el carro quan faci bon temps. A l'hivern vindré els divendres. Li llegiré en veu alta i no s'avorrirà ni es trobarà sola. Estarem ben a gust i contentes aquí, vostè i jo.»",
-    "normal": "«Exactament el que dic. No agafaré la beca. Ho vaig decidir la nit que vostè va tornar de la ciutat. No pensarà pas que podria deixar-la sola amb la seva pena, Marilla, després de tot el que ha fet per mi. He estat pensant i planejant. Deixi'm explicar-li els meus plans. El senyor Barry vol {arrendar|arrendar} la granja l'any que ve; així vostè no s'haurà de preocupar d'això. I jo faré de mestra. He demanat l'escola d'aquí... però no espero que me la donin, perquè tinc entès que el consell de l'escola l'havia promesa a en Gilbert Blythe. Però puc tenir l'escola de Carmody: el senyor Blair m'ho va dir ahir a la nit a la botiga. És clar que no serà tan agradable ni tan còmoda com l'escola d'Avonlea. Però puc viure a casa i anar-hi i tornar amb el carro, almenys quan faci bon temps. I fins i tot a l'hivern podré venir a casa els divendres. Tindrem un cavall per a això. Ai, ho tinc tot planejat, Marilla. I li llegiré en veu alta i la mantindré alegre. No s'avorrirà ni es trobarà sola. I estarem ben a gust i contentes aquí, juntes, vostè i jo.»",
-    "ric": "«Exactament el que dic. No agafaré la beca. Ho vaig decidir la nit que vostè va tornar de la ciutat. No pensarà pas que podria abandonar-la en plena desgràcia, Marilla, després de tot el que ha fet per mi. He estat pensant i planejant. Deixi'm explicar-li els meus plans. El senyor Barry vol {arrendar|arrendar} la granja l'any que ve; així vostè no s'haurà de preocupar d'això. I jo faré de mestra. He demanat l'escola d'aquí... però no espero que me la donin, perquè tinc entès que el consell de l'escola l'havia promesa a en Gilbert Blythe. Però puc tenir l'escola de Carmody: el senyor Blair m'ho va dir ahir a la nit a la botiga. És clar que no serà tan agradable ni tan còmoda com l'escola d'Avonlea. Però puc viure a casa i anar-hi i tornar amb el carro, almenys quan faci bon temps. I fins i tot a l'hivern podré venir a casa els divendres. Tindrem un cavall per a això. Ai, ho tinc tot ben lligat, Marilla. I li llegiré en veu alta i la mantindré amb bon ànim. No s'avorrirà ni es trobarà sola. I estarem ben a gust i contentes aquí, juntes, vostè i jo.»"
+    "normal": "«Exactament el que dic. No agafaré la beca. Ho vaig decidir la nit que vostè va tornar de la ciutat. No pensarà pas que podria deixar-la sola amb la seva pena, Marilla, després de tot el que ha fet per mi. He estat pensant i planejant. Deixi'm explicar-li els meus plans. El senyor Barry vol {arrendar|arrendar} la granja l'any que ve; així vostè no s'haurà de preocupar d'això. I jo faré de mestra. He demanat l'escola d'aquí… però no espero que me la donin, perquè tinc entès que el consell de l'escola l'havia promesa a en Gilbert Blythe. Però puc tenir l'escola de Carmody: el senyor Blair m'ho va dir ahir a la nit a la botiga. És clar que no serà tan agradable ni tan còmoda com l'escola d'Avonlea. Però puc viure a casa i anar-hi i tornar amb el carro, almenys quan faci bon temps. I fins i tot a l'hivern podré venir a casa els divendres. Tindrem un cavall per a això. Ai, ho tinc tot planejat, Marilla. I li llegiré en veu alta i la mantindré alegre. No s'avorrirà ni es trobarà sola. I estarem ben a gust i contentes aquí, juntes, vostè i jo.»",
+    "ric": "«Exactament el que dic. No agafaré la beca. Ho vaig decidir la nit que vostè va tornar de la ciutat. No pensarà pas que podria abandonar-la en plena desgràcia, Marilla, després de tot el que ha fet per mi. He estat pensant i planejant. Deixi'm explicar-li els meus plans. El senyor Barry vol {arrendar|arrendar} la granja l'any que ve; així vostè no s'haurà de preocupar d'això. I jo faré de mestra. He demanat l'escola d'aquí… però no espero que me la donin, perquè tinc entès que el consell de l'escola l'havia promesa a en Gilbert Blythe. Però puc tenir l'escola de Carmody: el senyor Blair m'ho va dir ahir a la nit a la botiga. És clar que no serà tan agradable ni tan còmoda com l'escola d'Avonlea. Però puc viure a casa i anar-hi i tornar amb el carro, almenys quan faci bon temps. I fins i tot a l'hivern podré venir a casa els divendres. Tindrem un cavall per a això. Ai, ho tinc tot ben lligat, Marilla. I li llegiré en veu alta i la mantindré amb bon ànim. No s'avorrirà ni es trobarà sola. I estarem ben a gust i contentes aquí, juntes, vostè i jo.»"
    }
   },
   {
@@ -285,9 +285,9 @@
    "to": "emotiu",
    "en": "\"But your ambitions--and--\"",
    "ca": {
-    "facil": "«Però les teves {ambicions|ambicio}... i...»",
-    "normal": "«Però les teves {ambicions|ambicio}... i...»",
-    "ric": "«Però les teves {ambicions|ambicio}... i...»"
+    "facil": "«Però les teves {ambicions|ambicio}… i…»",
+    "normal": "«Però les teves {ambicions|ambicio}… i…»",
+    "ric": "«Però les teves {ambicions|ambicio}… i…»"
    }
   },
   {
@@ -330,8 +330,8 @@
    "en": "\"You blessed girl!\" said Marilla, yielding. \"I feel as if you'd given me new life. I guess I ought to stick out and make you go to college--but I know I can't, so I ain't going to try. I'll make it up to you though, Anne.\"",
    "ca": {
     "facil": "«Que Déu et beneeixi, nena!», va dir la Marilla, cedint. «M'has donat una vida nova. Hauria d'entossudir-me i fer-te anar a la universitat, però sé que no puc. T'ho compensaré, Anna.»",
-    "normal": "«Que Déu et beneeixi, nena!», va dir la Marilla, cedint. «Em sembla que m'has donat una vida nova. Suposo que m'hauria d'entossudir i fer-te anar a la universitat... però sé que no puc, i no ho provaré. T'ho compensaré, Anna.»",
-    "ric": "«Que Déu et beneeixi, nena!», va dir la Marilla, rendint-se. «Em sembla que m'has donat una vida nova. Suposo que m'hauria d'entossudir i fer-te anar a la universitat... però sé que no puc, i ni ho provaré. Això sí, t'ho compensaré, Anna.»"
+    "normal": "«Que Déu et beneeixi, nena!», va dir la Marilla, cedint. «Em sembla que m'has donat una vida nova. Suposo que m'hauria d'entossudir i fer-te anar a la universitat… però sé que no puc, i no ho provaré. T'ho compensaré, Anna.»",
+    "ric": "«Que Déu et beneeixi, nena!», va dir la Marilla, rendint-se. «Em sembla que m'has donat una vida nova. Suposo que m'hauria d'entossudir i fer-te anar a la universitat… però sé que no puc, i ni ho provaré. Això sí, t'ho compensaré, Anna.»"
    }
   },
   {
@@ -451,8 +451,8 @@
    "en": "\"I don't feel that I ought to take it,\" murmured Anne. \"I mean--I don't think I ought to let Gilbert make such a sacrifice for--for me.\"",
    "ca": {
     "facil": "«No crec que ho hagi d'acceptar», va murmurar l'Anna. «No crec que hagi de deixar que en Gilbert faci un {sacrifici|sacrifici} així per mi.»",
-    "normal": "«No crec que l'hagi d'acceptar», va murmurar l'Anna. «Vull dir... no crec que hagi de deixar que en Gilbert faci un {sacrifici|sacrifici} així per... per mi.»",
-    "ric": "«No crec que l'hagi d'acceptar», va murmurar l'Anna. «Vull dir... no crec que hagi de deixar que en Gilbert faci un {sacrifici|sacrifici} així per... per mi.»"
+    "normal": "«No crec que l'hagi d'acceptar», va murmurar l'Anna. «Vull dir… no crec que hagi de deixar que en Gilbert faci un {sacrifici|sacrifici} així per… per mi.»",
+    "ric": "«No crec que l'hagi d'acceptar», va murmurar l'Anna. «Vull dir… no crec que hagi de deixar que en Gilbert faci un {sacrifici|sacrifici} així per… per mi.»"
    }
   },
   {
@@ -572,8 +572,8 @@
    "en": "\"Gilbert,\" she said, with scarlet cheeks, \"I want to thank you for giving up the school for me. It was very good of you--and I want you to know that I appreciate it.\"",
    "ca": {
     "facil": "«Gilbert», va dir amb les galtes vermelles, «et vull donar les gràcies per haver renunciat a l'escola per mi. Va ser molt bonic de part teva. Ho agraeixo molt.»",
-    "normal": "«Gilbert», va dir amb les galtes vermelles, «vull donar-te les gràcies per haver renunciat a l'escola per mi. Va ser molt bonic de part teva... i vull que sàpigues que ho agraeixo.»",
-    "ric": "«Gilbert», va dir amb les galtes vermelles, «vull donar-te les gràcies per haver renunciat a l'escola per mi. Va ser molt bonic de part teva... i vull que sàpigues que ho agraeixo.»"
+    "normal": "«Gilbert», va dir amb les galtes vermelles, «vull donar-te les gràcies per haver renunciat a l'escola per mi. Va ser molt bonic de part teva… i vull que sàpigues que ho agraeixo.»",
+    "ric": "«Gilbert», va dir amb les galtes vermelles, «vull donar-te les gràcies per haver renunciat a l'escola per mi. Va ser molt bonic de part teva… i vull que sàpigues que ho agraeixo.»"
    }
   },
   {

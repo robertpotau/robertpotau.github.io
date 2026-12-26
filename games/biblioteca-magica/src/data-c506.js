@@ -612,7 +612,7 @@
   },
   "bona_caca": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Bona caça!",
    "en": "Good hunting!",
@@ -625,7 +625,7 @@
   },
   "ventre_ple_i_son_profund": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Ventre ple i son profund",
    "en": "Full gorge and a deep sleep",
@@ -638,7 +638,7 @@
   },
   "caus_freds": {
    "tipus": "paraula_autor",
-   "categoria": "paraula inventada",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Caus Freds",
    "en": "Cold Lairs",
@@ -651,7 +651,7 @@
   },
   "aixo_es_veritat": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Això és veritat; tots ho diem",
    "en": "This is true; we all say so",

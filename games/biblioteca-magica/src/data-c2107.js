@@ -410,7 +410,7 @@
   },
   "contrapel": {
    "tipus": "vocabulari",
-   "categoria": "locució",
+   "categoria": "adverbi",
    "dificultat": 3,
    "lema": "a contrapel",
    "en": "the wrong way",

@@ -330,8 +330,8 @@
    "en": "Scrooge said that he would see him--yes, indeed he did. He went the whole length of the expression, and said that he would see him in that extremity first.",
    "ca": {
     "facil": "En Scrooge va dir que sí, que el veuria; i tant que ho va dir. Va arribar fins al final de l'expressió i va dir que abans el veuria a l'infern.",
-    "normal": "En Scrooge va dir que el veuria... sí, ho va dir de debò. Va arribar fins al final de l'expressió i va dir que abans el veuria a l'infern.",
-    "ric": "En Scrooge va dir que el veuria... sí, i tant que ho va dir. Va portar l'expressió fins a l'últim extrem i va afirmar que abans el veuria a l'infern."
+    "normal": "En Scrooge va dir que el veuria… sí, ho va dir de debò. Va arribar fins al final de l'expressió i va dir que abans el veuria a l'infern.",
+    "ric": "En Scrooge va dir que el veuria… sí, i tant que ho va dir. Va portar l'expressió fins a l'últim extrem i va afirmar que abans el veuria a l'infern."
    }
   },
   {

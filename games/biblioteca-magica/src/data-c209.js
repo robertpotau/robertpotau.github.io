@@ -393,7 +393,7 @@
  "glossari": {
   "cr_tot_l_elefant": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Tot-l'Elefant-que-hi-havia",
    "en": "All-the-Elephant-there-was",
@@ -406,7 +406,7 @@
   },
   "cr_kun": {
    "tipus": "paraula_autor",
-   "categoria": "interjecció",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Kun?",
    "en": "Kun?",
@@ -419,7 +419,7 @@
   },
   "cr_payah_kun": {
    "tipus": "paraula_autor",
-   "categoria": "interjecció",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Payah kun",
    "en": "Payah kun",
@@ -432,7 +432,7 @@
   },
   "cr_primer_comencament": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "el Primer Començament",
    "en": "the Very Beginning",
@@ -445,7 +445,7 @@
   },
   "cr_mag_mes_antic": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "el Mag Més Antic",
    "en": "the Eldest Magician",
@@ -614,7 +614,7 @@
   },
   "cr_de_gairell": {
    "tipus": "vocabulari",
-   "categoria": "locució",
+   "categoria": "adverbi",
    "dificultat": 3,
    "lema": "de gairell",
    "en": "sideways",

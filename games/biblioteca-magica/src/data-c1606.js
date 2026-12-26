@@ -120,9 +120,9 @@
    "to": "humor",
    "en": "— Sissignore — rispose l'oste, e strizzò l'occhio alla Volpe e al Gatto, come dire: «Ho mangiato la foglia e ci siamo intesi!...» —",
    "ca": {
-    "facil": "«Sí, senyor», va respondre l'hostaler. I va {fer l'ullet|fer_l_ullet} a la Guineu i al Gat, com per dir: “Ho he entès, ja ens entenem!...”",
-    "normal": "«Sí, senyor», va respondre l'hostaler, i va {fer l'ullet|fer_l_ullet} a la Guineu i al Gat, com per dir: “{Ho he agafat al vol|agafar_al_vol} i ja ens entenem!...”",
-    "ric": "«Sí, senyor», va respondre l'hostaler, i va {fer l'ullet|fer_l_ullet} a la Guineu i al Gat, com qui diu: “{Ho he agafat al vol|agafar_al_vol} i ens hem entès!...”"
+    "facil": "«Sí, senyor», va respondre l'hostaler. I va {fer l'ullet|fer_l_ullet} a la Guineu i al Gat, com per dir: “Ho he entès, ja ens entenem!…”",
+    "normal": "«Sí, senyor», va respondre l'hostaler, i va {fer l'ullet|fer_l_ullet} a la Guineu i al Gat, com per dir: “{Ho he agafat al vol|agafar_al_vol} i ja ens entenem!…”",
+    "ric": "«Sí, senyor», va respondre l'hostaler, i va {fer l'ullet|fer_l_ullet} a la Guineu i al Gat, com qui diu: “{Ho he agafat al vol|agafar_al_vol} i ens hem entès!…”"
    }
   },
   {
@@ -264,7 +264,7 @@
    "en": "Ma si può dire che partisse a tastoni, perchè fuori dell'osteria c'era un buio così buio, che non ci si vedeva di qui a lì. Nella campagna all'intorno non si sentiva alitare una foglia. Solamente alcuni uccellacci notturni, traversando la strada da una siepe all'altra, venivano a sbattere le ali sul naso di Pinocchio, il quale, facendo un salto indietro per la paura, gridava: — Chi va là? — e l'eco delle colline circostanti ripeteva in lontananza: — Chi va la? chi va là? chi va là? —",
    "ca": {
     "facil": "Però es pot dir que va sortir {a les palpentes|a_les_palpentes}. Fora de l'hostal hi havia una foscor tan negra que no s'hi veia res. Al camp no es movia ni una fulla. Només alguns ocells de nit, que travessaven el camí d'una tanca a l'altra, venien a batre les ales al nas d'en Pinotxo. Ell feia un salt enrere de por i cridava: «Qui hi ha?» I l'eco dels turons responia de lluny: «Qui hi ha? Qui hi ha? Qui hi ha?»",
-    "normal": "Però es pot dir que va sortir {a les palpentes|a_les_palpentes}, perquè fora de l'hostal hi havia una foscor tan fosca que no s'hi veia d'aquí a allà. Al camp, tot al voltant, no es movia ni una fulla. Només alguns ocellassos de nit, que travessaven el camí d'una tanca a l'altra, venien a batre les ales al nas d'en Pinotxo, el qual, fent un salt enrere de por, cridava: «Qui hi ha?», i l'eco dels turons de pertot arreu repetia de lluny: «Qui hi ha? Qui hi ha? Qui hi ha?»",
+    "normal": "Però es pot dir que va sortir {a les palpentes|a_les_palpentes}, perquè fora de l'hostal hi havia una foscor tan fosca que no s'hi veia d'aquí a allà. Al camp, tot al voltant, no es movia ni una fulla. Només alguns ocellassos de nit, que travessaven el camí d'una tanca a l'altra, venien a batre les ales al nas d'en Pinotxo, el qual, fent un salt enrere de por, cridava: «Qui hi ha?», i l'eco dels turons de per tot arreu repetia de lluny: «Qui hi ha? Qui hi ha? Qui hi ha?»",
     "ric": "Però es pot dir que va marxar {a les palpentes|a_les_palpentes}, perquè fora de l'hostal la foscor era {negra com la pega|gola_de_llop}, de manera que no s'hi veia d'aquí a allà. Al camp d'entorn no es sentia alenar ni una fulla. Només alguns ocellassos nocturns, en travessar el camí d'una bardissa a l'altra, anaven a batre les ales contra el nas d'en Pinotxo, el qual, fent un bot enrere d'esglai, cridava: «Qui hi ha?», i l'eco dels turons veïns repetia de lluny: «Qui hi ha? Qui hi ha? Qui hi ha?»"
    }
   },
@@ -362,9 +362,9 @@
    "to": "tensio",
    "en": "— L'ora è tarda!...",
    "ca": {
-    "facil": "«Ja és tard!...»",
-    "normal": "«L'hora és tardana!...»",
-    "ric": "«L'hora és avançada!...»"
+    "facil": "«Ja és tard!…»",
+    "normal": "«L'hora és tardana!…»",
+    "ric": "«L'hora és avançada!…»"
    }
   },
   {
@@ -384,9 +384,9 @@
    "to": "tensio",
    "en": "— La nottata è scura....",
    "ca": {
-    "facil": "«La nit és fosca...»",
-    "normal": "«La nit és fosca...»",
-    "ric": "«La nit és fosca...»"
+    "facil": "«La nit és fosca…»",
+    "normal": "«La nit és fosca…»",
+    "ric": "«La nit és fosca…»"
    }
   },
   {
@@ -406,9 +406,9 @@
    "to": "tensio",
    "en": "— La strada è pericolosa....",
    "ca": {
-    "facil": "«El camí és perillós...»",
-    "normal": "«El camí és perillós...»",
-    "ric": "«El camí és perillós...»"
+    "facil": "«El camí és perillós…»",
+    "normal": "«El camí és perillós…»",
+    "ric": "«El camí és perillós…»"
    }
   },
   {
@@ -472,9 +472,9 @@
    "to": "humor",
    "en": "— Davvero.... — disse fra sè il burattino rimettendosi in viaggio — come siamo disgraziati noialtri poveri ragazzi! Tutti ci sgridano, tutti ci ammoniscono, tutti ci dànno dei consigli. A lasciarli dire, tutti si metterebbero in capo di essere i nostri babbi e i nostri maestri; tutti; anche i Grilli-parlanti. Ecco qui: perchè io non ho voluto dar retta a quell'uggioso di Grillo, chi lo sa quante disgrazie, secondo lui, mi dovrebbero accadere! Dovrei incontrare anche gli assassini! Meno male che agli assassini io non ci credo, nè ci ho creduto mai. Per me gli assassini sono stati inventati apposta dai babbi, per far paura ai ragazzi che vogliono andar fuori la notte. E poi, se anche li trovassi qui sulla strada, mi darebbero forse soggezione? Neanche per sogno, anderei loro sul viso, gridando: «Signori assassini, che cosa vogliono da me? Si rammentino che con me non si scherza! Se ne vadano dunque per i fatti loro, e zitti!» A questa parlantina fatta sul serio, quei poveri assassini, mi par di vederli, scapperebbero via come il vento. Caso poi fossero tanto ineducati da non volere scappare, allora scapperei io, e così la farei finita.... —",
    "ca": {
-    "facil": "«De debò...», va dir en Pinotxo entre si, i es va posar altra vegada en camí. «Quina mala sort tenim els pobres nois! Tothom ens renya, tothom ens adverteix, tothom ens dona consells. Si els deixéssim parlar, tothom es posaria al cap que és el nostre pare o el nostre mestre. Tothom, fins i tot els Grills Parladors! Mira: com que no he volgut fer cas d'aquell {carregós|carregos} de Grill, segons ell m'haurien de passar no sé quantes desgràcies! Fins i tot hauria de trobar els assassins! Per sort, jo no crec en els assassins, ni hi he cregut mai. Penso que els pares han inventat els assassins expressament, per fer por als nois que volen sortir de nit. I, si els trobés pel camí, em farien por? Ni pensar-hi! Els aniria al davant i els cridaria: “Senyors assassins, què volen de mi? Recordin que amb mi no s'hi juga! Que se'n vagin a la seva, i callats!” Amb aquesta xerrera ja me'ls veig, aquells pobres assassins fugirien com el vent. I si fossin tan mal educats que no volguessin fugir, aleshores fugiria jo, i s'acabaria.»",
-    "normal": "«De debò...», va dir entre si el titella, tot reprenent el viatge, «quina mala sort tenim els pobres nois! Tothom ens renya, tothom ens {amonesta|amonestar}, tothom ens dona consells. Si els deixéssim dir, tots es ficarien al cap que són els nostres pares i els nostres mestres; tots, fins i tot els Grills Parladors! Mira: com que jo no he volgut fer cas d'aquell {carregós|carregos} de Grill, qui sap quantes desgràcies, segons ell, m'haurien de passar! Fins i tot hauria de trobar els assassins! Per sort, jo als assassins no hi crec, ni mai no hi he cregut. Per a mi els assassins els han inventat els pares expressament, per fer por als nois que volen sortir de nit. I, si també me'ls trobés aquí, al camí, és que m'intimidarien? Ni pensar-hi! Els aniria al davant, cridant: “Senyors assassins, què volen de mi? Recordin que amb mi no s'hi juga! Que se'n vagin, doncs, a la seva, i callats!” Davant d'aquesta xerrera feta de debò, aquells pobres assassins, ja me'ls veig, fugirien com el vent. I, si fossin tan mal educats que no volguessin fugir, aleshores fugiria jo, i així s'acabaria....»",
-    "ric": "«De debò...», va dir entre si el titella en reprendre el camí, «som ben desgraciats, nosaltres, els pobres nois! Tothom ens esbronca, tothom ens {amonesta|amonestar}, tothom ens atipa de consells. Si els deixéssim parlar, tots es ficarien al cap que són els nostres pares i els nostres mestres; tots, fins i tot els Grills Parladors! Heus aquí que, com que no he volgut escoltar aquell {carregós|carregos} de Grill, qui sap quantes desgràcies, segons ell, m'haurien de caure al damunt! Fins i tot hauria de topar amb els assassins! Per sort, als assassins jo no hi crec ni mai no hi he cregut. Per a mi, els assassins els van inventar els pares a posta, per espantar els nois que volen sortir de nit. I, encara que me'ls trobés aquí, al camí, m'intimidarien? Ni pensar-hi! Els aniria al davant, cridant: “Senyors assassins, què volen de mi? Recordin que amb mi no s'hi juga! Que se'n vagin a la seva, i callats!” Davant d'aquesta xerrera feta de debò, ja me'ls veig, aquells pobres assassins fugirien com el vent. I si fossin tan malcriats que no volguessin fugir, aleshores fugiria jo, i punt final....»"
+    "facil": "«De debò…», va dir en Pinotxo entre si, i es va posar altra vegada en camí. «Quina mala sort tenim els pobres nois! Tothom ens renya, tothom ens adverteix, tothom ens dona consells. Si els deixéssim parlar, tothom es posaria al cap que és el nostre pare o el nostre mestre. Tothom, fins i tot els Grills Parladors! Mira: com que no he volgut fer cas d'aquell {carregós|carregos} de Grill, segons ell m'haurien de passar no sé quantes desgràcies! Fins i tot hauria de trobar els assassins! Per sort, jo no crec en els assassins, ni hi he cregut mai. Penso que els pares han inventat els assassins expressament, per fer por als nois que volen sortir de nit. I, si els trobés pel camí, em farien por? Ni pensar-hi! Els aniria al davant i els cridaria: “Senyors assassins, què volen de mi? Recordin que amb mi no s'hi juga! Que se'n vagin a la seva, i callats!” Amb aquesta xerrera ja me'ls veig, aquells pobres assassins fugirien com el vent. I si fossin tan mal educats que no volguessin fugir, aleshores fugiria jo, i s'acabaria.»",
+    "normal": "«De debò…», va dir entre si el titella, tot reprenent el viatge, «quina mala sort tenim els pobres nois! Tothom ens renya, tothom ens {amonesta|amonestar}, tothom ens dona consells. Si els deixéssim dir, tots es ficarien al cap que són els nostres pares i els nostres mestres; tots, fins i tot els Grills Parladors! Mira: com que jo no he volgut fer cas d'aquell {carregós|carregos} de Grill, qui sap quantes desgràcies, segons ell, m'haurien de passar! Fins i tot hauria de trobar els assassins! Per sort, jo als assassins no hi crec, ni mai no hi he cregut. Per a mi els assassins els han inventat els pares expressament, per fer por als nois que volen sortir de nit. I, si també me'ls trobés aquí, al camí, és que m'intimidarien? Ni pensar-hi! Els aniria al davant, cridant: “Senyors assassins, què volen de mi? Recordin que amb mi no s'hi juga! Que se'n vagin, doncs, a la seva, i callats!” Davant d'aquesta xerrera feta de debò, aquells pobres assassins, ja me'ls veig, fugirien com el vent. I, si fossin tan mal educats que no volguessin fugir, aleshores fugiria jo, i així s'acabaria…»",
+    "ric": "«De debò…», va dir entre si el titella en reprendre el camí, «som ben desgraciats, nosaltres, els pobres nois! Tothom ens esbronca, tothom ens {amonesta|amonestar}, tothom ens atipa de consells. Si els deixéssim parlar, tots es ficarien al cap que són els nostres pares i els nostres mestres; tots, fins i tot els Grills Parladors! Heus aquí que, com que no he volgut escoltar aquell {carregós|carregos} de Grill, qui sap quantes desgràcies, segons ell, m'haurien de caure al damunt! Fins i tot hauria de topar amb els assassins! Per sort, als assassins jo no hi crec ni mai no hi he cregut. Per a mi, els assassins els van inventar els pares a posta, per espantar els nois que volen sortir de nit. I, encara que me'ls trobés aquí, al camí, m'intimidarien? Ni pensar-hi! Els aniria al davant, cridant: “Senyors assassins, què volen de mi? Recordin que amb mi no s'hi juga! Que se'n vagin a la seva, i callats!” Davant d'aquesta xerrera feta de debò, ja me'ls veig, aquells pobres assassins fugirien com el vent. I si fossin tan malcriats que no volguessin fugir, aleshores fugiria jo, i punt final…»"
    }
   },
   {
@@ -715,8 +715,8 @@
    "en": "Intanto cominciava a baluginare il giorno e si trovò improvvisamente sbarrato il passo da un fosso largo e profondissimo, tutto pieno di acquaccia sudicia, color del caffè e latte. Che fare? «Una, due, tre!» gridò il burattino, e slanciandosi con una gran rincorsa, saltò dall'altra parte. E gli assassini saltarono anche loro, ma non avendo preso bene la misura, patatunfete!... cascarono giù nel bel mezzo del fosso. Pinocchio che sentì il tonfo e gli schizzi dell'acqua, urlò ridendo e seguitando a correre:",
    "ca": {
     "facil": "Mentrestant començava a clarejar el dia. Un fossat ample i fondíssim li va barrar de sobte el pas. Era ple d'aigua bruta, de color de cafè amb llet. Què fer? «Un, dos, tres!», va cridar el titella. Va agafar molta embranzida i va saltar a l'altra banda. Els assassins també van saltar, però no van calcular bé la distància i, {patatrac|patatrac}!, van caure al bell mig del fossat. En Pinotxo va sentir el cop i els esquitxos de l'aigua. I va cridar rient, mentre seguia corrent:",
-    "normal": "Mentrestant començava a {clarejar|clarejar} el dia, i de sobte es va trobar el pas barrat per un {fossat|fossat} ample i fondíssim, ple d'aigua bruta, de color de cafè amb llet. Què fer? «Un, dos, tres!», va cridar el titella, i, llançant-se amb una gran {embranzida|embranzida}, va saltar a l'altra banda. I els assassins també van saltar, però, com que no havien pres bé la mesura, {patatrac|patatrac}!... van caure al bell mig del fossat. En Pinotxo, que va sentir el cop sord i els esquitxos de l'aigua, va cridar rient, sense deixar de córrer:",
-    "ric": "Mentrestant el dia començava a {clarejar|clarejar} i, de sobte, es va trobar el pas barrat per un {fossat|fossat} ample i fondíssim, tot ple d'una aigua bruta i fangosa, de color de cafè amb llet. Què fer? «Un, dos, tres!», va exclamar el titella i, llançant-se amb una gran {embranzida|embranzida}, va saltar a l'altra banda. I els assassins van saltar també, però, no havent pres bé la mesura, {patatrac|patatrac}!... van caure al bell mig del fossat. En Pinotxo, que va sentir el soroll del cop i els esquitxos de l'aigua, va cridar rient, sense deixar de córrer:"
+    "normal": "Mentrestant començava a {clarejar|clarejar} el dia, i de sobte es va trobar el pas barrat per un {fossat|fossat} ample i fondíssim, ple d'aigua bruta, de color de cafè amb llet. Què fer? «Un, dos, tres!», va cridar el titella, i, llançant-se amb una gran {embranzida|embranzida}, va saltar a l'altra banda. I els assassins també van saltar, però, com que no havien pres bé la mesura, {patatrac|patatrac}!… van caure al bell mig del fossat. En Pinotxo, que va sentir el cop sord i els esquitxos de l'aigua, va cridar rient, sense deixar de córrer:",
+    "ric": "Mentrestant el dia començava a {clarejar|clarejar} i, de sobte, es va trobar el pas barrat per un {fossat|fossat} ample i fondíssim, tot ple d'una aigua bruta i fangosa, de color de cafè amb llet. Què fer? «Un, dos, tres!», va exclamar el titella i, llançant-se amb una gran {embranzida|embranzida}, va saltar a l'altra banda. I els assassins van saltar també, però, no havent pres bé la mesura, {patatrac|patatrac}!… van caure al bell mig del fossat. En Pinotxo, que va sentir el soroll del cop i els esquitxos de l'aigua, va cridar rient, sense deixar de córrer:"
    }
   },
   {

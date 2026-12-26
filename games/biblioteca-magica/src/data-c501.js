@@ -120,9 +120,9 @@
    "to": "tensio",
    "en": "\"He has no right!\" Father Wolf began angrily--\"By the Law of the Jungle he has no right to change his quarters without due warning. He will frighten every head of game within ten miles, and I--I have to kill for two, these days.\"",
    "ca": {
-    "facil": "«No en té cap dret!», va començar el Pare Llop, enfadat. «Segons la {Llei de la Jungla|llei_jungla}, no pot canviar de lloc sense avisar. Farà fugir tota la caça en quinze quilòmetres, i jo... jo aquests dies he de caçar per a dos.»",
-    "normal": "«No en té cap dret!», va començar el Pare Llop, enfadat. «Segons la {Llei de la Jungla|llei_jungla}, no té dret a canviar de territori sense avisar com cal. Espantarà tota la {caça|caca} en un radi de setze quilòmetres, i jo... jo aquests dies he de caçar per a dos.»",
-    "ric": "«No en té cap dret!», va esclatar el Pare Llop, indignat. «Per la {Llei de la Jungla|llei_jungla}, no pot mudar el seu territori sense donar l'avís degut. Farà fugir tota la {caça|caca} en un radi de setze quilòmetres, i jo... jo aquests dies he de caçar per a dos.»"
+    "facil": "«No en té cap dret!», va començar el Pare Llop, enfadat. «Segons la {Llei de la Jungla|llei_jungla}, no pot canviar de lloc sense avisar. Farà fugir tota la caça en quinze quilòmetres, i jo… jo aquests dies he de caçar per a dos.»",
+    "normal": "«No en té cap dret!», va començar el Pare Llop, enfadat. «Segons la {Llei de la Jungla|llei_jungla}, no té dret a canviar de territori sense avisar com cal. Espantarà tota la {caça|caca} en un radi de setze quilòmetres, i jo… jo aquests dies he de caçar per a dos.»",
+    "ric": "«No en té cap dret!», va esclatar el Pare Llop, indignat. «Per la {Llei de la Jungla|llei_jungla}, no pot mudar el seu territori sense donar l'avís degut. Farà fugir tota la {caça|caca} en un radi de setze quilòmetres, i jo… jo aquests dies he de caçar per a dos.»"
    }
   },
   {
@@ -351,9 +351,9 @@
    "to": "alegre",
    "en": "\"How little! How naked, and--how bold!\" said Mother Wolf softly. The baby was pushing his way between the cubs to get close to the warm hide. \"Ahai! He is taking his meal with the others. And so this is a man's cub. Now, was there ever a wolf that could boast of a man's cub among her children?\"",
    "ca": {
-    "facil": "«Que petit! Que nu i... que atrevit!», va dir la Mare Lloba amb suavitat. El nadó s'obria pas entre els cadells per atansar-se a la pell calenta. «Ahai! Menja amb els altres. Així que aquest és un cadell d'home. Hi va haver mai cap lloba que pogués presumir d'un cadell d'home entre els seus fills?»",
-    "normal": "«Que petit! Que nu i... que atrevit!», va dir la Mare Lloba amb suavitat. El nadó s'obria pas entre els cadells per atansar-se a la pell calenta. «Ahai! Menja amb els altres. Així que aquest és un cadell d'home. Hi va haver mai cap lloba que pogués presumir d'un cadell d'home entre els seus fills?»",
-    "ric": "«Que petit! Que nu i... que atrevit!», va dir la Mare Lloba suaument. El nadó s'obria pas entre els cadells per atansar-se a la pell tèbia. «Ahai! Mama amb els altres. Així que això és un cadell d'home. Hi ha hagut mai cap lloba que pogués fer gala d'un cadell d'home entre els seus petits?»"
+    "facil": "«Que petit! Que nu i… que atrevit!», va dir la Mare Lloba amb suavitat. El nadó s'obria pas entre els cadells per atansar-se a la pell calenta. «Ahai! Menja amb els altres. Així que aquest és un cadell d'home. Hi va haver mai cap lloba que pogués presumir d'un cadell d'home entre els seus fills?»",
+    "normal": "«Que petit! Que nu i… que atrevit!», va dir la Mare Lloba amb suavitat. El nadó s'obria pas entre els cadells per atansar-se a la pell calenta. «Ahai! Menja amb els altres. Així que aquest és un cadell d'home. Hi va haver mai cap lloba que pogués presumir d'un cadell d'home entre els seus fills?»",
+    "ric": "«Que petit! Que nu i… que atrevit!», va dir la Mare Lloba suaument. El nadó s'obria pas entre els cadells per atansar-se a la pell tèbia. «Ahai! Mama amb els altres. Així que això és un cadell d'home. Hi ha hagut mai cap lloba que pogués fer gala d'un cadell d'home entre els seus petits?»"
    }
   },
   {
@@ -505,7 +505,7 @@
    "to": "alegre",
    "en": "\"Keep him!\" she gasped. \"He came naked, by night, alone and very hungry; yet he was not afraid! Look, he has pushed one of my babes to one side already. And that lame butcher would have killed him and would have run off to the Waingunga while the villagers here hunted through all our lairs in revenge! Keep him? Assuredly I will keep him. Lie still, little frog. O thou Mowgli--for Mowgli the Frog I will call thee--the time will come when thou wilt hunt Shere Khan as he has hunted thee.\"",
    "ca": {
-    "facil": "«Quedar-me'l!», va dir ella, sense alè. «Va arribar nu, de nit, sol i molt afamat, i no tenia por! Mira, ja ha empès un dels meus petits cap a un costat. I aquell carnisser coix l'hauria matat i hauria fugit cap al Waingunga mentre els vilatans d'aquí buscaven pertot arreu entre els nostres caus per venjar-se! Quedar-me'l? Per descomptat que me'l quedaré. Estigues quiet, granoteta. Oh tu, Mowgli —perquè et diré Mowgli, la Granota—, arribarà el dia que caçaràs en Shere Khan, com ell t'ha caçat a tu.»",
+    "facil": "«Quedar-me'l!», va dir ella, sense alè. «Va arribar nu, de nit, sol i molt afamat, i no tenia por! Mira, ja ha empès un dels meus petits cap a un costat. I aquell carnisser coix l'hauria matat i hauria fugit cap al Waingunga mentre els vilatans d'aquí buscaven per tot arreu entre els nostres caus per venjar-se! Quedar-me'l? Per descomptat que me'l quedaré. Estigues quiet, granoteta. Oh tu, Mowgli —perquè et diré Mowgli, la Granota—, arribarà el dia que caçaràs en Shere Khan, com ell t'ha caçat a tu.»",
     "normal": "«Quedar-me'l!», va dir ella, sense alè. «Va arribar nu, de nit, sol i molt afamat, i no tenia por! Mira, ja ha empès un dels meus petits cap a un costat. I aquell {carnisser|carnisser} coix l'hauria matat i hauria fugit cap al Waingunga mentre els vilatans d'aquí {escorcollaven|escorcollar} tots els nostres caus per venjar-se! Quedar-me'l? Per descomptat que me'l quedaré. Estigues quiet, granoteta. Oh tu, Mowgli —perquè et diré Mowgli, la Granota—, arribarà el dia que caçaràs en Shere Khan, com ell t'ha caçat a tu.»",
     "ric": "«Quedar-me'l!», va dir ella, sense alè. «Va arribar nu, de nit, sol i famolenc, i tanmateix no tenia por! Mira, ja ha empès un dels meus petits cap a un costat. I aquell {carnisser|carnisser} coix l'hauria matat i hauria fugit cap al Waingunga mentre els vilatans d'aquí {escorcollaven|escorcollar} tots els nostres caus per venjar-se! Quedar-me'l? Sens dubte que me'l quedaré. Estigues quiet, granoteta. Oh tu, Mowgli —perquè Mowgli, la Granota, et diré—, arribarà el dia que caçaràs en Shere Khan, com ell t'ha caçat a tu.»"
    }

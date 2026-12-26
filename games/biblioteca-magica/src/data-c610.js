@@ -789,7 +789,7 @@
  "glossari": {
   "hora_del_cocodril": {
    "tipus": "paraula_autor",
-   "categoria": "joc",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "les deu segons el cocodril",
    "en": "ten o'clock by the crocodile",
@@ -802,7 +802,7 @@
   },
   "o_el_garfi_o_jo": {
    "tipus": "paraula_autor",
-   "categoria": "expressio",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "aquest cop, o el Garfi o jo",
    "en": "Hook or me this time",
@@ -815,7 +815,7 @@
   },
   "ets_un_ruc": {
    "tipus": "paraula_autor",
-   "categoria": "expressio",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "ets un ruc",
    "en": "You silly ass",
@@ -828,7 +828,7 @@
   },
   "creure_en_les_fades": {
    "tipus": "paraula_autor",
-   "categoria": "expressio",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "creure en les fades",
    "en": "believe in fairies",

@@ -263,9 +263,9 @@
    "to": "curiositat",
    "en": "\"Ye-es, pretty well—some poetry,\" Alice said doubtfully. \"Would you tell me which road leads out of the wood?\"",
    "ca": {
-    "facil": "«Sí-í, bastant... alguna poesia», va dir l'Alícia, dubtant. «Em voldríeu dir quin camí surt del bosc?»",
-    "normal": "«Sí-í, força... alguna poesia», va dir l'Alícia amb dubte. «Em voldríeu dir quin camí surt del bosc?»",
-    "ric": "«Sí-í, prou bé... certa poesia», va respondre l'Alícia, recelosa. «Em voldríeu dir quin camí porta fora del bosc?»"
+    "facil": "«Sí-í, bastant… alguna poesia», va dir l'Alícia, dubtant. «Em voldríeu dir quin camí surt del bosc?»",
+    "normal": "«Sí-í, força… alguna poesia», va dir l'Alícia amb dubte. «Em voldríeu dir quin camí surt del bosc?»",
+    "ric": "«Sí-í, prou bé… certa poesia», va respondre l'Alícia, recelosa. «Em voldríeu dir quin camí porta fora del bosc?»"
    }
   },
   {
@@ -562,7 +562,7 @@
    "ca": {
     "facil": "«Quina baixesa!», va dir l'Alícia, indignada. «Doncs m'agrada més el Fuster, si no en va menjar tantes com la Morsa.»",
     "normal": "«Quina baixesa!», va dir l'Alícia, indignada. «Doncs m'agrada més el Fuster, si no en va menjar tantes com la Morsa.»",
-    "ric": "«Quina baixesa!», va protestar l'Alícia, indignada. «Aleshores prefereixo el Fuster... si no en va menjar tantes com la Morsa.»"
+    "ric": "«Quina baixesa!», va protestar l'Alícia, indignada. «Aleshores prefereixo el Fuster… si no en va menjar tantes com la Morsa.»"
    }
   },
   {
@@ -582,9 +582,9 @@
    "to": "tensio",
    "en": "This was a puzzler. After a pause, Alice began, \"Well! They were both very unpleasant characters—\" Here she checked herself in some alarm, at hearing something that sounded to her like the puffing of a large steam-engine in the wood near them, though she feared it was more likely to be a wild beast. \"Are there any lions or tigers about here?\" she asked timidly.",
    "ca": {
-    "facil": "Allò era un trencaclosques. Després d'una pausa, l'Alícia va dir: «Bé! Tots dos eren uns personatges molt desagradables...» Aleshores es va aturar, una mica alarmada, perquè havia sentit una cosa que semblava el bufec d'una gran locomotora de vapor al bosc, a prop d'ells, encara que temia que fos més aviat una fera. «Hi ha lleons o tigres, per aquí?», va preguntar tímidament.",
-    "normal": "Allò era un autèntic trencaclosques. Després d'una pausa, l'Alícia va començar: «Bé! Tots dos eren uns personatges molt desagradables...» En aquell moment es va aturar, una mica alarmada, perquè va sentir un so que li va semblar el bufec d'una gran locomotora de vapor al bosc, a prop d'ells, tot i que temia que fos més aviat una fera. «Hi ha lleons o tigres, per aquí?», va preguntar amb timidesa.",
-    "ric": "Allò era un autèntic trencaclosques. Després d'una pausa, l'Alícia va començar: «Bé! Tots dos eren uns personatges molt antipàtics...» Aleshores es va tallar, amb una mica d'alarma, en sentir allò que li va semblar el bufec d'una gran locomotora de vapor entre els arbres, a poca distància, encara que temia que fos més aviat una fera. «Hi ha lleons o tigres, per aquí?», va demanar, tímida."
+    "facil": "Allò era un trencaclosques. Després d'una pausa, l'Alícia va dir: «Bé! Tots dos eren uns personatges molt desagradables…» Aleshores es va aturar, una mica alarmada, perquè havia sentit una cosa que semblava el bufec d'una gran locomotora de vapor al bosc, a prop d'ells, encara que temia que fos més aviat una fera. «Hi ha lleons o tigres, per aquí?», va preguntar tímidament.",
+    "normal": "Allò era un autèntic trencaclosques. Després d'una pausa, l'Alícia va començar: «Bé! Tots dos eren uns personatges molt desagradables…» En aquell moment es va aturar, una mica alarmada, perquè va sentir un so que li va semblar el bufec d'una gran locomotora de vapor al bosc, a prop d'ells, tot i que temia que fos més aviat una fera. «Hi ha lleons o tigres, per aquí?», va preguntar amb timidesa.",
+    "ric": "Allò era un autèntic trencaclosques. Després d'una pausa, l'Alícia va començar: «Bé! Tots dos eren uns personatges molt antipàtics…» Aleshores es va tallar, amb una mica d'alarma, en sentir allò que li va semblar el bufec d'una gran locomotora de vapor entre els arbres, a poca distància, encara que temia que fos més aviat una fera. «Hi ha lleons o tigres, per aquí?», va demanar, tímida."
    }
   },
   {
@@ -847,8 +847,8 @@
    "en": "\"It may—if it chooses,\" said Tweedledee: \"we've no objection. Contrariwise.\"",
    "ca": {
     "facil": "«Pot ser, si vol», va dir en Tweedledee. «Nosaltres no hi posem cap pega. {Al contrari|al_contrari}.»",
-    "normal": "«Pot ser... si vol», va dir en Tweedledee: «no hi tenim cap inconvenient. {Al contrari|al_contrari}.»",
-    "ric": "«Pot ser... si ho desitja», va dir en Tweedledee: «no hi tenim cap inconvenient. {Al contrari|al_contrari}.»"
+    "normal": "«Pot ser… si vol», va dir en Tweedledee: «no hi tenim cap inconvenient. {Al contrari|al_contrari}.»",
+    "ric": "«Pot ser… si ho desitja», va dir en Tweedledee: «no hi tenim cap inconvenient. {Al contrari|al_contrari}.»"
    }
   },
   {
@@ -890,7 +890,7 @@
    "to": "tensio",
    "en": "\"I knew it was!\" cried Tweedledum, beginning to stamp about wildly and tear his hair. \"It's spoilt, of course!\" Here he looked at Tweedledee, who immediately sat down on the ground, and tried to hide himself under the umbrella.",
    "ca": {
-    "facil": "«Ja ho sabia!», va cridar en Tweedledum, i va començar a trepitjar fort pertot arreu i a estirar-se els cabells. «És clar que s'ha espatllat!» Aleshores va mirar en Tweedledee, que de seguida es va asseure a terra i va intentar amagar-se sota el paraigua.",
+    "facil": "«Ja ho sabia!», va cridar en Tweedledum, i va començar a trepitjar fort per tot arreu i a estirar-se els cabells. «És clar que s'ha espatllat!» Aleshores va mirar en Tweedledee, que de seguida es va asseure a terra i va intentar amagar-se sota el paraigua.",
     "normal": "«Ja ho sabia!», va cridar en Tweedledum, i va començar a trepitjar com un boig i a estirar-se els cabells. «Ja s'ha espatllat, és clar!» En aquell moment va mirar en Tweedledee, que de seguida es va asseure a terra i va intentar amagar-se sota el paraigua.",
     "ric": "«Ja ho sabia!», va cridar en Tweedledum, que va començar a saltar com un boig i a arrencar-se els cabells. «S'ha espatllat, és clar!» Aleshores va mirar en Tweedledee, que de seguida es va deixar caure a terra i va intentar amagar-se sota el paraigua."
    }
@@ -1011,9 +1011,9 @@
    "to": "calm",
    "en": "\"Well—yes—a little,\" Alice replied gently.",
    "ca": {
-    "facil": "«Bé... sí... una mica», va respondre l'Alícia amb suavitat.",
-    "normal": "«Bé... sí... una mica», va respondre l'Alícia amb suavitat.",
-    "ric": "«Bé... sí... una mica», va contestar l'Alícia amb dolcesa."
+    "facil": "«Bé… sí… una mica», va respondre l'Alícia amb suavitat.",
+    "normal": "«Bé… sí… una mica», va respondre l'Alícia amb suavitat.",
+    "ric": "«Bé… sí… una mica», va contestar l'Alícia amb dolcesa."
    }
   },
   {
@@ -1089,7 +1089,7 @@
    "en": "\"Very well,\" the other said, rather sadly: \"and she can watch us—only you'd better not come very close,\" he added: \"I generally hit everything I can see—when I get really excited.\"",
    "ca": {
     "facil": "«Molt bé», va dir l'altre, bastant trist, «i ella ens pot mirar, només que és millor que no t'acostis gaire», va afegir. «Normalment colpejo tot el que veig quan m'emociono de debò.»",
-    "normal": "«Molt bé», va dir l'altre, més aviat trist: «i ella ens pot mirar... només que és millor que no t'acostis gaire», va afegir: «jo, normalment, colpejo tot el que veig... quan m'exalto de debò.»",
+    "normal": "«Molt bé», va dir l'altre, més aviat trist: «i ella ens pot mirar… només que és millor que no t'acostis gaire», va afegir: «jo, normalment, colpejo tot el que veig… quan m'exalto de debò.»",
     "ric": "«Molt bé», va dir l'altre, amb certa tristesa, «i ella ens pot mirar, només que faràs bé de no acostar-te gaire», va afegir, «perquè acostumo a colpejar tot el que veig quan m'exalto de debò.»"
    }
   },

@@ -386,7 +386,7 @@
    "ca": {
     "facil": "Les abelles van arribar i només hi van trobar el Llenyataire per picar. Es van llançar contra ell i van trencar tots els agullons contra la llauna, però no li van fer cap mal. I com que les abelles moren quan perden l'agulló, les abelles negres van morir totes. Van quedar escampades al voltant del Llenyataire, com petits munts de {carbó|carbo}.",
     "normal": "Les abelles van arribar i no van trobar ningú més que el Llenyataire per picar, i es van llançar contra ell i van trencar tots els seus agullons contra la llauna, sense fer cap mal al Llenyataire. I com que les abelles no poden viure quan tenen els agullons trencats, aquell va ser el final de les abelles negres, que van quedar escampades al voltant del Llenyataire, com petits munts de {carbó|carbo} fi.",
-    "ric": "Les abelles van arribar i no hi van trobar ningú més que el Llenyataire per picar, de manera que es van llançar contra ell i van trencar tots els seus {agullons|agullo} contra la llauna, sense fer-li cap mal. I com que les abelles no sobreviuen quan tenen els agullons trencats, aquell va ser el final de les abelles negres, que van quedar escampades pertot arreu al voltant del Llenyataire, com petits munts de {carbó|carbo} fi."
+    "ric": "Les abelles van arribar i no hi van trobar ningú més que el Llenyataire per picar, de manera que es van llançar contra ell i van trencar tots els seus {agullons|agullo} contra la llauna, sense fer-li cap mal. I com que les abelles no sobreviuen quan tenen els agullons trencats, aquell va ser el final de les abelles negres, que van quedar escampades per tot arreu al voltant del Llenyataire, com petits munts de {carbó|carbo} fi."
    }
   },
   {

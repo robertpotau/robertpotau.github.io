@@ -77,7 +77,7 @@
    "en": "\"I, Mowgli. Cattle thief, it is time to come to the Council Rock! Down--hurry them down, Akela! Down, Rama, down!\"",
    "ca": {
     "facil": "«Soc jo, en Mowgli. Lladre de bestiar, ja és hora que vinguis a la Roca del Consell! Avall! Fes-los baixar de pressa, Akela! Avall, Rama, avall!»",
-    "normal": "«Soc jo, en Mowgli. Lladre de bestiar, ja és hora que vinguis a la Roca del Consell! Avall... fes-los baixar de pressa, Akela! Avall, Rama, avall!»",
+    "normal": "«Soc jo, en Mowgli. Lladre de bestiar, ja és hora que vinguis a la Roca del Consell! Avall… fes-los baixar de pressa, Akela! Avall, Rama, avall!»",
     "ric": "«Jo, en Mowgli. Lladre de vaques, ha arribat l'hora de comparèixer davant la Roca del Consell! Avall! Atia'ls barranc avall, Akela! Avall, Rama, avall!»"
    }
   },
@@ -89,7 +89,7 @@
    "ca": {
     "facil": "El ramat es va aturar un instant a la vora del pendent, però l'Akela va deixar anar el seu gran udol de caça, i els búfals es van {precipitar|precipitar_se} un darrere l'altre barranc avall, com els vaixells de vapor quan baixen pels ràpids, amb la sorra i les pedres saltant al voltant. Un cop començat, ja no hi havia manera d'aturar-se. I abans d'arribar al fons, en Rama va flairar en Shere Khan i va bramar.",
     "normal": "El ramat es va aturar un instant a la vora del pendent, però l'Akela va deixar anar el seu gran udol de caça, i els búfals es van {precipitar|precipitar_se} un rere l'altre, com els vaixells de vapor quan salten els ràpids, amb la sorra i les pedres esquitxant al seu voltant. Un cop en marxa, no hi havia manera d'aturar-se. I abans que fossin ben bé al llit del barranc, en Rama va flairar en Shere Khan i va {bramular|bramular}.",
-    "ric": "El ramat es va aturar un moment a la vora del pendent, però l'Akela va deixar anar el seu gran udol de caça, i els búfals es van {estimbar|estimbar_se} l'un darrere l'altre, igual que els vapors salten els ràpids, amb la sorra i les pedres esquitxant-los pertot arreu. Un cop llançats, no hi havia qui els aturés. I abans que arribessin ben bé al llit del barranc, en Rama va flairar en Shere Khan i va {bramular|bramular}."
+    "ric": "El ramat es va aturar un moment a la vora del pendent, però l'Akela va deixar anar el seu gran udol de caça, i els búfals es van {estimbar|estimbar_se} l'un darrere l'altre, igual que els vapors salten els ràpids, amb la sorra i les pedres esquitxant-los per tot arreu. Un cop llançats, no hi havia qui els aturés. I abans que arribessin ben bé al llit del barranc, en Rama va flairar en Shere Khan i va {bramular|bramular}."
    }
   },
   {
@@ -219,9 +219,9 @@
    "to": "calm",
    "en": "\"Ye-es,\" he said, between his teeth. \"Thou art altogether right, Buldeo. Thou wilt never give me one anna of the reward. There is an old war between this lame tiger and myself--a very old war, and--I have won.\"",
    "ca": {
-    "facil": "«Sí...», va dir entre dents. «Tens tota la raó, Buldeo. Mai no em donaràs ni un cèntim de la recompensa. Hi ha una vella guerra entre aquest tigre coix i jo, una guerra molt vella, i... l'he guanyada.»",
-    "normal": "«Sí-í», va dir entre dents. «Tens tota la raó, Buldeo. Mai no em donaràs ni una {anna|anna} de la recompensa. Hi ha una vella guerra entre aquest tigre coix i jo —una guerra molt vella— i... l'he guanyada.»",
-    "ric": "«Sí-í», va dir entre dents. «Tens tota la raó, Buldeo. Mai no em donaràs ni una {anna|anna} del premi. Hi ha una vella guerra entre aquest tigre coix i jo —una guerra molt, molt vella— i... l'he guanyada.»"
+    "facil": "«Sí…», va dir entre dents. «Tens tota la raó, Buldeo. Mai no em donaràs ni un cèntim de la recompensa. Hi ha una vella guerra entre aquest tigre coix i jo, una guerra molt vella, i… l'he guanyada.»",
+    "normal": "«Sí-í», va dir entre dents. «Tens tota la raó, Buldeo. Mai no em donaràs ni una {anna|anna} de la recompensa. Hi ha una vella guerra entre aquest tigre coix i jo —una guerra molt vella— i… l'he guanyada.»",
+    "ric": "«Sí-í», va dir entre dents. «Tens tota la raó, Buldeo. Mai no em donaràs ni una {anna|anna} del premi. Hi ha una vella guerra entre aquest tigre coix i jo —una guerra molt, molt vella— i… l'he guanyada.»"
    }
   },
   {

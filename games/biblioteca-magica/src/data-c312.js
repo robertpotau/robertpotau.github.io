@@ -76,9 +76,9 @@
    "to": "alegre",
    "en": "\"Sit up a little more stiffly, dear!\" Alice cried with a merry laugh. \"And curtsey while you're thinking what to—what to purr. It saves time, remember!\" And she caught it up and gave it one little kiss, \"just in honour of having been a Red Queen.\"",
    "ca": {
-    "facil": "«Asseu-te una mica més dreta, maca!», va cridar l'Alícia, rient contenta. «I fes la reverència mentre penses què has de... què has de roncar. Així guanyes temps, recorda-ho!» Després la va agafar i li va fer un petó, «només perquè havia estat Reina Vermella».",
-    "normal": "«Asseu-te una mica més dreta, maca!», va cridar l'Alícia amb una rialla alegre. «I fes la reverència mentre penses què has de... què has de roncar. Així s'estalvia temps, recorda-ho!» I la va agafar i li va fer un petonet, «només en honor d'haver estat Reina Vermella».",
-    "ric": "«Asseu-te una mica més tesa, maca!», va cridar l'Alícia amb una rialla joiosa. «I fes la reverència mentre rumies què has de... què has de roncar. Així s'estalvia temps, que ho sàpigues!» I la va agafar i li va fer un petonet, «només en honor d'haver estat Reina Vermella»."
+    "facil": "«Asseu-te una mica més dreta, maca!», va cridar l'Alícia, rient contenta. «I fes la reverència mentre penses què has de… què has de roncar. Així guanyes temps, recorda-ho!» Després la va agafar i li va fer un petó, «només perquè havia estat Reina Vermella».",
+    "normal": "«Asseu-te una mica més dreta, maca!», va cridar l'Alícia amb una rialla alegre. «I fes la reverència mentre penses què has de… què has de roncar. Així s'estalvia temps, recorda-ho!» I la va agafar i li va fer un petonet, «només en honor d'haver estat Reina Vermella».",
+    "ric": "«Asseu-te una mica més tesa, maca!», va cridar l'Alícia amb una rialla joiosa. «I fes la reverència mentre rumies què has de… què has de roncar. Així s'estalvia temps, que ho sàpigues!» I la va agafar i li va fer un petonet, «només en honor d'haver estat Reina Vermella»."
    }
   },
   {
@@ -99,8 +99,8 @@
    "en": "\"And what did Dinah turn to, I wonder?\" she prattled on, as she settled comfortably down, with one elbow in the rug, and her chin in her hand, to watch the kittens. \"Tell me, Dinah, did you turn to Humpty Dumpty? I think you did—however, you'd better not mention it to your friends just yet, for I'm not sure.",
    "ca": {
     "facil": "«I en què es va convertir la Dina?», va continuar mentre s'asseia còmodament amb un colze a l'estora i la {barbeta|barbeta} a la mà, per mirar les gatetes. «Digues, Dina, et vas convertir en Humpty Dumpty? Crec que sí. Però no ho diguis encara als teus amics, perquè no n'estic segura.»",
-    "normal": "«I en què es va convertir la Dina, em pregunto?», va seguir xerrant mentre s'{acomodava|acomodar}, amb un colze a l'estora i la {barbeta|barbeta} a la mà, per mirar les gatetes. «Digues, Dina, et vas convertir en Humpty Dumpty? Em sembla que sí... però més val que no ho expliquis encara als teus amics, perquè no n'estic segura.»",
-    "ric": "«I en què es devia convertir la Dina, em pregunto?», va seguir {xerrant pels descosits|xerrar_descosits} mentre s'{acomodava|acomodar}, amb un colze a l'estora i la {barbeta|barbeta} a la mà, per contemplar les gatetes. «Digues, Dina, et vas convertir en Humpty Dumpty? Em sembla que sí... tanmateix, més val que no ho vagis xerrant als teus amics, que no ho tinc gaire clar.»"
+    "normal": "«I en què es va convertir la Dina, em pregunto?», va seguir xerrant mentre s'{acomodava|acomodar}, amb un colze a l'estora i la {barbeta|barbeta} a la mà, per mirar les gatetes. «Digues, Dina, et vas convertir en Humpty Dumpty? Em sembla que sí… però més val que no ho expliquis encara als teus amics, perquè no n'estic segura.»",
+    "ric": "«I en què es devia convertir la Dina, em pregunto?», va seguir {xerrant pels descosits|xerrar_descosits} mentre s'{acomodava|acomodar}, amb un colze a l'estora i la {barbeta|barbeta} a la mà, per contemplar les gatetes. «Digues, Dina, et vas convertir en Humpty Dumpty? Em sembla que sí… tanmateix, més val que no ho vagis xerrant als teus amics, que no ho tinc gaire clar.»"
    }
   },
   {

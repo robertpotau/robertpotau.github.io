@@ -21,9 +21,9 @@
    "to": "sorpresa",
    "en": "\"The great art of riding,\" the Knight suddenly began in a loud voice, waving his right arm as he spoke, \"is to keep—\" Here the sentence ended as suddenly as it had begun, as the Knight fell heavily on the top of his head exactly in the path where Alice was walking. She was quite frightened this time, and said in an anxious tone, as she picked him up, \"I hope no bones are broken?\"",
    "ca": {
-    "facil": "«El gran secret de {cavalcar|cavalcar}», va començar de sobte el Cavaller amb veu forta, movent el braç dret, «és mantenir...» La frase es va acabar tan de cop com havia començat, perquè el Cavaller va caure de cap, amb un cop fort, just al camí per on passava l'Alícia. Aquesta vegada l'Alícia es va quedar ben {esverada|esverat}. El va ajudar a aixecar-se i va dir, amb veu inquieta: «Espero que no s'hagi trencat cap os!»",
-    "normal": "«El gran art de {cavalcar|cavalcar}», va començar de sobte el Cavaller, amb veu forta, movent el braç dret mentre parlava, «consisteix a mantenir...» Aquí la frase es va acabar tan de cop com havia començat, perquè el Cavaller va caure de cap, amb un cop sord, just al camí per on caminava l'Alícia. Aquesta vegada l'Alícia es va quedar ben {esverada|esverat}, i mentre l'ajudava a aixecar-se va dir, amb to d'inquietud: «Espero que no s'hagi trencat cap os!»",
-    "ric": "«El gran art de {cavalcar|cavalcar}», va engegar de sobte el Cavaller amb veu de tro, bellugant el braç dret, «consisteix a mantenir...» Aquí la frase es va estroncar tan de cop com havia començat, perquè el Cavaller va anar a parar de cap a terra, just al mig del camí per on caminava l'Alícia. Aquesta vegada l'Alícia es va quedar ben {esverada|esverat}, i, mentre l'ajudava a redreçar-se, va dir amb to d'ansietat: «Espero que no tingui cap os trencat!»"
+    "facil": "«El gran secret de {cavalcar|cavalcar}», va començar de sobte el Cavaller amb veu forta, movent el braç dret, «és mantenir…» La frase es va acabar tan de cop com havia començat, perquè el Cavaller va caure de cap, amb un cop fort, just al camí per on passava l'Alícia. Aquesta vegada l'Alícia es va quedar ben {esverada|esverat}. El va ajudar a aixecar-se i va dir, amb veu inquieta: «Espero que no s'hagi trencat cap os!»",
+    "normal": "«El gran art de {cavalcar|cavalcar}», va començar de sobte el Cavaller, amb veu forta, movent el braç dret mentre parlava, «consisteix a mantenir…» Aquí la frase es va acabar tan de cop com havia començat, perquè el Cavaller va caure de cap, amb un cop sord, just al camí per on caminava l'Alícia. Aquesta vegada l'Alícia es va quedar ben {esverada|esverat}, i mentre l'ajudava a aixecar-se va dir, amb to d'inquietud: «Espero que no s'hagi trencat cap os!»",
+    "ric": "«El gran art de {cavalcar|cavalcar}», va engegar de sobte el Cavaller amb veu de tro, bellugant el braç dret, «consisteix a mantenir…» Aquí la frase es va estroncar tan de cop com havia començat, perquè el Cavaller va anar a parar de cap a terra, just al mig del camí per on caminava l'Alícia. Aquesta vegada l'Alícia es va quedar ben {esverada|esverat}, i, mentre l'ajudava a redreçar-se, va dir amb to d'ansietat: «Espero que no tingui cap os trencat!»"
    }
   },
   {
@@ -32,9 +32,9 @@
    "to": "humor",
    "en": "\"None to speak of,\" the Knight said, as if he didn't mind breaking two or three of them. \"The great art of riding, as I was saying, is—to keep your balance properly. Like this, you know—\"",
    "ca": {
-    "facil": "«Cap que valgui la pena de dir», va respondre el Cavaller, com si no li fes res trencar-se'n dos o tres. «El gran secret de cavalcar, com anava dient, és mantenir bé l'equilibri. Així, mira...»",
+    "facil": "«Cap que valgui la pena de dir», va respondre el Cavaller, com si no li fes res trencar-se'n dos o tres. «El gran secret de cavalcar, com anava dient, és mantenir bé l'equilibri. Així, mira…»",
     "normal": "«Cap que valgui la pena esmentar», va dir el Cavaller, com si no li importés trencar-se'n dos o tres. «El gran art de cavalcar, com anava dient, consisteix a mantenir bé l'equilibri. Així, ja ho veus...»",
-    "ric": "«Cap que mereixi ser esmentat», va fer el Cavaller, com si trencar-se'n dos o tres no fos gens greu. «El gran art de cavalcar, com anava dient, consisteix a conservar com cal l'equilibri. Així, ja m'entens...»"
+    "ric": "«Cap que mereixi ser esmentat», va fer el Cavaller, com si trencar-se'n dos o tres no fos gens greu. «El gran art de cavalcar, com anava dient, consisteix a conservar com cal l'equilibri. Així, ja m'entens…»"
    }
   },
   {
@@ -98,9 +98,9 @@
    "to": "pensatiu",
    "en": "\"I'll get one,\" the Knight said thoughtfully to himself. \"One or two—several.\"",
    "ca": {
-    "facil": "«En tindré un», va dir el Cavaller, pensatiu, parlant sol. «Un o dos... uns quants.»",
-    "normal": "«En tindré un», va dir el Cavaller, pensatiu, per a ell mateix. «Un o dos... uns quants.»",
-    "ric": "«Me'n procuraré un», va rumiar el Cavaller en veu baixa. «Un o dos... o un grapat.»"
+    "facil": "«En tindré un», va dir el Cavaller, pensatiu, parlant sol. «Un o dos… uns quants.»",
+    "normal": "«En tindré un», va dir el Cavaller, pensatiu, per a ell mateix. «Un o dos… uns quants.»",
+    "ric": "«Me'n procuraré un», va rumiar el Cavaller en veu baixa. «Un o dos… o un grapat.»"
    }
   },
   {
@@ -132,8 +132,8 @@
    "en": "\"Well, just then I was inventing a new way of getting over a gate—would you like to hear it?\"",
    "ca": {
     "facil": "«Doncs just llavors inventava una manera nova de passar per sobre d'una {tanca|tanca}. Vols que te l'expliqui?»",
-    "normal": "«Doncs en aquell moment estava inventant una manera nova de passar per sobre d'una {tanca|tanca}... Vols sentir-la?»",
-    "ric": "«Doncs en aquell precís moment rumiava una manera nova de salvar una {tanca|tanca}... T'agradaria sentir-la?»"
+    "normal": "«Doncs en aquell moment estava inventant una manera nova de passar per sobre d'una {tanca|tanca}… Vols sentir-la?»",
+    "ric": "«Doncs en aquell precís moment rumiava una manera nova de salvar una {tanca|tanca}… T'agradaria sentir-la?»"
    }
   },
   {
@@ -219,9 +219,9 @@
    "to": "humor",
    "en": "\"I had to kick him, of course,\" the Knight said, very seriously. \"And then he took the helmet off again—but it took hours and hours to get me out. I was as fast as—as lightning, you know.\"",
    "ca": {
-    "facil": "«Vaig haver de donar-li un cop de peu, és clar», va dir el Cavaller, molt seriós. «Llavors ell es va treure l'elm, però van passar hores i hores abans de treure'm a mi. Hi era ben pres, tan pres com... com un llamp, ja ho saps.»",
-    "normal": "«Vaig haver de donar-li una puntada de peu, és clar», va dir el Cavaller, molt seriosament. «Llavors ell es va tornar a treure l'elm, però van caldre hores i hores per treure'm a mi. Hi vaig quedar ben {pres|pres_pressa}, tan pres com... com un llamp, ja ho saps.»",
-    "ric": "«Vaig haver d'arrear-li una puntada de peu, naturalment», va dir el Cavaller amb gran serietat. «Llavors ell es va treure l'elm, però van caldre hores i hores per treure'm a mi. Hi vaig quedar ben {pres|pres_pressa}, tan pres com... com un llamp, ja ho saps.»"
+    "facil": "«Vaig haver de donar-li un cop de peu, és clar», va dir el Cavaller, molt seriós. «Llavors ell es va treure l'elm, però van passar hores i hores abans de treure'm a mi. Hi era ben pres, tan pres com… com un llamp, ja ho saps.»",
+    "normal": "«Vaig haver de donar-li una puntada de peu, és clar», va dir el Cavaller, molt seriosament. «Llavors ell es va tornar a treure l'elm, però van caldre hores i hores per treure'm a mi. Hi vaig quedar ben {pres|pres_pressa}, tan pres com… com un llamp, ja ho saps.»",
+    "ric": "«Vaig haver d'arrear-li una puntada de peu, naturalment», va dir el Cavaller amb gran serietat. «Llavors ell es va treure l'elm, però van caldre hores i hores per treure'm a mi. Hi vaig quedar ben {pres|pres_pressa}, tan pres com… com un llamp, ja ho saps.»"
    }
   },
   {
@@ -253,8 +253,8 @@
    "en": "Alice ran to the side of the ditch to look for him. She was rather startled by the fall, as for some time he had kept on very well, and she was afraid that he really was hurt this time. However, though she could see nothing but the soles of his feet, she was much relieved to hear that he was talking on in his usual tone. \"All kinds of fastness,\" he repeated: \"but it was careless of him to put another man's helmet on—with the man in it, too.\"",
    "ca": {
     "facil": "L'Alícia va córrer fins a la vora del fossat per buscar-lo. La caiguda l'havia espantada, perquè durant una bona estona ell s'havia mantingut sobre el cavall, i tenia por que aquesta vegada s'hagués fet mal de debò. Tanmateix, tot i que només li veia les plantes dels peus, va respirar alleujada en sentir que parlava amb el mateix to de sempre. «De totes les menes de pressa», va repetir. «Però va ser un descuit posar-se l'elm d'un altre, amb l'altre a dins, a més.»",
-    "normal": "L'Alícia va córrer fins a la vora del fossat per buscar-lo. La caiguda l'havia sobresaltada força, perquè durant una bona estona ell s'havia mantingut molt bé a la sella, i temia que aquest cop s'hagués fet mal de debò. Tanmateix, encara que només li veia les plantes dels peus, es va sentir molt alleujada en sentir que ell seguia parlant amb el seu to de sempre. «De totes les menes de pressa», va repetir. «Però va ser un descuit posar-se l'elm d'un altre... i amb l'altre a dins, a sobre.»",
-    "ric": "L'Alícia va córrer cap a la vora del fossat per buscar-lo. La caiguda l'havia sobresaltada de valent, perquè durant una bona estona ell s'havia aguantat de meravella a la muntura, i temia que aquesta vegada s'hagués fet mal de debò. Tanmateix, encara que només li veia les plantes dels peus, va respirar alleujada en sentir que continuava xerrant amb el seu to de sempre. «De totes les menes de pressa», va repetir. «Però va ser una imprudència posar-se l'elm d'un altre... i amb l'altre a dins, per postres.»"
+    "normal": "L'Alícia va córrer fins a la vora del fossat per buscar-lo. La caiguda l'havia sobresaltada força, perquè durant una bona estona ell s'havia mantingut molt bé a la sella, i temia que aquest cop s'hagués fet mal de debò. Tanmateix, encara que només li veia les plantes dels peus, es va sentir molt alleujada en sentir que ell seguia parlant amb el seu to de sempre. «De totes les menes de pressa», va repetir. «Però va ser un descuit posar-se l'elm d'un altre… i amb l'altre a dins, a sobre.»",
+    "ric": "L'Alícia va córrer cap a la vora del fossat per buscar-lo. La caiguda l'havia sobresaltada de valent, perquè durant una bona estona ell s'havia aguantat de meravella a la muntura, i temia que aquesta vegada s'hagués fet mal de debò. Tanmateix, encara que només li veia les plantes dels peus, va respirar alleujada en sentir que continuava xerrant amb el seu to de sempre. «De totes les menes de pressa», va repetir. «Però va ser una imprudència posar-se l'elm d'un altre… i amb l'altre a dins, per postres.»"
    }
   },
   {
@@ -362,9 +362,9 @@
    "to": "calm",
    "en": "\"That wouldn't be very nice, I'm afraid—\"",
    "ca": {
-    "facil": "«Em temo que no seria gaire bo...»",
-    "normal": "«Em temo que no seria gaire bo...»",
-    "ric": "«Em temo que no seria gaire saborós...»"
+    "facil": "«Em temo que no seria gaire bo…»",
+    "normal": "«Em temo que no seria gaire bo…»",
+    "ric": "«Em temo que no seria gaire saborós…»"
    }
   },
   {
@@ -417,9 +417,9 @@
    "to": "misteri",
    "en": "\"It's long,\" said the Knight, \"but very, very beautiful. Everybody that hears me sing it—either it brings the tears into their eyes, or else—\"",
    "ca": {
-    "facil": "«És llarga», va dir el Cavaller, «però molt, molt bonica. Tothom qui me la sent cantar... o es posa a plorar, o bé...»",
-    "normal": "«És llarga», va dir el Cavaller, «però molt, molt bonica. Tothom que me la sent cantar... o bé se li {fan saltar les llàgrimes|saltar_llagrimes}, o bé...»",
-    "ric": "«És llarga», va dir el Cavaller, «però molt, molt bonica. Tothom qui me la sent cantar... o bé se li {fan saltar les llàgrimes|saltar_llagrimes}, o bé...»"
+    "facil": "«És llarga», va dir el Cavaller, «però molt, molt bonica. Tothom qui me la sent cantar… o es posa a plorar, o bé…»",
+    "normal": "«És llarga», va dir el Cavaller, «però molt, molt bonica. Tothom que me la sent cantar… o bé se li {fan saltar les llàgrimes|saltar_llagrimes}, o bé…»",
+    "ric": "«És llarga», va dir el Cavaller, «però molt, molt bonica. Tothom qui me la sent cantar… o bé se li {fan saltar les llàgrimes|saltar_llagrimes}, o bé…»"
    }
   },
   {
@@ -648,9 +648,9 @@
    "to": "calm",
    "en": "As the Knight sang the last words of the ballad, he gathered up the reins, and turned his horse's head along the road by which they had come. \"You've only a few yards to go,\" he said, \"down the hill and over that little brook, and then you'll be a Queen—But you'll stay and see me off first?\" he added as Alice turned with an eager look in the direction to which he pointed. \"I shan't be long. You'll wait and wave your handkerchief when I get to that turn in the road? I think it'll encourage me, you see.\"",
    "ca": {
-    "facil": "Quan el Cavaller va cantar les últimes paraules de la balada, va recollir les regnes i va girar el cap del cavall cap al camí per on havien vingut. «Només et queden uns quants passos», va dir: «baixar el turó, creuar aquell rierol, i després seràs reina... Però primer et quedaràs a veure com me'n vaig, oi?», va afegir, mentre l'Alícia es girava, ansiosa, cap on ell assenyalava. «No trigaré gaire. Esperaràs i faràs onejar el mocador quan arribi a aquell revolt del camí? Crec que m'animarà, ja ho veus.»",
-    "normal": "Quan el Cavaller va cantar les últimes paraules de la {balada|balada}, va recollir les {regnes|regna} i va girar el cap del cavall cap al camí per on havien vingut. «Només et queden uns quants passos», va dir, «baixar el turó i passar aquell rierol, i després seràs Reina... Però primer et quedaràs a veure com me'n vaig, oi?», va afegir mentre l'Alícia es girava, plena d'impaciència, cap on ell assenyalava. «No trigaré gaire. Esperaràs i faràs onejar el mocador quan arribi a aquell revolt del camí? Crec que m'animarà, ja ho veus.»",
-    "ric": "Quan el Cavaller va cantar les darreres paraules de la {balada|balada}, va arreplegar les {regnes|regna} i va girar el cap del cavall cap al camí per on havien vingut. «Només et queden uns quants passos», va dir, «turó avall i aquell rierol de més enllà, i després seràs Reina... Però primer et quedaràs a veure com me'n vaig, oi?», va afegir mentre l'Alícia es girava, amb mirada ansiosa, cap on ell assenyalava. «No trigaré gaire. Esperaràs i faràs onejar el mocador quan arribi a aquell revolt del camí? Crec que m'encoratjarà, ja ho veus.»"
+    "facil": "Quan el Cavaller va cantar les últimes paraules de la balada, va recollir les regnes i va girar el cap del cavall cap al camí per on havien vingut. «Només et queden uns quants passos», va dir: «baixar el turó, creuar aquell rierol, i després seràs reina… Però primer et quedaràs a veure com me'n vaig, oi?», va afegir, mentre l'Alícia es girava, ansiosa, cap on ell assenyalava. «No trigaré gaire. Esperaràs i faràs onejar el mocador quan arribi a aquell revolt del camí? Crec que m'animarà, ja ho veus.»",
+    "normal": "Quan el Cavaller va cantar les últimes paraules de la {balada|balada}, va recollir les {regnes|regna} i va girar el cap del cavall cap al camí per on havien vingut. «Només et queden uns quants passos», va dir, «baixar el turó i passar aquell rierol, i després seràs Reina… Però primer et quedaràs a veure com me'n vaig, oi?», va afegir mentre l'Alícia es girava, plena d'impaciència, cap on ell assenyalava. «No trigaré gaire. Esperaràs i faràs onejar el mocador quan arribi a aquell revolt del camí? Crec que m'animarà, ja ho veus.»",
+    "ric": "Quan el Cavaller va cantar les darreres paraules de la {balada|balada}, va arreplegar les {regnes|regna} i va girar el cap del cavall cap al camí per on havien vingut. «Només et queden uns quants passos», va dir, «turó avall i aquell rierol de més enllà, i després seràs Reina… Però primer et quedaràs a veure com me'n vaig, oi?», va afegir mentre l'Alícia es girava, amb mirada ansiosa, cap on ell assenyalava. «No trigaré gaire. Esperaràs i faràs onejar el mocador quan arribi a aquell revolt del camí? Crec que m'encoratjarà, ja ho veus.»"
    }
   },
   {
@@ -660,8 +660,8 @@
    "en": "\"Of course I'll wait,\" said Alice: \"and thank you very much for coming so far—and for the song—I liked it very much.\"",
    "ca": {
     "facil": "«És clar que esperaré», va dir l'Alícia, «i moltes gràcies per haver vingut fins aquí, i per la cançó. M'ha agradat molt.»",
-    "normal": "«És clar que esperaré», va dir l'Alícia, «i moltíssimes gràcies per haver vingut fins aquí... i per la cançó... M'ha agradat molt.»",
-    "ric": "«I tant que esperaré», va dir l'Alícia, «i moltes gràcies per haver-me acompanyat fins aquí... i per la cançó... M'ha agradat moltíssim.»"
+    "normal": "«És clar que esperaré», va dir l'Alícia, «i moltíssimes gràcies per haver vingut fins aquí… i per la cançó… M'ha agradat molt.»",
+    "ric": "«I tant que esperaré», va dir l'Alícia, «i moltes gràcies per haver-me acompanyat fins aquí… i per la cançó… M'ha agradat moltíssim.»"
    }
   },
   {
@@ -681,9 +681,9 @@
    "to": "divertit",
    "en": "So they shook hands, and then the Knight rode slowly away into the forest. \"It won't take long to see him off, I expect,\" Alice said to herself, as she stood watching him. \"There he goes! Right on his head as usual! However, he gets on again pretty easily—that comes of having so many things hung round the horse—\" So she went on talking to herself, as she watched the horse walking leisurely along the road, and the Knight tumbling off, first on one side and then on the other. After the fourth or fifth tumble he reached the turn, and then she waved her handkerchief to him, and waited till he was out of sight.",
    "ca": {
-    "facil": "Es van donar la mà, i el Cavaller se'n va anar a poc a poc cap al bosc. «No trigaré gaire a acomiadar-lo», es va dir l'Alícia, mirant-lo. «Ja hi va! De cap a terra, com sempre! Però torna a pujar amb molta facilitat... això és perquè té tantes coses penjades al cavall...» I va seguir parlant sola, mentre veia el cavall caminar amb calma pel camí i el Cavaller caure, ara d'un costat i ara de l'altre. Després de la quarta o cinquena {tombarella|tombarella} va arribar al revolt, i llavors ella va fer onejar el mocador i va esperar fins que el va {perdre de vista|perdre_de_vista}.",
-    "normal": "Es van donar la mà, i després el Cavaller es va endinsar al bosc, cavalcant a poc a poc. «No trigaré gaire a acomiadar-lo, suposo», es va dir l'Alícia, mentre el mirava. «Ja hi va! De cap a terra, com sempre! Però torna a pujar amb força facilitat... això és perquè té tantes coses penjades al voltant del cavall...» I així va continuar parlant sola, mentre veia el cavall caminar sense pressa pel camí i el Cavaller que queia, primer d'un costat i després de l'altre. Després de la quarta o cinquena {tombarella|tombarella} va arribar al revolt, i llavors ella va fer onejar el mocador i va esperar fins que el va {perdre de vista|perdre_de_vista}.",
-    "ric": "Es van encaixar les mans, i tot seguit el Cavaller es va endinsar al bosc, a pas lent. «No trigaré gaire a acomiadar-lo, imagino», es va dir l'Alícia, sense treure-li l'ull de sobre. «Ja hi va! De cap a terra, com sempre! Però torna a enfilar-se amb força facilitat... és que porta tantes coses penjades al voltant del cavall...» I així va continuar xerrant sola, mentre veia el cavall caminar sense pressa pel camí i el Cavaller que rodolava, primer d'un costat i després de l'altre. Després de la quarta o cinquena {tombarella|tombarella} va arribar al revolt, i llavors ella va onejar el mocador i va esperar fins que {el va perdre de vista|perdre_de_vista}."
+    "facil": "Es van donar la mà, i el Cavaller se'n va anar a poc a poc cap al bosc. «No trigaré gaire a acomiadar-lo», es va dir l'Alícia, mirant-lo. «Ja hi va! De cap a terra, com sempre! Però torna a pujar amb molta facilitat… això és perquè té tantes coses penjades al cavall…» I va seguir parlant sola, mentre veia el cavall caminar amb calma pel camí i el Cavaller caure, ara d'un costat i ara de l'altre. Després de la quarta o cinquena {tombarella|tombarella} va arribar al revolt, i llavors ella va fer onejar el mocador i va esperar fins que el va {perdre de vista|perdre_de_vista}.",
+    "normal": "Es van donar la mà, i després el Cavaller es va endinsar al bosc, cavalcant a poc a poc. «No trigaré gaire a acomiadar-lo, suposo», es va dir l'Alícia, mentre el mirava. «Ja hi va! De cap a terra, com sempre! Però torna a pujar amb força facilitat… això és perquè té tantes coses penjades al voltant del cavall…» I així va continuar parlant sola, mentre veia el cavall caminar sense pressa pel camí i el Cavaller que queia, primer d'un costat i després de l'altre. Després de la quarta o cinquena {tombarella|tombarella} va arribar al revolt, i llavors ella va fer onejar el mocador i va esperar fins que el va {perdre de vista|perdre_de_vista}.",
+    "ric": "Es van encaixar les mans, i tot seguit el Cavaller es va endinsar al bosc, a pas lent. «No trigaré gaire a acomiadar-lo, imagino», es va dir l'Alícia, sense treure-li l'ull de sobre. «Ja hi va! De cap a terra, com sempre! Però torna a enfilar-se amb força facilitat… és que porta tantes coses penjades al voltant del cavall…» I així va continuar xerrant sola, mentre veia el cavall caminar sense pressa pel camí i el Cavaller que rodolava, primer d'un costat i després de l'altre. Després de la quarta o cinquena {tombarella|tombarella} va arribar al revolt, i llavors ella va onejar el mocador i va esperar fins que {el va perdre de vista|perdre_de_vista}."
    }
   },
   {

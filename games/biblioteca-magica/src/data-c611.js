@@ -153,9 +153,9 @@
    "to": "ironic",
    "en": "\"Barbecue, Flint--what house?\" came the cutting retort.",
    "ca": {
-    "facil": "«En Barbacoa, en Flint... de quina casa?», va ser la rèplica tallant.",
-    "normal": "«En Barbacoa, en Flint... de quina casa?», va ser la rèplica tallant.",
-    "ric": "«En Barbacoa, en Flint... de quina casa?», va ser la rèplica tallant."
+    "facil": "«En Barbacoa, en Flint… de quina casa?», va ser la rèplica tallant.",
+    "normal": "«En Barbacoa, en Flint… de quina casa?», va ser la rèplica tallant.",
+    "ric": "«En Barbacoa, en Flint… de quina casa?», va ser la rèplica tallant."
    }
   },
   {
@@ -428,9 +428,9 @@
    "to": "divertit",
    "en": "\"I don't think so,\" said the first twin, as clever as the others. \"Nibs, would--\"",
    "ca": {
-    "facil": "«Crec que no», va dir el primer Bessó, tan llest com els altres. «Nibs, a la teva mare li...»",
-    "normal": "«Crec que no», va dir el primer Bessó, tan espavilat com els altres. «Nibs, a la teva mare li...»",
-    "ric": "«Crec que no», va dir el primer Bessó, tan espavilat com els altres. «Nibs, a la teva mare li...»"
+    "facil": "«Crec que no», va dir el primer Bessó, tan llest com els altres. «Nibs, a la teva mare li…»",
+    "normal": "«Crec que no», va dir el primer Bessó, tan espavilat com els altres. «Nibs, a la teva mare li…»",
+    "ric": "«Crec que no», va dir el primer Bessó, tan espavilat com els altres. «Nibs, a la teva mare li…»"
    }
   },
   {
@@ -703,9 +703,9 @@
    "to": "emocio",
    "en": "\"What my mother hopes. John, what are--\"",
    "ca": {
-    "facil": "«El que espera la meva mare. John, tu què...»",
-    "normal": "«El que espera la meva mare. John, tu què...»",
-    "ric": "«El que espera la meva mare. John, tu què...»"
+    "facil": "«El que espera la meva mare. John, tu què…»",
+    "normal": "«El que espera la meva mare. John, tu què…»",
+    "ric": "«El que espera la meva mare. John, tu què…»"
    }
   },
   {

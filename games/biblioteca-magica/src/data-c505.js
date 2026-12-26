@@ -121,7 +121,7 @@
    "en": "\"Haste! O haste! We--we may catch them yet!\" Baloo panted.",
    "ca": {
     "facil": "«Depressa! Oh, depressa! Potser encara els atraparem!» va dir en Baloo, {esbufegant|esbufegar}.",
-    "normal": "«Depressa! Oh, depressa! Ens... ens hi podem posar a temps!» va dir en Baloo, {esbufegant|esbufegar}.",
+    "normal": "«Depressa! Oh, depressa! Ens… ens hi podem posar a temps!» va dir en Baloo, {esbufegant|esbufegar}.",
     "ric": "«Corre! Oh, corre! Encara hi som a temps!» va dir en Baloo, {esbufegant|esbufegar}."
    }
   },
@@ -132,8 +132,8 @@
    "en": "\"At that speed! It would not tire a wounded cow. Teacher of the Law--cub-beater--a mile of that rolling to and fro would burst thee open. Sit still and think! Make a plan. This is no time for chasing. They may drop him if we follow too close.\"",
    "ca": {
     "facil": "«A aquest pas? No cansaria ni una vaca ferida. {Mestre de la Llei|mestre_de_la_llei}, tu que pegues els cadells! Una milla d'aquest anar d'un costat a l'altre et rebentaria. Seu i pensa! Fes un pla. No és moment de córrer al darrere. Si els seguim massa de prop, potser el deixaran caure.»",
-    "normal": "«A aquest pas! No cansaria ni una vaca ferida. {Mestre de la Llei|mestre_de_la_llei}, pegador de cadells... una milla d'aquest balanceig d'un costat a l'altre et rebentaria. Seu i pensa! Fes un pla. Aquest no és moment de perseguir ningú. Potser el deixaran caure si els seguim massa de prop.»",
-    "ric": "«A aquest pas? No faria suar ni una vaca coixa. {Mestre de la Llei|mestre_de_la_llei}, apallissador de cadells... una milla d'aquest sacsejar-se d'una banda a l'altra t'obriria en canal. Seu i pensa! Traça un pla. No és hora de córrer al darrere. Si els estrenyem massa, potser el deixaran anar.»"
+    "normal": "«A aquest pas! No cansaria ni una vaca ferida. {Mestre de la Llei|mestre_de_la_llei}, pegador de cadells… una milla d'aquest balanceig d'un costat a l'altre et rebentaria. Seu i pensa! Fes un pla. Aquest no és moment de perseguir ningú. Potser el deixaran caure si els seguim massa de prop.»",
+    "ric": "«A aquest pas? No faria suar ni una vaca coixa. {Mestre de la Llei|mestre_de_la_llei}, apallissador de cadells… una milla d'aquest sacsejar-se d'una banda a l'altra t'obriria en canal. Seu i pensa! Traça un pla. No és hora de córrer al darrere. Si els estrenyem massa, potser el deixaran anar.»"
    }
   },
   {
@@ -209,8 +209,8 @@
    "en": "\"What will he do for us? He is not of our tribe, being footless--and with most evil eyes,\" said Bagheera.",
    "ca": {
     "facil": "«Què farà per nosaltres? No és de la nostra tribu, perquè no té potes, i té uns ulls molt dolents», va dir en Bagheera.",
-    "normal": "«Què farà ell per nosaltres? No és de la nostra tribu, perquè no té potes... i té uns ulls molt dolents», va dir en Bagheera.",
-    "ric": "«Què hi farà, ell, per nosaltres? No és de la nostra tribu, perquè no té potes... i té els ulls més malignes que es puguin veure», va dir en Bagheera."
+    "normal": "«Què farà ell per nosaltres? No és de la nostra tribu, perquè no té potes… i té uns ulls molt dolents», va dir en Bagheera.",
+    "ric": "«Què hi farà, ell, per nosaltres? No és de la nostra tribu, perquè no té potes… i té els ulls més malignes que es puguin veure», va dir en Bagheera."
    }
   },
   {
@@ -308,8 +308,8 @@
    "en": "\"Give me permission to come with you,\" said Kaa. \"A blow more or less is nothing to thee, Bagheera or Baloo, but I--I have to wait and wait for days in a wood-path and climb half a night on the mere chance of a young ape. Psshaw! The branches are not what they were when I was young. Rotten twigs and dry boughs are they all.\"",
    "ca": {
     "facil": "«Deixeu-me venir amb vosaltres», va dir en Kaa. «Un cop més o menys no és res per a tu, Bagheera, ni per a tu, Baloo. Però jo he d'esperar dies i dies en un camí del bosc, i enfilar-me mitja nit per si hi ha un mico jove. Psss! Les branques ja no són el que eren quan jo era jove. Només hi ha branquetes podrides i branques seques.»",
-    "normal": "«Deixeu-me venir amb vosaltres», va dir en Kaa. «Un cop de més o de menys no és res per a tu, Bagheera, ni per a tu, Baloo, però jo... jo he d'esperar i esperar dies sencers en un camí del bosc i enfilar-me mitja nit per si de cas hi trobo un mico jove. Psss! Les branques ja no són el que eren quan jo era jove. Tot són branquetes podrides i branques seques.»",
-    "ric": "«Deixeu-me anar amb vosaltres», va dir en Kaa. «Una mossegada de més o de menys no vol dir res per a tu, Bagheera, ni per a tu, Baloo, però jo... jo he d'esperar i esperar dies i dies en un viarany del bosc, i enfilar-me la meitat de la nit per si de cas topo amb un mico jove. Psss! Les branques ja no són les que eren quan jo era jove. Tot són rametes podrides i brancatge sec.»"
+    "normal": "«Deixeu-me venir amb vosaltres», va dir en Kaa. «Un cop de més o de menys no és res per a tu, Bagheera, ni per a tu, Baloo, però jo… jo he d'esperar i esperar dies sencers en un camí del bosc i enfilar-me mitja nit per si de cas hi trobo un mico jove. Psss! Les branques ja no són el que eren quan jo era jove. Tot són branquetes podrides i branques seques.»",
+    "ric": "«Deixeu-me anar amb vosaltres», va dir en Kaa. «Una mossegada de més o de menys no vol dir res per a tu, Bagheera, ni per a tu, Baloo, però jo… jo he d'esperar i esperar dies i dies en un viarany del bosc, i enfilar-me la meitat de la nit per si de cas topo amb un mico jove. Psss! Les branques ja no són les que eren quan jo era jove. Tot són rametes podrides i brancatge sec.»"
    }
   },
   {
@@ -330,8 +330,8 @@
    "en": "\"I am a fair length--a fair length,\" said Kaa with a little pride. \"But for all that, it is the fault of this new-grown timber. I came very near to falling on my last hunt--very near indeed--and the noise of my slipping, for my tail was not tight wrapped around the tree, waked the Bandar-log, and they called me most evil names.\"",
    "ca": {
     "facil": "«Soc ben llarg, ben llarg», va dir en Kaa amb una mica d'{orgull|orgull}. «Però la culpa és d'aquests arbres nous. Vaig estar a punt de caure en la meva última caça, a punt de debò. El soroll de la meva relliscada, perquè la cua no anava ben enrotllada a l'arbre, va despertar els Bandar-log, i em van dir noms molt lletjos.»",
-    "normal": "«Soc ben llarg... ben llarg», va dir en Kaa amb una mica d'{orgull|orgull}. «Però, tot i això, la culpa és d'aquest arbrat nou. Vaig estar a punt de caure en la meva última caça, a punt de debò, i el soroll de la meva relliscada, perquè la cua no estava ben enrotllada a l'arbre, va despertar els Bandar-log, que em van dir noms molt lletjos.»",
-    "ric": "«Soc d'una bona llargada... d'una bona llargada», va dir en Kaa amb un punt d'{orgull|orgull}. «Però, tot i això, la culpa és d'aquest arbrat jove. Vaig estar a un pèl de caure en la darrera caça, a un pèl de debò, i el soroll de la meva relliscada, perquè no tenia la cua ben cargolada a l'arbre, va despertar els Bandar-log, que em van adreçar els noms més lletjos.»"
+    "normal": "«Soc ben llarg… ben llarg», va dir en Kaa amb una mica d'{orgull|orgull}. «Però, tot i això, la culpa és d'aquest arbrat nou. Vaig estar a punt de caure en la meva última caça, a punt de debò, i el soroll de la meva relliscada, perquè la cua no estava ben enrotllada a l'arbre, va despertar els Bandar-log, que em van dir noms molt lletjos.»",
+    "ric": "«Soc d'una bona llargada… d'una bona llargada», va dir en Kaa amb un punt d'{orgull|orgull}. «Però, tot i això, la culpa és d'aquest arbrat jove. Vaig estar a un pèl de caure en la darrera caça, a un pèl de debò, i el soroll de la meva relliscada, perquè no tenia la cua ben cargolada a l'arbre, va despertar els Bandar-log, que em van adreçar els noms més lletjos.»"
    }
   },
   {
@@ -395,9 +395,9 @@
    "to": "pensatiu",
    "en": "\"It--it is the Bandar-log that we follow now,\" said Baloo, but the words stuck in his throat, for that was the first time in his memory that one of the Jungle-People had owned to being interested in the doings of the monkeys.",
    "ca": {
-    "facil": "«Són... són els Bandar-log els que seguim ara», va dir en Baloo, però les paraules se li van quedar a la gola. Era la primera vegada que algú del Poble de la Jungla reconeixia que s'interessava pel que feien els micos.",
-    "normal": "«Són... són els Bandar-log els que seguim ara», va dir en Baloo, però les paraules se li van quedar a la gola, perquè era la primera vegada que algú del Poble de la Jungla reconeixia que s'interessava pel que feien els micos.",
-    "ric": "«Són... són els Bandar-log, els que seguim ara», va dir en Baloo, però les paraules se li van encallar a la gola, perquè era la primera vegada, que ell recordés, que algú del Poble de la Jungla confessava interessar-se pels afers dels micos."
+    "facil": "«Són… són els Bandar-log els que seguim ara», va dir en Baloo, però les paraules se li van quedar a la gola. Era la primera vegada que algú del Poble de la Jungla reconeixia que s'interessava pel que feien els micos.",
+    "normal": "«Són… són els Bandar-log els que seguim ara», va dir en Baloo, però les paraules se li van quedar a la gola, perquè era la primera vegada que algú del Poble de la Jungla reconeixia que s'interessava pel que feien els micos.",
+    "ric": "«Són… són els Bandar-log, els que seguim ara», va dir en Baloo, però les paraules se li van encallar a la gola, perquè era la primera vegada, que ell recordés, que algú del Poble de la Jungla confessava interessar-se pels afers dels micos."
    }
   },
   {
@@ -417,9 +417,9 @@
    "to": "calm",
    "en": "\"Indeed,\" Baloo began, \"I am no more than the old and sometimes very foolish Teacher of the Law to the Seeonee wolf-cubs, and Bagheera here--\"",
    "ca": {
-    "facil": "«Certament», va començar en Baloo, «no soc més que el vell i de vegades molt beneit {Mestre de la Llei|mestre_de_la_llei} dels cadells de llop de Seeonee, i en Bagheera, aquí...»",
-    "normal": "«Certament», va començar en Baloo, «no soc més que el vell i de vegades molt beneit {Mestre de la Llei|mestre_de_la_llei} dels cadells de llop de Seeonee, i en Bagheera, aquí...»",
-    "ric": "«Certament», va començar en Baloo, «no soc més que el vell i de vegades molt beneit {Mestre de la Llei|mestre_de_la_llei} dels cadells de llop de Seeonee, i en Bagheera, aquí present...»"
+    "facil": "«Certament», va començar en Baloo, «no soc més que el vell i de vegades molt beneit {Mestre de la Llei|mestre_de_la_llei} dels cadells de llop de Seeonee, i en Bagheera, aquí…»",
+    "normal": "«Certament», va començar en Baloo, «no soc més que el vell i de vegades molt beneit {Mestre de la Llei|mestre_de_la_llei} dels cadells de llop de Seeonee, i en Bagheera, aquí…»",
+    "ric": "«Certament», va començar en Baloo, «no soc més que el vell i de vegades molt beneit {Mestre de la Llei|mestre_de_la_llei} dels cadells de llop de Seeonee, i en Bagheera, aquí present…»"
    }
   },
   {
@@ -450,9 +450,9 @@
    "to": "tensio",
    "en": "\"But it is true. He is such a man-cub as never was,\" said Baloo. \"The best and wisest and boldest of man-cubs--my own pupil, who shall make the name of Baloo famous through all the jungles; and besides, I--we--love him, Kaa.\"",
    "ca": {
-    "facil": "«Però és veritat. És un cadell d'home com no n'hi ha cap», va dir en Baloo. «El millor, el més savi i el més valent dels cadells d'home. És el meu alumne, i farà famós el nom d'en Baloo per totes les jungles. I, a més, jo... nosaltres... l'estimem, Kaa.»",
-    "normal": "«Però és veritat. És un cadell d'home com no n'hi ha cap», va dir en Baloo. «El millor, el més savi i el més valent dels cadells d'home: el meu propi alumne, que farà famós el nom d'en Baloo per totes les jungles; i, a més, jo... nosaltres... l'estimem, Kaa.»",
-    "ric": "«Però és ben cert. És un cadell d'home com no n'hi ha cap», va dir en Baloo. «El millor, el més assenyat i el més coratjós de tots: el meu propi alumne, que farà gran el nom d'en Baloo per totes les jungles; i, a més, jo... nosaltres... l'estimem, Kaa.»"
+    "facil": "«Però és veritat. És un cadell d'home com no n'hi ha cap», va dir en Baloo. «El millor, el més savi i el més valent dels cadells d'home. És el meu alumne, i farà famós el nom d'en Baloo per totes les jungles. I, a més, jo… nosaltres… l'estimem, Kaa.»",
+    "normal": "«Però és veritat. És un cadell d'home com no n'hi ha cap», va dir en Baloo. «El millor, el més savi i el més valent dels cadells d'home: el meu propi alumne, que farà famós el nom d'en Baloo per totes les jungles; i, a més, jo… nosaltres… l'estimem, Kaa.»",
+    "ric": "«Però és ben cert. És un cadell d'home com no n'hi ha cap», va dir en Baloo. «El millor, el més assenyat i el més coratjós de tots: el meu propi alumne, que farà gran el nom d'en Baloo per totes les jungles; i, a més, jo… nosaltres… l'estimem, Kaa.»"
    }
   },
   {
@@ -461,9 +461,9 @@
    "to": "calm",
    "en": "\"Ts! Ts!\" said Kaa, weaving his head to and fro. \"I also have known what love is. There are tales I could tell that--\"",
    "ca": {
-    "facil": "«Ts! Ts!» va dir en Kaa, bellugant el cap d'un costat a l'altre. «Jo també he sabut què és l'amor. Hi ha històries que podria explicar...»",
-    "normal": "«Ts! Ts!» va dir en Kaa, bellugant el cap d'una banda a l'altra. «Jo també he conegut què és l'amor. Hi ha històries que podria explicar...»",
-    "ric": "«Ts! Ts!» va fer en Kaa, bressolant el cap d'un cantó a l'altre. «Jo també he conegut l'amor. Hi ha històries que podria contar...»"
+    "facil": "«Ts! Ts!» va dir en Kaa, bellugant el cap d'un costat a l'altre. «Jo també he sabut què és l'amor. Hi ha històries que podria explicar…»",
+    "normal": "«Ts! Ts!» va dir en Kaa, bellugant el cap d'una banda a l'altra. «Jo també he conegut què és l'amor. Hi ha històries que podria explicar…»",
+    "ric": "«Ts! Ts!» va fer en Kaa, bressolant el cap d'un cantó a l'altre. «Jo també he conegut l'amor. Hi ha històries que podria contar…»"
    }
   },
   {
@@ -483,9 +483,9 @@
    "to": "calm",
    "en": "\"They fear me alone. They have good reason,\" said Kaa. \"Chattering, foolish, vain--vain, foolish, and chattering, are the monkeys. But a man-thing in their hands is in no good luck. They grow tired of the nuts they pick, and throw them down. They carry a branch half a day, meaning to do great things with it, and then they snap it in two. That man-thing is not to be envied. They called me also--`yellow fish' was it not?\"",
    "ca": {
-    "facil": "«Només em temen a mi. Tenen bones raons», va dir en Kaa. «Els micos són {xerraires|xerraire}, ximples i vanitosos. Però un cadell d'home a les seves mans no té gaire sort. Es cansen de les nous que cullen i les llencen. {Tenen pardals al cap|tenir_pardals_al_cap}: porten una branca mig dia i volen fer-ne grans coses, i després la trenquen en dos. Aquest cadell d'home no fa enveja. A mi també em van dir... “peix groc”, no era això?»",
-    "normal": "«Només em temen a mi. Tenen bones raons», va dir en Kaa. «{Xerraires|xerraire}, ximples, {vanitosos|vanitos}... vanitosos, ximples i xerraires, són els micos. Però un cadell d'home a les seves mans no té gaire sort. Es cansen de les nous que cullen i les llencen. {Tenen pardals al cap|tenir_pardals_al_cap}: porten una branca mig dia, amb ganes de fer-ne grans coses, i després la trenquen en dos. Aquest cadell d'home no fa enveja. A mi també em van dir... “peix groc”, no era això?»",
-    "ric": "«Només em tenen por a mi. I amb raó», va dir en Kaa. «{Xerraires|xerraire}, ximples, {vanitosos|vanitos}... vanitosos, ximples i xerraires, això són els micos. Però un cadell d'home entre les seves mans no té ni una engruna de sort. S'afarten de les nous que cullen i les llencen. {Tenen pardals al cap|tenir_pardals_al_cap}: s'estan mig dia amb una branca, convençuts que en faran meravelles, i després la parteixen per la meitat. No és gens d'envejar, aquest cadell d'home. A mi també em van dir... “peix groc”, no era això?»"
+    "facil": "«Només em temen a mi. Tenen bones raons», va dir en Kaa. «Els micos són {xerraires|xerraire}, ximples i vanitosos. Però un cadell d'home a les seves mans no té gaire sort. Es cansen de les nous que cullen i les llencen. {Tenen pardals al cap|tenir_pardals_al_cap}: porten una branca mig dia i volen fer-ne grans coses, i després la trenquen en dos. Aquest cadell d'home no fa enveja. A mi també em van dir… “peix groc”, no era això?»",
+    "normal": "«Només em temen a mi. Tenen bones raons», va dir en Kaa. «{Xerraires|xerraire}, ximples, {vanitosos|vanitos}… vanitosos, ximples i xerraires, són els micos. Però un cadell d'home a les seves mans no té gaire sort. Es cansen de les nous que cullen i les llencen. {Tenen pardals al cap|tenir_pardals_al_cap}: porten una branca mig dia, amb ganes de fer-ne grans coses, i després la trenquen en dos. Aquest cadell d'home no fa enveja. A mi també em van dir… “peix groc”, no era això?»",
+    "ric": "«Només em tenen por a mi. I amb raó», va dir en Kaa. «{Xerraires|xerraire}, ximples, {vanitosos|vanitos}… vanitosos, ximples i xerraires, això són els micos. Però un cadell d'home entre les seves mans no té ni una engruna de sort. S'afarten de les nous que cullen i les llencen. {Tenen pardals al cap|tenir_pardals_al_cap}: s'estan mig dia amb una branca, convençuts que en faran meravelles, i després la parteixen per la meitat. No és gens d'envejar, aquest cadell d'home. A mi també em van dir… “peix groc”, no era això?»"
    }
   },
   {
@@ -494,9 +494,9 @@
    "to": "calm",
    "en": "\"Worm--worm--earth-worm,\" said Bagheera, \"as well as other things which I cannot now say for shame.\"",
    "ca": {
-    "facil": "«Cuc... cuc... cuc de terra», va dir en Bagheera, «i altres coses que ara no puc dir de vergonya.»",
-    "normal": "«Cuc... cuc... cuc de terra», va dir en Bagheera, «i altres coses que ara no puc dir de vergonya.»",
-    "ric": "«Cuc... cuc... cuc de terra», va dir en Bagheera, «i altres lletgeses que ara no goso repetir de vergonya.»"
+    "facil": "«Cuc… cuc… cuc de terra», va dir en Bagheera, «i altres coses que ara no puc dir de vergonya.»",
+    "normal": "«Cuc… cuc… cuc de terra», va dir en Bagheera, «i altres coses que ara no puc dir de vergonya.»",
+    "ric": "«Cuc… cuc… cuc de terra», va dir en Bagheera, «i altres lletgeses que ara no goso repetir de vergonya.»"
    }
   },
   {

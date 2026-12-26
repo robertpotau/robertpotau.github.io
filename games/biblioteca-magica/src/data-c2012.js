@@ -428,9 +428,9 @@
    "to": "calma",
    "en": "'Yes; but I should have thought Curdie--'",
    "ca": {
-    "facil": "«Sí, però jo em pensava que en Curdie...»",
-    "normal": "«Sí, però jo em pensava que en Curdie...»",
-    "ric": "«Sí, però jo em pensava que en Curdie...»"
+    "facil": "«Sí, però jo em pensava que en Curdie…»",
+    "normal": "«Sí, però jo em pensava que en Curdie…»",
+    "ric": "«Sí, però jo em pensava que en Curdie…»"
    }
   },
   {

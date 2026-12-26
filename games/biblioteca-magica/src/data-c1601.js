@@ -21,9 +21,9 @@
    "to": "alegre",
    "en": "— C'era una volta....",
    "ca": {
-    "facil": "Hi havia una vegada...",
-    "normal": "Hi havia una vegada...",
-    "ric": "Hi havia una vegada..."
+    "facil": "Hi havia una vegada…",
+    "normal": "Hi havia una vegada…",
+    "ric": "Hi havia una vegada…"
    }
   },
   {
@@ -131,9 +131,9 @@
    "to": "tensio",
    "en": "Girò gli occhi smarriti intorno alla stanza per vedere di dove mai poteva essere uscita quella vocina, e non vide nessuno! Guardò sotto il banco, e nessuno: guardò dentro un armadio che stava sempre chiuso, e nessuno; guardò nel corbello dei trucioli e della segatura, e nessuno; aprì l'uscio di bottega per dare un'occhiata anche sulla strada, e nessuno. O dunque?...",
    "ca": {
-    "facil": "Va girar els ulls esglaiats per la sala. D'on havia pogut sortir aquella veueta? No va veure ningú! Va mirar sota el banc, i res. Va mirar dins un armari que sempre era tancat, i res. Va mirar al cistell de les serradures, i res. Va obrir la porta del taller per mirar al carrer, i res. Doncs, què era?...",
-    "normal": "Va girar els ulls esvalotats per la sala per veure d'on podia haver sortit aquella veueta, i no va veure ningú! Va mirar sota el banc, i ningú; va mirar dins un armari que sempre era tancat, i ningú; va mirar al cistell dels {encenalls|encenalls} i de les serradures, i ningú; va obrir la porta del taller per fer una ullada també al carrer, i ningú. Doncs, què?...",
-    "ric": "Va passejar la mirada esverada per la sala per descobrir d'on podia haver sortit aquella veueta, i no va veure ni una ànima! Va escorcollar sota el banc, i res; va furgar dins un armari que sempre era tancat, i res; va regirar el cistell dels {encenalls|encenalls} i de la serradura, i res; va obrir la porta del taller per donar una ullada al carrer, i res. I doncs?..."
+    "facil": "Va girar els ulls esglaiats per la sala. D'on havia pogut sortir aquella veueta? No va veure ningú! Va mirar sota el banc, i res. Va mirar dins un armari que sempre era tancat, i res. Va mirar al cistell de les serradures, i res. Va obrir la porta del taller per mirar al carrer, i res. Doncs, què era?…",
+    "normal": "Va girar els ulls esvalotats per la sala per veure d'on podia haver sortit aquella veueta, i no va veure ningú! Va mirar sota el banc, i ningú; va mirar dins un armari que sempre era tancat, i ningú; va mirar al cistell dels {encenalls|encenalls} i de les serradures, i ningú; va obrir la porta del taller per fer una ullada també al carrer, i ningú. Doncs, què?…",
+    "ric": "Va passejar la mirada esverada per la sala per descobrir d'on podia haver sortit aquella veueta, i no va veure ni una ànima! Va escorcollar sota el banc, i res; va furgar dins un armari que sempre era tancat, i res; va regirar el cistell dels {encenalls|encenalls} i de la serradura, i res; va obrir la porta del taller per donar una ullada al carrer, i res. I doncs?…"
    }
   },
   {
@@ -197,9 +197,9 @@
    "to": "tensio",
    "en": "— Ma di dove sarà uscita questa vocina che ha detto ohi?... Eppure qui non c'è anima viva. Che sia per caso questo pezzo di legno che abbia imparato a piangere e a lamentarsi come un bambino? Io non lo posso credere. Questo legno eccolo qui; è un pezzo di legno da caminetto, come tutti gli altri, e a buttarlo sul fuoco, c'è da far bollire una pentola di fagioli.... O dunque? Che ci sia nascosto dentro qualcuno? Se c'è nascosto qualcuno, tanto peggio per lui. Ora l'accomodo io! —",
    "ca": {
-    "facil": "«D'on deu haver sortit, aquesta veueta que ha dit ai?... Aquí no hi ha {ànima viva|anima_viva}. Serà que aquest tros de fusta ha après a plorar i a queixar-se com un nen? No m'ho puc creure. Aquí el tinc: és un tros de llenya per a la llar, com tots els altres. Si el llencés al foc, bastaria per bullir una olla de mongetes... Doncs, què? Hi ha algú amagat a dins? Si hi ha algú amagat, pitjor per a ell. Ara l'arreglo jo!»",
-    "normal": "«Però d'on deu haver sortit aquesta veueta que ha dit ai?... I tanmateix aquí no hi ha {ànima viva|anima_viva}. Que potser és aquest tros de fusta, que ha après a plorar i a queixar-se com un nen? Jo no m'ho puc creure. Aquí el tinc: és un tros de llenya per a la llar, com tots els altres, i només cal tirar-lo al foc per fer bullir una olla de mongetes... Doncs, què? Que hi ha algú amagat a dins? Si hi ha algú amagat, pitjor per a ell. Ara l'arreglaré jo!»",
-    "ric": "«Però d'on deu haver sortit aquesta veueta que ha dit ai?... I, tanmateix, aquí no hi ha {ànima viva|anima_viva}. Que potser aquest tros de fusta ha après a plorar i a gemegar com una criatura? No m'ho puc creure pas. Aquí el tinc: és un tros de llenya de llar, com tots els altres, i si el tiro al foc bastarà per fer bullir una olla de mongetes... I doncs? Que hi ha algú amagat a dins? Si hi ha algú amagat, pitjor per a ell. Ara l'arreglaré jo!»"
+    "facil": "«D'on deu haver sortit, aquesta veueta que ha dit ai?… Aquí no hi ha {ànima viva|anima_viva}. Serà que aquest tros de fusta ha après a plorar i a queixar-se com un nen? No m'ho puc creure. Aquí el tinc: és un tros de llenya per a la llar, com tots els altres. Si el llencés al foc, bastaria per bullir una olla de mongetes… Doncs, què? Hi ha algú amagat a dins? Si hi ha algú amagat, pitjor per a ell. Ara l'arreglo jo!»",
+    "normal": "«Però d'on deu haver sortit aquesta veueta que ha dit ai?… I tanmateix aquí no hi ha {ànima viva|anima_viva}. Que potser és aquest tros de fusta, que ha après a plorar i a queixar-se com un nen? Jo no m'ho puc creure. Aquí el tinc: és un tros de llenya per a la llar, com tots els altres, i només cal tirar-lo al foc per fer bullir una olla de mongetes… Doncs, què? Que hi ha algú amagat a dins? Si hi ha algú amagat, pitjor per a ell. Ara l'arreglaré jo!»",
+    "ric": "«Però d'on deu haver sortit aquesta veueta que ha dit ai?… I, tanmateix, aquí no hi ha {ànima viva|anima_viva}. Que potser aquest tros de fusta ha après a plorar i a gemegar com una criatura? No m'ho puc creure pas. Aquí el tinc: és un tros de llenya de llar, com tots els altres, i si el tiro al foc bastarà per fer bullir una olla de mongetes… I doncs? Que hi ha algú amagat a dins? Si hi ha algú amagat, pitjor per a ell. Ara l'arreglaré jo!»"
    }
   },
   {
@@ -648,9 +648,9 @@
    "to": "tensio",
    "en": "— Ah! gli è con questo bel garbo, mastr'Antonio, che voi regalate la vostra roba? M'avete quasi azzoppito!...",
    "ca": {
-    "facil": "«Ah! Amb aquesta gràcia regaleu les vostres coses, mestre Antoni? M'heu deixat gairebé coix!...»",
-    "normal": "«Ah! Amb aquesta bona gràcia regaleu les vostres coses, mestre Antoni? Per poc em deixeu coix!...»",
-    "ric": "«Ah! Així és com feu regals, mestre Antoni? Per poc em deixeu coix de tot!...»"
+    "facil": "«Ah! Amb aquesta gràcia regaleu les vostres coses, mestre Antoni? M'heu deixat gairebé coix!…»",
+    "normal": "«Ah! Amb aquesta bona gràcia regaleu les vostres coses, mestre Antoni? Per poc em deixeu coix!…»",
+    "ric": "«Ah! Així és com feu regals, mestre Antoni? Per poc em deixeu coix de tot!…»"
    }
   },
   {
@@ -670,9 +670,9 @@
    "to": "tensio",
    "en": "— Allora sarò stato io!...",
    "ca": {
-    "facil": "«Doncs deu haver estat jo!...»",
-    "normal": "«Doncs deu haver estat jo!...»",
-    "ric": "«Doncs deu haver estat jo!...»"
+    "facil": "«Doncs deu haver estat jo!…»",
+    "normal": "«Doncs deu haver estat jo!…»",
+    "ric": "«Doncs deu haver estat jo!…»"
    }
   },
   {
@@ -681,9 +681,9 @@
    "to": "tensio",
    "en": "— La colpa è tutta di questo legno....",
    "ca": {
-    "facil": "«La culpa és tota d'aquesta fusta...»",
-    "normal": "«La culpa és tota d'aquesta fusta...»",
-    "ric": "«La culpa és tota d'aquesta fusta...»"
+    "facil": "«La culpa és tota d'aquesta fusta…»",
+    "normal": "«La culpa és tota d'aquesta fusta…»",
+    "ric": "«La culpa és tota d'aquesta fusta…»"
    }
   },
   {
@@ -725,9 +725,9 @@
    "to": "tensio",
    "en": "— Geppetto, non mi offendete: se no vi chiamo Polendina!...",
    "ca": {
-    "facil": "«Geppetto, no m'ofeneu; si no, us dic Farinetes!...»",
-    "normal": "«Geppetto, no m'ofeneu; si no, us dic Farinetes!...»",
-    "ric": "«Geppetto, no m'insulteu; si no, us dic {Farinetes|farinetes}!...»"
+    "facil": "«Geppetto, no m'ofeneu; si no, us dic Farinetes!…»",
+    "normal": "«Geppetto, no m'ofeneu; si no, us dic Farinetes!…»",
+    "ric": "«Geppetto, no m'insulteu; si no, us dic {Farinetes|farinetes}!…»"
    }
   },
   {

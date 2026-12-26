@@ -1188,7 +1188,7 @@
   },
   "com_un_llamp": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "com un llamp",
    "en": "as quick as lightning",
@@ -1201,7 +1201,7 @@
   },
   "sa_i_estalvi": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "sa i estalvi",
    "en": "safely",
@@ -1214,7 +1214,7 @@
   },
   "partir_el_cor": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "partir el cor",
    "en": "sorrowful parting",
@@ -1227,7 +1227,7 @@
   },
   "parar_en_sec": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "parar en sec",
    "en": "stopped so suddenly",
@@ -1240,7 +1240,7 @@
   },
   "petar_se_de_riure": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "petar-se de riure",
    "en": "boisterous laughter",
@@ -1253,7 +1253,7 @@
   },
   "posar_se_les_botes": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "posar-se les botes",
    "en": "a good dinner",
@@ -1266,7 +1266,7 @@
   },
   "com_a_casa_enlloc": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "com a casa, enlloc",
    "en": "glad to be at home again",
@@ -1279,7 +1279,7 @@
   },
   "deu_n_hi_do": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "Déu-n'hi-do",
    "en": "Good gracious",
@@ -1292,7 +1292,7 @@
   },
   "fora_del_comu": {
    "tipus": "paraula_autor",
-   "categoria": "joc de paraules",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "fora del comú",
    "en": "unusual",
@@ -1305,7 +1305,7 @@
   },
   "brillant": {
    "tipus": "paraula_autor",
-   "categoria": "joc de paraules",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "brillant",
    "en": "brighter",

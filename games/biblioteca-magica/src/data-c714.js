@@ -153,9 +153,9 @@
    "to": "tensio",
    "en": "\"Mates,\" says he, \"there's two of them alone there; one's the old cripple that brought us all here and blundered us down to this; the other's that cub that I mean to have the heart of. Now, mates--\"",
    "ca": {
-    "facil": "«Companys», diu, «allà només hi ha dos homes. L'un és el vell coix que ens va portar aquí i ens ha ficat en aquest embolic. L'altre és aquell cadell a qui penso fer-li pagar el que ha fet. Ara, companys...»",
-    "normal": "«Companys», diu, «allà només hi ha dos homes; l'un és el vell coix que ens va portar a tots aquí i ens ha ficat en aquest enrenou; l'altre és aquell cadell a qui penso fer-li pagar tot el que ha fet. Ara, companys...»",
-    "ric": "«Companys», diu, «allà només hi ha dos homes; l'un és el vell coix que ens va portar a tots aquí i ens ha ficat en aquest enrenou; l'altre és aquell cadell a qui penso fer-li pagar tot el que ha fet. Ara, companys...»"
+    "facil": "«Companys», diu, «allà només hi ha dos homes. L'un és el vell coix que ens va portar aquí i ens ha ficat en aquest embolic. L'altre és aquell cadell a qui penso fer-li pagar el que ha fet. Ara, companys…»",
+    "normal": "«Companys», diu, «allà només hi ha dos homes; l'un és el vell coix que ens va portar a tots aquí i ens ha ficat en aquest enrenou; l'altre és aquell cadell a qui penso fer-li pagar tot el que ha fet. Ara, companys…»",
+    "ric": "«Companys», diu, «allà només hi ha dos homes; l'un és el vell coix que ens va portar a tots aquí i ens ha ficat en aquest enrenou; l'altre és aquell cadell a qui penso fer-li pagar tot el que ha fet. Ara, companys…»"
    }
   },
   {

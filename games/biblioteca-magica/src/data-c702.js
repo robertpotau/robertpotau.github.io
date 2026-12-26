@@ -43,9 +43,9 @@
    "to": "tensio",
    "en": "\"The doctor--\" I began.",
    "ca": {
-    "facil": "«El doctor...», vaig començar.",
-    "normal": "«El doctor...», vaig començar.",
-    "ric": "«El doctor...», vaig començar."
+    "facil": "«El doctor…», vaig començar.",
+    "normal": "«El doctor…», vaig començar.",
+    "ric": "«El doctor…», vaig començar."
    }
   },
   {
@@ -186,9 +186,9 @@
    "to": "tensio",
    "en": "\"Ah! Black Dog,\" says he. \"He's a bad 'un; but there's worse that put him on. Now, if I can't get away nohow, and they tip me the black spot, mind you, it's my old sea-chest they're after; you get on a horse--you can, can't you? Well, then, you get on a horse, and go to--well, yes, I will!--to that eternal doctor swab, and tell him to pipe all hands--magistrates and sich--and he'll lay 'em aboard at the Admiral Benbow--all old Flint's crew, man and boy, all on 'em that's left. I was first mate, I was, old Flint's first mate, and I'm the on'y one as knows the place. He gave it me at Savannah, when he lay a-dying, like as if I was to now, you see. But you won't peach unless they get the black spot on me, or unless you see that Black Dog again or a seafaring man with one leg, Jim--him above all.\"",
    "ca": {
-    "facil": "«Ah! En Gos Negre», va dir. «És {una mala peça|mala_peca}, però n'hi ha de pitjors que el van enviar. Escolta: si no puc escapar i m'envien la taca negra, el que volen és el meu vell cofre de mariner. Tu puges a cavall —saps, oi?—. Doncs puges a cavall i vas a... bé, sí, ho diré!... a aquell doctor inútil. Li dius que avisi tota la {tripulació|tripulacio}, fins i tot els jutges, i que vinguin a l'Almirall Benbow a atrapar tota la colla del vell Flint, tots els que en queden. Jo vaig ser el primer oficial del vell Flint, i soc l'únic que sap el lloc. Me'l va donar a Savannah quan es moria, com si ara jo fos al seu lloc. Però no ho diguis a ningú, tret que em donin la taca negra, o que tornis a veure en Gos Negre o un mariner amb una sola cama. Aquest, sobretot.»",
-    "normal": "«Ah! En Gos Negre», va dir. «És {una mala peça|mala_peca}; però n'hi ha de pitjors que el van enviar. Ara, si no puc escapar de cap manera i m'envien la taca negra, fixa-t'hi, és el meu vell cofre de mariner el que busquen. Tu puges a cavall —saps, oi?—. Doncs aleshores puges a cavall i vas a... bé, sí, ho diré!... a aquell etern doctor inútil, i li dius que cridi tota la {tripulació|tripulacio} —els {magistrats|magistrat} i gent així— i que els abordarà a l'Almirall Benbow: tota la colla del vell Flint, homes i nois, tots els que en queden. Jo vaig ser el {primer oficial|oficial}, jo, el primer oficial del vell Flint, i soc l'únic que sap el lloc. Me'l va donar a Savannah, quan s'estava morint, com si ara jo fos al seu lloc, ja ho veus. Però no {delataràs|delatar} ningú tret que em donin la taca negra, o que tornis a veure en Gos Negre o un mariner amb una sola cama, Jim; aquest, sobretot.»",
-    "ric": "«Ah! En Gos Negre», va dir. «És {una mala peça|mala_peca}; però n'hi ha de pitjors, els qui el van enviar. Ara, si no hi ha manera d'escapar i em passen la taca negra, mira, és el meu vell cofre de mariner el que busquen. Tu puges a cavall —saps, oi?—, doncs puges a cavall i vas a... bé, sí, ho diré!... a aquell etern doctor inútil, i li dius que doni l'alarma a tota la {tripulació|tripulacio} —els {magistrats|magistrat} i gent així— i que els abordi a l'Almirall Benbow: tota la colla del vell Flint, grans i petits, tots els que en queden. Jo vaig ser el {primer oficial|oficial}, jo, el primer oficial del vell Flint, i soc l'únic que sap el lloc. Me'l va confiar a Savannah, quan s'estava morint, com si ara fos jo qui... ja ho veus. Però no {delatis|delatar} ningú, tret que m'enviïn la taca negra, o que tornis a veure en Gos Negre o un mariner d'una sola cama, Jim; aquest, per damunt de tots.»"
+    "facil": "«Ah! En Gos Negre», va dir. «És {una mala peça|mala_peca}, però n'hi ha de pitjors que el van enviar. Escolta: si no puc escapar i m'envien la taca negra, el que volen és el meu vell cofre de mariner. Tu puges a cavall —saps, oi?—. Doncs puges a cavall i vas a… bé, sí, ho diré!… a aquell doctor inútil. Li dius que avisi tota la {tripulació|tripulacio}, fins i tot els jutges, i que vinguin a l'Almirall Benbow a atrapar tota la colla del vell Flint, tots els que en queden. Jo vaig ser el primer oficial del vell Flint, i soc l'únic que sap el lloc. Me'l va donar a Savannah quan es moria, com si ara jo fos al seu lloc. Però no ho diguis a ningú, tret que em donin la taca negra, o que tornis a veure en Gos Negre o un mariner amb una sola cama. Aquest, sobretot.»",
+    "normal": "«Ah! En Gos Negre», va dir. «És {una mala peça|mala_peca}; però n'hi ha de pitjors que el van enviar. Ara, si no puc escapar de cap manera i m'envien la taca negra, fixa-t'hi, és el meu vell cofre de mariner el que busquen. Tu puges a cavall —saps, oi?—. Doncs aleshores puges a cavall i vas a… bé, sí, ho diré!… a aquell etern doctor inútil, i li dius que cridi tota la {tripulació|tripulacio} —els {magistrats|magistrat} i gent així— i que els abordarà a l'Almirall Benbow: tota la colla del vell Flint, homes i nois, tots els que en queden. Jo vaig ser el {primer oficial|oficial}, jo, el primer oficial del vell Flint, i soc l'únic que sap el lloc. Me'l va donar a Savannah, quan s'estava morint, com si ara jo fos al seu lloc, ja ho veus. Però no {delataràs|delatar} ningú tret que em donin la taca negra, o que tornis a veure en Gos Negre o un mariner amb una sola cama, Jim; aquest, sobretot.»",
+    "ric": "«Ah! En Gos Negre», va dir. «És {una mala peça|mala_peca}; però n'hi ha de pitjors, els qui el van enviar. Ara, si no hi ha manera d'escapar i em passen la taca negra, mira, és el meu vell cofre de mariner el que busquen. Tu puges a cavall —saps, oi?—, doncs puges a cavall i vas a… bé, sí, ho diré!… a aquell etern doctor inútil, i li dius que doni l'alarma a tota la {tripulació|tripulacio} —els {magistrats|magistrat} i gent així— i que els abordi a l'Almirall Benbow: tota la colla del vell Flint, grans i petits, tots els que en queden. Jo vaig ser el {primer oficial|oficial}, jo, el primer oficial del vell Flint, i soc l'únic que sap el lloc. Me'l va confiar a Savannah, quan s'estava morint, com si ara fos jo qui… ja ho veus. Però no {delatis|delatar} ningú, tret que m'enviïn la taca negra, o que tornis a veure en Gos Negre o un mariner d'una sola cama, Jim; aquest, per damunt de tots.»"
    }
   },
   {
@@ -329,9 +329,9 @@
    "to": "tensio",
    "en": "\"Sir,\" said I, \"it is for yourself I mean. The captain is not what he used to be. He sits with a drawn cutlass. Another gentleman--\"",
    "ca": {
-    "facil": "«Senyor», vaig dir, «ho dic pel seu bé. El capità ja no és el que era. S'asseu amb el sabre a la mà. Un altre senyor...»",
-    "normal": "«Senyor», vaig dir, «ho dic pel seu bé. El capità ja no és el que era. S'asseu amb el sabre a la mà. Un altre senyor...»",
-    "ric": "«Senyor», vaig dir, «ho dic pel seu bé. El capità ja no és el que era. S'asseu amb el sabre a la mà. Un altre senyor...»"
+    "facil": "«Senyor», vaig dir, «ho dic pel seu bé. El capità ja no és el que era. S'asseu amb el sabre a la mà. Un altre senyor…»",
+    "normal": "«Senyor», vaig dir, «ho dic pel seu bé. El capità ja no és el que era. S'asseu amb el sabre a la mà. Un altre senyor…»",
+    "ric": "«Senyor», vaig dir, «ho dic pel seu bé. El capità ja no és el que era. S'asseu amb el sabre a la mà. Un altre senyor…»"
    }
   },
   {

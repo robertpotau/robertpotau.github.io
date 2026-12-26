@@ -43,9 +43,9 @@
    "to": "curiositat",
    "en": "Everything was happening so oddly that she didn't feel a bit surprised at finding the Red Queen and the White Queen sitting close to her, one on each side: she would have liked very much to ask them how they came there, but she feared it would not be quite civil. However, there would be no harm, she thought, in asking if the game was over. \"Please, would you tell me—\" she began, looking timidly at the Red Queen.",
    "ca": {
-    "facil": "Tot era tan estrany que no es va sorprendre gens de trobar la Reina Vermella i la Reina Blanca assegudes al seu costat, una a cada banda. Hauria volgut preguntar-los com havien arribat allà, però tenia por de no ser {educada|educat}. Va pensar que no passaria res si preguntava si la partida s'havia acabat. «Si us plau, em voldria dir...», va començar, mirant amb timidesa la Reina Vermella.",
-    "normal": "Tot passava de manera tan estranya que no es va sorprendre gens en trobar-se la Reina Vermella i la Reina Blanca assegudes ben a prop, una a cada banda; li hauria agradat molt preguntar-los com havien arribat allà, però temia que no fos gaire {educat|educat}. Tanmateix, va pensar, no hi hauria cap mal a preguntar si la partida havia acabat. «Si us plau, em voldria dir...», va començar, mirant tímidament la Reina Vermella.",
-    "ric": "Tot anava tan al revés que no es va estranyar gens de veure's la Reina Vermella i la Reina Blanca assegudes ben a prop, una a cada banda; li hauria fet molta il·lusió demanar-los com hi havien anat a parar, però temia que això no fos gaire {educat|educat}. Tot i així, va pensar, no hi hauria cap mal a preguntar si la partida ja havia acabat. «Si us plau, em voldria dir...», va començar, tot mirant amb timidesa la Reina Vermella."
+    "facil": "Tot era tan estrany que no es va sorprendre gens de trobar la Reina Vermella i la Reina Blanca assegudes al seu costat, una a cada banda. Hauria volgut preguntar-los com havien arribat allà, però tenia por de no ser {educada|educat}. Va pensar que no passaria res si preguntava si la partida s'havia acabat. «Si us plau, em voldria dir…», va començar, mirant amb timidesa la Reina Vermella.",
+    "normal": "Tot passava de manera tan estranya que no es va sorprendre gens en trobar-se la Reina Vermella i la Reina Blanca assegudes ben a prop, una a cada banda; li hauria agradat molt preguntar-los com havien arribat allà, però temia que no fos gaire {educat|educat}. Tanmateix, va pensar, no hi hauria cap mal a preguntar si la partida havia acabat. «Si us plau, em voldria dir…», va començar, mirant tímidament la Reina Vermella.",
+    "ric": "Tot anava tan al revés que no es va estranyar gens de veure's la Reina Vermella i la Reina Blanca assegudes ben a prop, una a cada banda; li hauria fet molta il·lusió demanar-los com hi havien anat a parar, però temia que això no fos gaire {educat|educat}. Tot i així, va pensar, no hi hauria cap mal a preguntar si la partida ja havia acabat. «Si us plau, em voldria dir…», va començar, tot mirant amb timidesa la Reina Vermella."
    }
   },
   {
@@ -65,9 +65,9 @@
    "to": "humor",
    "en": "\"But if everybody obeyed that rule,\" said Alice, who was always ready for a little argument, \"and if you only spoke when you were spoken to, and the other person always waited for you to begin, you see nobody would ever say anything, so that—\"",
    "ca": {
-    "facil": "«Però si tothom obeís aquesta regla», va dir l'Alícia, que sempre tenia ganes de discutir una mica, «ningú no diria mai res! Si només es parla quan algú et parla, tothom espera que l'altre comenci, i així...»",
-    "normal": "«Però si tothom obeís aquesta regla», va dir l'Alícia, que sempre estava a punt per a una petita discussió, «i vostè només parlés quan li parlen, i l'altra persona esperés sempre que vostè comencés, ja ho veu, ningú no diria mai res, de manera que...»",
-    "ric": "«Però si tothom obeís aquesta regla», va fer l'Alícia, que sempre estava disposada a dir la seva, «i vostè només parlés quan li parlen, i l'altra persona esperés sempre que vostè comencés, ja ho veu, ningú no diria mai res, de manera que...»"
+    "facil": "«Però si tothom obeís aquesta regla», va dir l'Alícia, que sempre tenia ganes de discutir una mica, «ningú no diria mai res! Si només es parla quan algú et parla, tothom espera que l'altre comenci, i així…»",
+    "normal": "«Però si tothom obeís aquesta regla», va dir l'Alícia, que sempre estava a punt per a una petita discussió, «i vostè només parlés quan li parlen, i l'altra persona esperés sempre que vostè comencés, ja ho veu, ningú no diria mai res, de manera que…»",
+    "ric": "«Però si tothom obeís aquesta regla», va fer l'Alícia, que sempre estava disposada a dir la seva, «i vostè només parlés quan li parlen, i l'altra persona esperés sempre que vostè comencés, ja ho veu, ningú no diria mai res, de manera que…»"
    }
   },
   {
@@ -76,9 +76,9 @@
    "to": "tensio",
    "en": "\"Ridiculous!\" cried the Queen. \"Why, don't you see, child—\" here she broke off with a frown, and, after thinking for a minute, suddenly changed the subject of the conversation. \"What do you mean by 'If you really are a Queen'? What right have you to call yourself so? You can't be a Queen, you know, till you've passed the proper examination. And the sooner we begin it, the better.\"",
    "ca": {
-    "facil": "«Ridícul!», va cridar la Reina. «Escolta, criatura...» Es va aturar amb el front arrufat i, després de pensar-hi un minut, va canviar de tema de cop. «Què vol dir “si de debò ets reina”? Quin dret tens a dir-te reina? No pots ser reina fins que no passis un {examen|examen}. I com abans el comencem, millor.»",
-    "normal": "«Ridícul!», va cridar la Reina. «Vaja, no ho veus, criatura...» En aquest punt es va interrompre amb el front arrugat i, després de pensar-hi un minut, va canviar de cop de tema de conversa. «Què vols dir amb “si de debò ets reina”? Quin dret tens a dir-te així? No pots ser reina fins que no hagis passat l'{examen|examen} adequat. I com abans comencem, millor.»",
-    "ric": "«Ridícul!», va bramar la Reina. «Vaja, no ho veus, criatura...» En aquest punt es va aturar amb el front arrugat i, després de rumiar-hi un minut, va canviar de cop de tema. «Què vols dir amb “si de debò ets reina”? Quin dret tens a dir-te així? No pots ser reina fins que no hagis superat l'{examen|examen} corresponent. I com abans comencem, millor.»"
+    "facil": "«Ridícul!», va cridar la Reina. «Escolta, criatura…» Es va aturar amb el front arrufat i, després de pensar-hi un minut, va canviar de tema de cop. «Què vol dir “si de debò ets reina”? Quin dret tens a dir-te reina? No pots ser reina fins que no passis un {examen|examen}. I com abans el comencem, millor.»",
+    "normal": "«Ridícul!», va cridar la Reina. «Vaja, no ho veus, criatura…» En aquest punt es va interrompre amb el front arrugat i, després de pensar-hi un minut, va canviar de cop de tema de conversa. «Què vols dir amb “si de debò ets reina”? Quin dret tens a dir-te així? No pots ser reina fins que no hagis passat l'{examen|examen} adequat. I com abans comencem, millor.»",
+    "ric": "«Ridícul!», va bramar la Reina. «Vaja, no ho veus, criatura…» En aquest punt es va aturar amb el front arrugat i, després de rumiar-hi un minut, va canviar de cop de tema. «Què vols dir amb “si de debò ets reina”? Quin dret tens a dir-te així? No pots ser reina fins que no hagis superat l'{examen|examen} corresponent. I com abans comencem, millor.»"
    }
   },
   {
@@ -98,9 +98,9 @@
    "to": "humor",
    "en": "The two Queens looked at each other, and the Red Queen remarked, with a little shudder, \"She says she only said 'if'—\"",
    "ca": {
-    "facil": "Les dues reines es van mirar, i la Reina Vermella va dir, amb una petita {esgarrifança|esgarrifanca}: «Diu que només ha dit “si”...»",
-    "normal": "Les dues reines es van mirar, i la Reina Vermella va comentar, amb una lleugera {esgarrifança|esgarrifanca}: «Diu que només ha dit “si”...»",
-    "ric": "Les dues reines es van creuar una mirada, i la Reina Vermella va fer notar, amb una lleugera {esgarrifança|esgarrifanca}: «Diu que només ha dit “si”...»"
+    "facil": "Les dues reines es van mirar, i la Reina Vermella va dir, amb una petita {esgarrifança|esgarrifanca}: «Diu que només ha dit “si”…»",
+    "normal": "Les dues reines es van mirar, i la Reina Vermella va comentar, amb una lleugera {esgarrifança|esgarrifanca}: «Diu que només ha dit “si”…»",
+    "ric": "Les dues reines es van creuar una mirada, i la Reina Vermella va fer notar, amb una lleugera {esgarrifança|esgarrifanca}: «Diu que només ha dit “si”…»"
    }
   },
   {
@@ -131,9 +131,9 @@
    "to": "tensio",
    "en": "\"I'm sure I didn't mean—\" Alice was beginning, but the Red Queen interrupted her impatiently.",
    "ca": {
-    "facil": "«Estic segura que no volia {dir|voler_dir}...», va començar l'Alícia, però la Reina Vermella la va interrompre amb impaciència.",
-    "normal": "«Estic segura que no volia {dir|voler_dir}...», va començar l'Alícia, però la Reina Vermella la va interrompre amb impaciència.",
-    "ric": "«Estic segura que no volia {dir|voler_dir}...», va començar l'Alícia, però la Reina Vermella la va interrompre amb impaciència."
+    "facil": "«Estic segura que no volia {dir|voler_dir}…», va començar l'Alícia, però la Reina Vermella la va interrompre amb impaciència.",
+    "normal": "«Estic segura que no volia {dir|voler_dir}…», va començar l'Alícia, però la Reina Vermella la va interrompre amb impaciència.",
+    "ric": "«Estic segura que no volia {dir|voler_dir}…», va començar l'Alícia, però la Reina Vermella la va interrompre amb impaciència."
    }
   },
   {
@@ -285,9 +285,9 @@
    "to": "humor",
    "en": "\"Nine from eight I can't, you know,\" Alice replied very readily: \"but—\"",
    "ca": {
-    "facil": "«Nou de vuit no es pot treure, ja ho sap», va respondre l'Alícia de pressa; «però...»",
-    "normal": "«Nou de vuit no se'n pot treure, ja ho sap», va respondre l'Alícia molt de pressa; «però...»",
-    "ric": "«Nou de vuit no se'n pot treure, ja ho sap», va respondre l'Alícia molt de pressa; «però...»"
+    "facil": "«Nou de vuit no es pot treure, ja ho sap», va respondre l'Alícia de pressa; «però…»",
+    "normal": "«Nou de vuit no se'n pot treure, ja ho sap», va respondre l'Alícia molt de pressa; «però…»",
+    "ric": "«Nou de vuit no se'n pot treure, ja ho sap», va respondre l'Alícia molt de pressa; «però…»"
    }
   },
   {
@@ -307,9 +307,9 @@
    "to": "humor",
    "en": "\"I suppose—\" Alice was beginning, but the Red Queen answered for her. \"Bread-and-butter, of course. Try another Subtraction sum. Take a bone from a dog: what remains?\"",
    "ca": {
-    "facil": "«Jo diria...», va començar l'Alícia, però la Reina Vermella va respondre per ella. «{Pa amb tomàquet|pa_amb_tomaquet}, és clar. Prova una altra resta. Treu un os a un gos: què en queda?»",
-    "normal": "«Suposo que...», va començar l'Alícia, però la Reina Vermella va respondre per ella. «{Pa amb tomàquet|pa_amb_tomaquet}, és clar. Prova una altra resta. Treu un os a un gos: què en resta?»",
-    "ric": "«Suposo que...», va començar l'Alícia, però la Reina Vermella es va avançar a respondre. «{Pa amb tomàquet|pa_amb_tomaquet}, és clar. Prova una altra resta. Treu un os a un gos: què en resta?»"
+    "facil": "«Jo diria…», va començar l'Alícia, però la Reina Vermella va respondre per ella. «{Pa amb tomàquet|pa_amb_tomaquet}, és clar. Prova una altra resta. Treu un os a un gos: què en queda?»",
+    "normal": "«Suposo que…», va començar l'Alícia, però la Reina Vermella va respondre per ella. «{Pa amb tomàquet|pa_amb_tomaquet}, és clar. Prova una altra resta. Treu un os a un gos: què en resta?»",
+    "ric": "«Suposo que…», va començar l'Alícia, però la Reina Vermella es va avançar a respondre. «{Pa amb tomàquet|pa_amb_tomaquet}, és clar. Prova una altra resta. Treu un os a un gos: què en resta?»"
    }
   },
   {
@@ -362,9 +362,9 @@
    "to": "humor",
    "en": "\"But I don't see how—\"",
    "ca": {
-    "facil": "«Però no veig com...»",
-    "normal": "«Però no veig com...»",
-    "ric": "«Però no veig com...»"
+    "facil": "«Però no veig com…»",
+    "normal": "«Però no veig com…»",
+    "ric": "«Però no veig com…»"
    }
   },
   {
@@ -439,9 +439,9 @@
    "to": "humor",
    "en": "The Queen gasped and shut her eyes. \"I can do Addition, if you give me time—but I can't do Subtraction, under any circumstances!\"",
    "ca": {
-    "facil": "La Reina va fer una gran bocanada d'aire i va tancar els ulls. «Sé sumar, si em dones temps... però restar no sé en cap cas!»",
-    "normal": "La Reina va fer una bocanada d'aire i va tancar els ulls. «Sé sumar, si em dones temps... però restar no sé, de cap manera!»",
-    "ric": "La Reina va prendre una gran bocanada d'aire i va tancar els ulls. «Sé sumar, si em dones temps... però restar no sé, de cap manera!»"
+    "facil": "La Reina va fer una gran bocanada d'aire i va tancar els ulls. «Sé sumar, si em dones temps… però restar no sé en cap cas!»",
+    "normal": "La Reina va fer una bocanada d'aire i va tancar els ulls. «Sé sumar, si em dones temps… però restar no sé, de cap manera!»",
+    "ric": "La Reina va prendre una gran bocanada d'aire i va tancar els ulls. «Sé sumar, si em dones temps… però restar no sé, de cap manera!»"
    }
   },
   {
@@ -494,9 +494,9 @@
    "to": "calm",
    "en": "\"I know that!\" Alice cried eagerly. \"You take some flour—\"",
    "ca": {
-    "facil": "«Això ho sé!», va cridar l'Alícia amb ganes. «Es pren farina i s'hi afegeix {llevat|llevat}...»",
-    "normal": "«Això ho sé!», va cridar l'Alícia amb ganes. «Es pren farina i s'hi afegeix {llevat|llevat}...»",
-    "ric": "«Això ho sé!», va cridar l'Alícia amb ganes. «Es pren farina i s'hi afegeix {llevat|llevat}...»"
+    "facil": "«Això ho sé!», va cridar l'Alícia amb ganes. «Es pren farina i s'hi afegeix {llevat|llevat}…»",
+    "normal": "«Això ho sé!», va cridar l'Alícia amb ganes. «Es pren farina i s'hi afegeix {llevat|llevat}…»",
+    "ric": "«Això ho sé!», va cridar l'Alícia amb ganes. «Es pren farina i s'hi afegeix {llevat|llevat}…»"
    }
   },
   {
@@ -516,9 +516,9 @@
    "to": "humor",
    "en": "\"Well, it isn't picked at all,\" Alice explained: \"it's ground—\"",
    "ca": {
-    "facil": "«No, el llevat no és “llevat de res”», va explicar l'Alícia: «és una cosa que fa pujar la massa...»",
-    "normal": "«No, no és “llevat de res”», va explicar l'Alícia: «el llevat és una cosa viva que fa pujar la massa...»",
-    "ric": "«No, no és “llevat de res”», va explicar l'Alícia: «el llevat és una cosa viva que fa pujar la massa...»"
+    "facil": "«No, el llevat no és “llevat de res”», va explicar l'Alícia: «és una cosa que fa pujar la massa…»",
+    "normal": "«No, no és “llevat de res”», va explicar l'Alícia: «el llevat és una cosa viva que fa pujar la massa…»",
+    "ric": "«No, no és “llevat de res”», va explicar l'Alícia: «el llevat és una cosa viva que fa pujar la massa…»"
    }
   },
   {
@@ -626,9 +626,9 @@
    "to": "humor",
    "en": "\"The cause of lightning,\" Alice said very decidedly, for she felt quite certain about this, \"is the thunder—no, no!\" she hastily corrected herself. \"I meant the other way.\"",
    "ca": {
-    "facil": "«El llamp», va dir l'Alícia molt decidida, perquè n'estava ben segura, «ve del {tro|tro}... no, no!», es va corregir de pressa. «Volia dir al revés.»",
-    "normal": "«La causa del llamp», va dir l'Alícia molt decidida, perquè n'estava ben segura, «és el {tro|tro}... no, no!», es va corregir de pressa. «Volia dir al revés.»",
-    "ric": "«La causa del llamp», va dir l'Alícia amb gran convenciment, perquè n'estava del tot segura, «és el {tro|tro}... no, no!», es va corregir ràpidament. «Volia dir al revés.»"
+    "facil": "«El llamp», va dir l'Alícia molt decidida, perquè n'estava ben segura, «ve del {tro|tro}… no, no!», es va corregir de pressa. «Volia dir al revés.»",
+    "normal": "«La causa del llamp», va dir l'Alícia molt decidida, perquè n'estava ben segura, «és el {tro|tro}… no, no!», es va corregir de pressa. «Volia dir al revés.»",
+    "ric": "«La causa del llamp», va dir l'Alícia amb gran convenciment, perquè n'estava del tot segura, «és el {tro|tro}… no, no!», es va corregir ràpidament. «Volia dir al revés.»"
    }
   },
   {
@@ -648,9 +648,9 @@
    "to": "humor",
    "en": "\"Which reminds me—\" the White Queen said, looking down and nervously clasping and unclasping her hands, \"we had such a thunderstorm last Tuesday—I mean one of the last set of Tuesdays, you know.\"",
    "ca": {
-    "facil": "«Això em fa pensar...», va dir la Reina Blanca, mirant cap avall i enllaçant i desenllaçant nerviosament les mans, «que dimarts passat vam tenir una {tempesta|tempesta} tan forta... vull dir un dels darrers dimarts de la tanda, ja saps.»",
-    "normal": "«Això em fa pensar...», va dir la Reina Blanca, mirant cap avall i enllaçant i desenllaçant nerviosament les mans, «que dimarts passat vam tenir una {tempesta|tempesta} tan forta... vull dir un dels darrers dimarts de la tanda, ja saps.»",
-    "ric": "«Això em fa pensar...», va dir la Reina Blanca, abaixant els ulls i enllaçant i desenllaçant, nerviosa, les mans, «que dimarts passat vam tenir una {tempesta|tempesta} d'aquelles... vull dir un dels darrers dimarts de la tanda, ja saps.»"
+    "facil": "«Això em fa pensar…», va dir la Reina Blanca, mirant cap avall i enllaçant i desenllaçant nerviosament les mans, «que dimarts passat vam tenir una {tempesta|tempesta} tan forta… vull dir un dels darrers dimarts de la tanda, ja saps.»",
+    "normal": "«Això em fa pensar…», va dir la Reina Blanca, mirant cap avall i enllaçant i desenllaçant nerviosament les mans, «que dimarts passat vam tenir una {tempesta|tempesta} tan forta… vull dir un dels darrers dimarts de la tanda, ja saps.»",
+    "ric": "«Això em fa pensar…», va dir la Reina Blanca, abaixant els ulls i enllaçant i desenllaçant, nerviosa, les mans, «que dimarts passat vam tenir una {tempesta|tempesta} d'aquelles… vull dir un dels darrers dimarts de la tanda, ja saps.»"
    }
   },
   {
@@ -703,9 +703,9 @@
    "to": "humor",
    "en": "\"But they should be five times as cold, by the same rule—\"",
    "ca": {
-    "facil": "«Però també haurien de fer cinc vegades més fred, per la mateixa regla...»",
-    "normal": "«Però també haurien de fer cinc vegades més fred, per la mateixa regla...»",
-    "ric": "«Però també haurien de fer cinc vegades més fred, per la mateixa regla...»"
+    "facil": "«Però també haurien de fer cinc vegades més fred, per la mateixa regla…»",
+    "normal": "«Però també haurien de fer cinc vegades més fred, per la mateixa regla…»",
+    "ric": "«Però també haurien de fer cinc vegades més fred, per la mateixa regla…»"
    }
   },
   {
@@ -736,9 +736,9 @@
    "to": "misteri",
    "en": "\"Humpty Dumpty saw it too,\" the White Queen went on in a low voice, more as if she were talking to herself. \"He came to the door with a corkscrew in his hand—\"",
    "ca": {
-    "facil": "«En Humpty Dumpty també ho va veure», va continuar la Reina Blanca en veu baixa, més com si parlés amb ella mateixa. «Va venir a la porta amb un tirabuixó a la mà...»",
-    "normal": "«En Humpty Dumpty també ho va veure», va continuar la Reina Blanca en veu baixa, més com si parlés amb ella mateixa. «Va venir a la porta amb un tirabuixó a la mà...»",
-    "ric": "«En Humpty Dumpty també ho va veure», va continuar la Reina Blanca en veu baixa, més com si parlés amb ella mateixa. «Va arribar a la porta amb un tirabuixó a la mà...»"
+    "facil": "«En Humpty Dumpty també ho va veure», va continuar la Reina Blanca en veu baixa, més com si parlés amb ella mateixa. «Va venir a la porta amb un tirabuixó a la mà…»",
+    "normal": "«En Humpty Dumpty també ho va veure», va continuar la Reina Blanca en veu baixa, més com si parlés amb ella mateixa. «Va venir a la porta amb un tirabuixó a la mà…»",
+    "ric": "«En Humpty Dumpty també ho va veure», va continuar la Reina Blanca en veu baixa, més com si parlés amb ella mateixa. «Va arribar a la porta amb un tirabuixó a la mà…»"
    }
   },
   {
@@ -791,9 +791,9 @@
    "to": "humor",
    "en": "\"I know what he came for,\" said Alice: \"he wanted to punish the fish, because—\"",
    "ca": {
-    "facil": "«Sé a què va venir», va dir l'Alícia: «volia {castigar|castigar} el peix, perquè...»",
-    "normal": "«Sé a què va venir», va dir l'Alícia: «volia {castigar|castigar} el peix, perquè...»",
-    "ric": "«Sé a què va venir», va dir l'Alícia: «volia {castigar|castigar} el peix, perquè...»"
+    "facil": "«Sé a què va venir», va dir l'Alícia: «volia {castigar|castigar} el peix, perquè…»",
+    "normal": "«Sé a què va venir», va dir l'Alícia: «volia {castigar|castigar} el peix, perquè…»",
+    "ric": "«Sé a què va venir», va dir l'Alícia: «volia {castigar|castigar} el peix, perquè…»"
    }
   },
   {
@@ -802,9 +802,9 @@
    "to": "misteri",
    "en": "Here the White Queen began again. \"It was such a thunderstorm, you can't think!\" (\"She never could, you know,\" said the Red Queen.) \"And part of the roof came off, and ever so much thunder got in—and it went rolling round the room in great lumps—and knocking over the tables and things—till I was so frightened, I couldn't remember my own name!\"",
    "ca": {
-    "facil": "Aquí la Reina Blanca va tornar a començar. «Va ser una {tempesta|tempesta} que no t'ho pots ni imaginar!» («Mai no s'ho podia imaginar, ja ho saps», va dir la Reina Vermella.) «I es va arrencar un tros del sostre, i va entrar una pila de {tro|tro}, i va anar {rodant|rodar} per l'habitació en grans trossos... tombant les taules i les coses... fins que vaig quedar tan {espantada|esporuguit} que no recordava ni el meu nom!»",
-    "normal": "Aquí la Reina Blanca va tornar a començar. «Va ser una {tempesta|tempesta} que no t'ho pots ni imaginar!» («Mai no s'ho podia imaginar, ja ho saps», va dir la Reina Vermella.) «I es va arrencar un tros del sostre, i va entrar moltíssim {tro|tro}, i va anar {rodant|rodar} per l'habitació en grans terrossos... tombant les taules i les coses... fins que vaig quedar tan {esporuguida|esporuguit} que no recordava ni el meu nom!»",
-    "ric": "Aquí la Reina Blanca va reprendre el fil. «Va ser una {tempesta|tempesta} que no te la pots ni imaginar!» («Mai no s'ho podia imaginar, ja ho saps», va dir la Reina Vermella.) «I es va arrencar un tros del sostre, i va entrar una pila de {tro|tro}, que va anar {rodant|rodar} per l'habitació en grans terrossos... tombant les taules i les coses... fins que vaig quedar tan {esporuguida|esporuguit} que no recordava ni el meu nom!»"
+    "facil": "Aquí la Reina Blanca va tornar a començar. «Va ser una {tempesta|tempesta} que no t'ho pots ni imaginar!» («Mai no s'ho podia imaginar, ja ho saps», va dir la Reina Vermella.) «I es va arrencar un tros del sostre, i va entrar una pila de {tro|tro}, i va anar {rodant|rodar} per l'habitació en grans trossos… tombant les taules i les coses… fins que vaig quedar tan {espantada|esporuguit} que no recordava ni el meu nom!»",
+    "normal": "Aquí la Reina Blanca va tornar a començar. «Va ser una {tempesta|tempesta} que no t'ho pots ni imaginar!» («Mai no s'ho podia imaginar, ja ho saps», va dir la Reina Vermella.) «I es va arrencar un tros del sostre, i va entrar moltíssim {tro|tro}, i va anar {rodant|rodar} per l'habitació en grans terrossos… tombant les taules i les coses… fins que vaig quedar tan {esporuguida|esporuguit} que no recordava ni el meu nom!»",
+    "ric": "Aquí la Reina Blanca va reprendre el fil. «Va ser una {tempesta|tempesta} que no te la pots ni imaginar!» («Mai no s'ho podia imaginar, ja ho saps», va dir la Reina Vermella.) «I es va arrencar un tros del sostre, i va entrar una pila de {tro|tro}, que va anar {rodant|rodar} per l'habitació en grans terrossos… tombant les taules i les coses… fins que vaig quedar tan {esporuguida|esporuguit} que no recordava ni el meu nom!»"
    }
   },
   {
@@ -857,9 +857,9 @@
    "to": "humor",
    "en": "\"A little kindness—and putting her hair in papers—would do wonders with her—\"",
    "ca": {
-    "facil": "«Una mica d'afecte, i posar-li els {bigudins|bigudins} als cabells, faria miracles amb ella...»",
-    "normal": "«Una mica d'afecte, i posar-li els {bigudins|bigudins} als cabells, faria miracles amb ella...»",
-    "ric": "«Una mica d'afecte, i posar-li els {bigudins|bigudins} als cabells, faria miracles amb ella...»"
+    "facil": "«Una mica d'afecte, i posar-li els {bigudins|bigudins} als cabells, faria miracles amb ella…»",
+    "normal": "«Una mica d'afecte, i posar-li els {bigudins|bigudins} als cabells, faria miracles amb ella…»",
+    "ric": "«Una mica d'afecte, i posar-li els {bigudins|bigudins} als cabells, faria miracles amb ella…»"
    }
   },
   {
@@ -934,9 +934,9 @@
    "to": "humor",
    "en": "\"What am I to do?\" exclaimed Alice, looking about in great perplexity, as first one round head, and then the other, rolled down from her shoulder, and lay like a heavy lump in her lap. \"I don't think it ever happened before, that any one had to take care of two Queens asleep at once! No, not in all the History of England—it couldn't, you know, because there never was more than one Queen at a time. Do wake up, you heavy things!\" she went on in an impatient tone; but there was no answer but a gentle snoring.",
    "ca": {
-    "facil": "«Què he de fer?», va exclamar l'Alícia, mirant al seu voltant, molt {desconcertada|perplexitat}, mentre un cap rodó i després l'altre li lliscaven de l'espatlla i li queien a la falda com un pes. «Crec que mai no havia passat que algú hagués de cuidar dues reines adormides alhora! No, ni en tota la Història d'Anglaterra... no podia ser, perquè mai no hi va haver més d'una reina alhora. Despertin-se d'una vegada, que pesen molt!», va continuar impacientada; però només va rebre un ronc suau de resposta.",
-    "normal": "«Què he de fer?», va exclamar l'Alícia, mirant al seu voltant amb gran {perplexitat|perplexitat}, mentre un cap rodó i després l'altre li lliscaven de l'espatlla i li queien a la falda com un pes. «Crec que mai no havia passat que algú hagués de cuidar dues reines adormides alhora! No, ni en tota la Història d'Anglaterra... no podia ser, perquè mai no hi va haver més d'una reina alhora. Despertin-se d'una vegada, que pesen molt!», va continuar amb to d'impaciència; però només va rebre un ronc suau de resposta.",
-    "ric": "«Què he de fer?», va exclamar l'Alícia, {posant-se les mans al cap|posar_se_les_mans_al_cap} i mirant al seu voltant amb gran {perplexitat|perplexitat}, mentre un cap rodó i després l'altre li lliscaven de l'espatlla i li queien a la falda com un pes mort. «Crec que mai no havia passat que algú hagués de cuidar dues reines adormides alhora! No, ni en tota la Història d'Anglaterra... no podia ser, perquè mai no hi va haver més d'una reina alhora. Despertin-se d'una vegada, que pesen molt!», va continuar, impacient; però només va rebre un ronc suau de resposta."
+    "facil": "«Què he de fer?», va exclamar l'Alícia, mirant al seu voltant, molt {desconcertada|perplexitat}, mentre un cap rodó i després l'altre li lliscaven de l'espatlla i li queien a la falda com un pes. «Crec que mai no havia passat que algú hagués de cuidar dues reines adormides alhora! No, ni en tota la Història d'Anglaterra… no podia ser, perquè mai no hi va haver més d'una reina alhora. Despertin-se d'una vegada, que pesen molt!», va continuar impacientada; però només va rebre un ronc suau de resposta.",
+    "normal": "«Què he de fer?», va exclamar l'Alícia, mirant al seu voltant amb gran {perplexitat|perplexitat}, mentre un cap rodó i després l'altre li lliscaven de l'espatlla i li queien a la falda com un pes. «Crec que mai no havia passat que algú hagués de cuidar dues reines adormides alhora! No, ni en tota la Història d'Anglaterra… no podia ser, perquè mai no hi va haver més d'una reina alhora. Despertin-se d'una vegada, que pesen molt!», va continuar amb to d'impaciència; però només va rebre un ronc suau de resposta.",
+    "ric": "«Què he de fer?», va exclamar l'Alícia, {posant-se les mans al cap|posar_se_les_mans_al_cap} i mirant al seu voltant amb gran {perplexitat|perplexitat}, mentre un cap rodó i després l'altre li lliscaven de l'espatlla i li queien a la falda com un pes mort. «Crec que mai no havia passat que algú hagués de cuidar dues reines adormides alhora! No, ni en tota la Història d'Anglaterra… no podia ser, perquè mai no hi va haver més d'una reina alhora. Despertin-se d'una vegada, que pesen molt!», va continuar, impacient; però només va rebre un ronc suau de resposta."
    }
   },
   {

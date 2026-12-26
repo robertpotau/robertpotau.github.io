@@ -65,9 +65,9 @@
    "to": "tensio",
    "en": "\"Softly! What dost thou know of softness, old Iron-feet?\" Bagheera grunted. \"His face is all bruised today by thy--softness. Ugh.\"",
    "ca": {
-    "facil": "«Suaument! Què en saps tu, de ser suau, vell {Peus de Ferro|peus_de_ferro}?», va grunyir en Bagheera. «Avui té la cara plena de blaus per culpa de la teva... suavitat. Uf.»",
-    "normal": "«Suaument! Què en saps tu, de suavitat, vell {Peus de Ferro|peus_de_ferro}?», va grunyir en Bagheera. «Avui té la cara tota {macada|macar} per culpa de la teva... suavitat. Uf.»",
-    "ric": "«Suaument! Què en saps tu, de suavitat, vell {Peus de Ferro|peus_de_ferro}?», va rondinar en Bagheera. «Avui té la cara tota {macada|macar} per culpa de la teva... delicadesa. Uf.»"
+    "facil": "«Suaument! Què en saps tu, de ser suau, vell {Peus de Ferro|peus_de_ferro}?», va grunyir en Bagheera. «Avui té la cara plena de blaus per culpa de la teva… suavitat. Uf.»",
+    "normal": "«Suaument! Què en saps tu, de suavitat, vell {Peus de Ferro|peus_de_ferro}?», va grunyir en Bagheera. «Avui té la cara tota {macada|macar} per culpa de la teva… suavitat. Uf.»",
+    "ric": "«Suaument! Què en saps tu, de suavitat, vell {Peus de Ferro|peus_de_ferro}?», va rondinar en Bagheera. «Avui té la cara tota {macada|macar} per culpa de la teva… delicadesa. Uf.»"
    }
   },
   {
@@ -99,8 +99,8 @@
    "en": "\"I will call Mowgli and he shall say them--if he will. Come, Little Brother!\"",
    "ca": {
     "facil": "«Cridaré en Mowgli i ell les dirà, si vol. Vine, Germanet!»",
-    "normal": "«Cridaré en Mowgli i ell les dirà... si vol. Vine, Germanet!»",
-    "ric": "«Cridaré en Mowgli, i ell les dirà... si li abelleix. Vine, Germanet!»"
+    "normal": "«Cridaré en Mowgli i ell les dirà… si vol. Vine, Germanet!»",
+    "ric": "«Cridaré en Mowgli, i ell les dirà… si li abelleix. Vine, Germanet!»"
    }
   },
   {
@@ -142,9 +142,9 @@
    "to": "calm",
    "en": "\"A little thou knowest, but not much. See, O Bagheera, they never thank their teacher. Not one small wolfling has ever come back to thank old Baloo for his teachings. Say the word for the Hunting-People, then--great scholar.\"",
    "ca": {
-    "facil": "«Una mica en saps, però no gaire. Mira, Bagheera: mai no donen les gràcies al seu mestre. Cap llobató no ha tornat mai a donar les gràcies al vell Baloo per ensenyar-li. Digues, doncs, la paraula per als caçadors... gran savi.»",
-    "normal": "«Una mica en saps, però no gaire. Mira, oh Bagheera: mai no agraeixen res al mestre. Cap llobató no ha tornat mai a donar les gràcies al vell Baloo per les seves lliçons. Digues, doncs, la paraula per al Poble Caçador... gran savi.»",
-    "ric": "«Una mica en saps, però no gaire. Mira, oh Bagheera: els deixebles mai no agraeixen res al mestre. Ni un sol llobató no ha tornat mai a donar les gràcies al vell Baloo per les seves ensenyances. Digues, doncs, la paraula per al Poble Caçador... oh, gran erudit.»"
+    "facil": "«Una mica en saps, però no gaire. Mira, Bagheera: mai no donen les gràcies al seu mestre. Cap llobató no ha tornat mai a donar les gràcies al vell Baloo per ensenyar-li. Digues, doncs, la paraula per als caçadors… gran savi.»",
+    "normal": "«Una mica en saps, però no gaire. Mira, oh Bagheera: mai no agraeixen res al mestre. Cap llobató no ha tornat mai a donar les gràcies al vell Baloo per les seves lliçons. Digues, doncs, la paraula per al Poble Caçador… gran savi.»",
+    "ric": "«Una mica en saps, però no gaire. Mira, oh Bagheera: els deixebles mai no agraeixen res al mestre. Ni un sol llobató no ha tornat mai a donar les gràcies al vell Baloo per les seves ensenyances. Digues, doncs, la paraula per al Poble Caçador… oh, gran erudit.»"
    }
   },
   {
@@ -287,7 +287,7 @@
    "ca": {
     "facil": "«Mowgli», va dir en Baloo, «has estat parlant amb els {Bandar-log|bandar_log}, el Poble dels Micos.»",
     "normal": "«Mowgli», va dir en Baloo, «has estat parlant amb els {Bandar-log|bandar_log}, el Poble dels Micos.»",
-    "ric": "«Mowgli», va dir en Baloo, «has estat xerrant amb els {Bandar-log|bandar_log}... el Poble dels Micos.»"
+    "ric": "«Mowgli», va dir en Baloo, «has estat xerrant amb els {Bandar-log|bandar_log}… el Poble dels Micos.»"
    }
   },
   {
@@ -340,9 +340,9 @@
    "to": "trist",
    "en": "\"And then, and then, they gave me nuts and pleasant things to eat, and they--they carried me in their arms up to the top of the trees and said I was their blood brother except that I had no tail, and should be their leader some day.\"",
    "ca": {
-    "facil": "«I després, i després, em van donar nous i coses bones per menjar, i... i em van portar en braços fins dalt de tot dels arbres. Van dir que era el seu germà de sang, només que no tenia cua, i que algun dia seria el seu cabdill.»",
-    "normal": "«I després, i després, em van donar nous i coses bones per menjar, i... i em van portar als braços fins al capdamunt dels arbres i van dir que era el seu germà de sang, només que no tenia cua, i que algun dia seria el seu cabdill.»",
-    "ric": "«I després, i després, em van obsequiar amb nous i altres llepolies, i... i em van pujar en braços fins al cim dels arbres, i van dir que era el seu germà de sang llevat de la cua, i que algun dia seria el seu cabdill.»"
+    "facil": "«I després, i després, em van donar nous i coses bones per menjar, i… i em van portar en braços fins dalt de tot dels arbres. Van dir que era el seu germà de sang, només que no tenia cua, i que algun dia seria el seu cabdill.»",
+    "normal": "«I després, i després, em van donar nous i coses bones per menjar, i… i em van portar als braços fins al capdamunt dels arbres i van dir que era el seu germà de sang, només que no tenia cua, i que algun dia seria el seu cabdill.»",
+    "ric": "«I després, i després, em van obsequiar amb nous i altres llepolies, i… i em van pujar en braços fins al cim dels arbres, i van dir que era el seu germà de sang llevat de la cua, i que algun dia seria el seu cabdill.»"
    }
   },
   {
@@ -440,8 +440,8 @@
    "en": "\"I--I? How was I to guess he would play with such dirt. The Monkey People! Faugh!\"",
    "ca": {
     "facil": "«Jo? Com podia saber jo que jugaria amb tanta porqueria? El Poble dels Micos! Puf!»",
-    "normal": "«Jo... jo? Com podia endevinar jo que jugaria amb tanta porqueria? El Poble dels Micos! Puf!»",
-    "ric": "«Jo... jo? Com havia d'imaginar que s'ajuntaria amb tanta immundícia? El Poble dels Micos! Quin fàstic!»"
+    "normal": "«Jo… jo? Com podia endevinar jo que jugaria amb tanta porqueria? El Poble dels Micos! Puf!»",
+    "ric": "«Jo… jo? Com havia d'imaginar que s'ajuntaria amb tanta immundícia? El Poble dels Micos! Quin fàstic!»"
    }
   },
   {
@@ -899,7 +899,7 @@
   },
   "crida_dels_forasters": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Crida dels Forasters",
    "en": "Strangers' Hunting Call",
@@ -912,7 +912,7 @@
   },
   "som_de_la_mateixa_sang": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Som de la mateixa sang, tu i jo",
    "en": "We be of one blood, ye and I",
@@ -925,7 +925,7 @@
   },
   "paraules_mestres": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Paraules Mestres de la Jungla",
    "en": "Master Words",
@@ -938,7 +938,7 @@
   },
   "peus_de_ferro": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Peus de Ferro",
    "en": "Iron-feet",
@@ -951,7 +951,7 @@
   },
   "refrany_dels_bandar_log": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "refrany dels Bandar-log",
    "en": "What the Bandar-log think now the jungle will think later",
@@ -964,7 +964,7 @@
   },
   "bandar_log": {
    "tipus": "paraula_autor",
-   "categoria": "paraula inventada",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Bandar-log",
    "en": "Bandar-log",
@@ -977,7 +977,7 @@
   },
   "vers_de_la_caca": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Vers de la Caça",
    "en": "Hunting Verse",

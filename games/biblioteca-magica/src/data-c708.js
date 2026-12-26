@@ -208,9 +208,9 @@
    "to": "alegre",
    "en": "\"And right you was,\" he cried. \"Now you--what do you call yourself, mate?\"",
    "ca": {
-    "facil": "«I tens tota la raó», va cridar. «Ara tu... com et dius, company?»",
-    "normal": "«I tens tota la raó», va exclamar. «Ara tu... com et dius, company?»",
-    "ric": "«I tant que tens raó!», va exclamar. «Ara tu... com et fas dir, company?»"
+    "facil": "«I tens tota la raó», va cridar. «Ara tu… com et dius, company?»",
+    "normal": "«I tens tota la raó», va exclamar. «Ara tu… com et dius, company?»",
+    "ric": "«I tant que tens raó!», va exclamar. «Ara tu… com et fas dir, company?»"
    }
   },
   {
@@ -318,9 +318,9 @@
    "to": "tensio",
    "en": "\"Not a man--with one--leg?\" he gasped.",
    "ca": {
-    "facil": "«Cap home... amb una... sola cama?», va dir, ofegant-se.",
-    "normal": "«Cap home... amb una... sola cama?», va dir, ofegant-se.",
-    "ric": "«Cap home... amb una... sola cama?», va dir, ofegant-se."
+    "facil": "«Cap home… amb una… sola cama?», va dir, ofegant-se.",
+    "normal": "«Cap home… amb una… sola cama?», va dir, ofegant-se.",
+    "ric": "«Cap home… amb una… sola cama?», va dir, ofegant-se."
    }
   },
   {

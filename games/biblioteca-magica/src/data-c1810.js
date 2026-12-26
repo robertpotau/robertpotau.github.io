@@ -286,7 +286,7 @@
    "en": "The streets were straight and narrow, but not empty and gloomy, as they were in the cities with which he was familiar. There were people everywhere. Old women sat by their open doors and spun without a spinning-wheel--only with the help of a shuttle. The merchants' shops were like market-stalls--opening on the street. All the hand-workers did their work out of doors. In one place they were boiling crude oil; in another tanning hides; in a third there was a long rope-walk.",
    "ca": {
     "facil": "Els carrers eren rectes i estrets, però plens de vida. Les velles seien a la porta i filaven amb un {fus|fus}. Les botigues dels {mercaders|mercader} eren com parades obertes al carrer. Tots els artesans treballaven a fora. En un lloc bullien oli cru, en un altre adobaven pells, i en un altre hi havia una llarga {corderia|corderia}.",
-    "normal": "Els carrers eren rectes i estrets, però no buits ni ombrívols com els de les ciutats que ell coneixia. Hi havia gent pertot arreu. Les velles seien a la porta oberta i filaven sense roda, només amb un {fus|fus}. Les botigues dels {mercaders|mercader} eren com parades de mercat, obertes al carrer. Tots els artesans treballaven a l'aire lliure. En un lloc bullien oli cru; en un altre, {adobaven pells|adobar}; en un tercer hi havia una llarga {corderia|corderia}.",
+    "normal": "Els carrers eren rectes i estrets, però no buits ni ombrívols com els de les ciutats que ell coneixia. Hi havia gent per tot arreu. Les velles seien a la porta oberta i filaven sense roda, només amb un {fus|fus}. Les botigues dels {mercaders|mercader} eren com parades de mercat, obertes al carrer. Tots els artesans treballaven a l'aire lliure. En un lloc bullien oli cru; en un altre, {adobaven pells|adobar}; en un tercer hi havia una llarga {corderia|corderia}.",
     "ric": "Els carrers eren drets i estrets, però no pas buits i llòbrecs com els de les ciutats que ell coneixia: hi bullia gent a cada racó. Les velles filaven assegudes a la porta, sense roda, amb un simple {fus|fus}. Les botigues dels {mercaders|mercader} eren com parades de fira obertes al carrer, i els menestrals feinejaven a cel obert. Aquí feien bullir oli cru; allà {adobaven pells|adobar}; més enllà s'allargava una {corderia|corderia} interminable."
    }
   },
@@ -408,7 +408,7 @@
    "ca": {
     "facil": "En Nils només va poder riure. El venedor havia d'entendre que un noiet pobre no podia comprar allò. En Nils va ensenyar les dues mans buides perquè el deixés en pau.",
     "normal": "El noi no va poder fer res més que riure. El venedor havia d'entendre per força que una criatura tan pobra com ell no podia comprar coses així. Es va quedar quiet i va allargar les dues mans buides, perquè veiés que no tenia res i el deixés marxar en pau.",
-    "ric": "El noi no va poder sinó esclafir a riure. Aquell home havia de comprendre que un pobre marrec com ell no estava pas per a aquells luxes. Es va aturar i li va ensenyar les dues mans buides, perquè veiés que no tenia ni una engruna i el deixés anar en pau."
+    "ric": "El noi no es va poder estar d'esclafir a riure. Aquell home havia de comprendre que un pobre marrec com ell no estava pas per a aquells luxes. Es va aturar i li va ensenyar les dues mans buides, perquè veiés que no tenia ni una engruna i el deixés anar en pau."
    }
   },
   {
@@ -754,7 +754,7 @@
   },
   "vigilia": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "vigília",
    "en": "eve",
@@ -767,7 +767,7 @@
   },
   "disc_lluna": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "disc",
    "en": "disc",
@@ -780,7 +780,7 @@
   },
   "esvelt": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "esvelt",
    "en": "slender",
@@ -793,7 +793,7 @@
   },
   "desolat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "desert",
    "en": "desolate",
@@ -806,7 +806,7 @@
   },
   "duna": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "duna",
    "en": "sand-hill",
@@ -819,7 +819,7 @@
   },
   "borro": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "borró",
    "en": "lyme-grass",
@@ -832,7 +832,7 @@
   },
   "verdet": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "verdet",
    "en": "verdigris",
@@ -845,7 +845,7 @@
   },
   "moneda_coure": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "moneda de coure",
    "en": "copper coin",
@@ -858,7 +858,7 @@
   },
   "merlet": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "merlet",
    "en": "battlements",
@@ -871,7 +871,7 @@
   },
   "fantasmagoria": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "fantasmagoria",
    "en": "spectre-play",
@@ -884,7 +884,7 @@
   },
   "sentinella": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "sentinella",
    "en": "sentinels",
@@ -897,7 +897,7 @@
   },
   "brocat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "brocat",
    "en": "brocaded",
@@ -910,7 +910,7 @@
   },
   "llosa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "llosa",
    "en": "stone block",
@@ -923,7 +923,7 @@
   },
   "seti": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "setí",
    "en": "satin",
@@ -936,7 +936,7 @@
   },
   "fronto": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "frontó",
    "en": "gable",
@@ -949,7 +949,7 @@
   },
   "fornicula": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "fornícula",
    "en": "niche",
@@ -962,7 +962,7 @@
   },
   "casulla": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "casulla",
    "en": "vestments",
@@ -975,7 +975,7 @@
   },
   "trafec": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "tràfec",
    "en": "bustle",
@@ -988,7 +988,7 @@
   },
   "fus": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "fus",
    "en": "shuttle",
@@ -1001,7 +1001,7 @@
   },
   "mercader": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "mercader",
    "en": "merchant",
@@ -1027,7 +1027,7 @@
   },
   "corderia": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "corderia",
    "en": "rope-walk",
@@ -1040,7 +1040,7 @@
   },
   "armer": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "armer",
    "en": "armourer",
@@ -1053,7 +1053,7 @@
   },
   "cuirassa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "cuirassa",
    "en": "breast-plate",
@@ -1066,7 +1066,7 @@
   },
   "vellut": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "vellut",
    "en": "velvet",
@@ -1079,7 +1079,7 @@
   },
   "taulell": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "taulell",
    "en": "counter",
@@ -1092,7 +1092,7 @@
   },
   "domas": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "domàs",
    "en": "satin damask",
@@ -1105,7 +1105,7 @@
   },
   "tapis": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "tapís",
    "en": "tapestry",
@@ -1118,7 +1118,7 @@
   },
   "armilla": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "armilla",
    "en": "vest",
@@ -1131,7 +1131,7 @@
   },
   "allucinacio": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "al·lucinació",
    "en": "hallucination",
@@ -1144,7 +1144,7 @@
   },
   "arrogancia": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "arrogància",
    "en": "arrogance",
@@ -1157,7 +1157,7 @@
   },
   "desconsolat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "desconsolat",
    "en": "disconsolate",

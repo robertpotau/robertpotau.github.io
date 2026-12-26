@@ -780,9 +780,9 @@
    "to": "alegre",
    "en": "The sound came from the chest of drawers, and Peter made a merry face. No one could ever look quite so merry as Peter, and the loveliest of gurgles was his laugh. He had his first laugh still.",
    "ca": {
-    "facil": "El so venia de la calaixera, i en Peter va fer una cara d'alegria. Ningú no ha tingut mai una cara tan alegre com en Peter, i el seu riure era el {gorgoteig|gorgoteig} més bonic del món. Encara tenia el seu primer riure.",
-    "normal": "El so venia de la calaixera, i en Peter va fer una cara alegre. Ningú no tenia mai una cara tan alegre com en Peter, i el seu riure era el més bonic dels {gorgoteigs|gorgoteig}. Encara tenia el seu primer riure.",
-    "ric": "El so venia de la calaixera, i en Peter va fer una cara de ganes de riure. Ningú no tenia una cara tan contenta com en Peter, i el seu riure era el més deliciós dels {gorgoteigs|gorgoteig}. Encara conservava el seu primer riure."
+    "facil": "El so venia de la calaixera, i en Peter va fer una cara d'alegria. Ningú no ha tingut mai una cara tan alegre com en Peter, i el seu riure era el {borbolleig|gorgoteig} més bonic del món. Encara tenia el seu primer riure.",
+    "normal": "El so venia de la calaixera, i en Peter va fer una cara alegre. Ningú no tenia mai una cara tan alegre com en Peter, i el seu riure era el més bonic dels {borbolleigs|gorgoteig}. Encara tenia el seu primer riure.",
+    "ric": "El so venia de la calaixera, i en Peter va fer una cara de ganes de riure. Ningú no tenia una cara tan contenta com en Peter, i el seu riure era el més deliciós dels {borbolleigs|gorgoteig}. Encara conservava el seu primer riure."
    }
   },
   {
@@ -1200,11 +1200,11 @@
    "tipus": "vocabulari",
    "categoria": "nom",
    "dificultat": 3,
-   "lema": "gorgoteig",
+   "lema": "borbolleig",
    "en": "gurgles",
    "definicio": "so d'aigua que rodola, o de riure petit i alegre",
    "sinonim": "—",
-   "exemple": "El gorgoteig de la font acompanyava el vespre.",
+   "exemple": "El borbolleig de la font acompanyava el vespre.",
    "carta": {
     "motiu": "gota"
    }

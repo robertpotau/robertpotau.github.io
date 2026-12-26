@@ -565,7 +565,7 @@
   },
   "ambicio": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "ambició",
    "en": "ambition",
@@ -591,7 +591,7 @@
   },
   "casaca": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "casaca",
    "en": "coat",
@@ -604,7 +604,7 @@
   },
   "vestidor": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "vestidor",
    "en": "dressing-room",
@@ -617,7 +617,7 @@
   },
   "estafador": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "estafador",
    "en": "swindler",
@@ -630,7 +630,7 @@
   },
   "teler": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "teler",
    "en": "loom",
@@ -643,7 +643,7 @@
   },
   "brocat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "brocat",
    "en": "gold-cloth",
@@ -656,7 +656,7 @@
   },
   "inquiet": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "inquiet",
    "en": "uneasy",
@@ -669,7 +669,7 @@
   },
   "cortesa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "cortesà",
    "en": "courtier",
@@ -695,7 +695,7 @@
   },
   "teranyina": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "teranyina",
    "en": "cobweb",
@@ -721,7 +721,7 @@
   },
   "cerimonies": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "cerimònia",
    "en": "ceremonies",
@@ -734,7 +734,7 @@
   },
   "dosser": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "dosser",
    "en": "canopy",
@@ -747,7 +747,7 @@
   },
   "cua_mantell": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "cua (de la capa)",
    "en": "train",
@@ -773,7 +773,7 @@
   },
   "matalas": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "matalàs",
    "en": "mattresses",
@@ -786,7 +786,7 @@
   },
   "edredo": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "edredó",
    "en": "eider-down beds",
@@ -799,7 +799,7 @@
   },
   "blau": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "blau (morat)",
    "en": "black and blue",
@@ -812,7 +812,7 @@
   },
   "sensible": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "sensible",
    "en": "sensitive",
@@ -825,7 +825,7 @@
   },
   "enganyifa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "enganyifa",
    "en": "swindle",
@@ -838,7 +838,7 @@
   },
   "pompa": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "pompa",
    "en": "procession",

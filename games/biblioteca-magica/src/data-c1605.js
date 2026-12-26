@@ -76,9 +76,9 @@
    "to": "tensio",
    "en": "— Finiscila di piangere! I tuoi lamenti mi hanno messo un'uggiolina qui in fondo allo stomaco.... sento uno spasimo, che quasi quasi.... etcì, etcì! — e fece altri due starnuti.",
    "ca": {
-    "facil": "«Deixa de plorar! Els teus laments m'han posat un nus aquí, a l'estómac. Em fa tant de mal que per poc... atxís, atxís!», i va fer dos esternuts més.",
-    "normal": "«Deixa de plorar! Els teus laments m'han deixat un {neguit|neguit} aquí al fons de l'estómac... Sento una punxada que quasi quasi... atxís, atxís!», i va fer dos esternuts més.",
-    "ric": "«Deixa de plorar! Els teus laments m'han deixat un {neguit|neguit} aquí al fons de l'estómac... Noto una fiblada que per poc... atxís, atxís!», i va deixar anar dos esternuts més."
+    "facil": "«Deixa de plorar! Els teus laments m'han posat un nus aquí, a l'estómac. Em fa tant de mal que per poc… atxís, atxís!», i va fer dos esternuts més.",
+    "normal": "«Deixa de plorar! Els teus laments m'han deixat un {neguit|neguit} aquí al fons de l'estómac… Sento una punxada que quasi quasi… atxís, atxís!», i va fer dos esternuts més.",
+    "ric": "«Deixa de plorar! Els teus laments m'han deixat un {neguit|neguit} aquí al fons de l'estómac… Noto una fiblada que per poc… atxís, atxís!», i va deixar anar dos esternuts més."
    }
   },
   {
@@ -120,9 +120,9 @@
    "to": "pensatiu",
    "en": "— Chi lo sa che dispiacere sarebbe per il tuo vecchio padre, se ora ti facessi gettare fra quei carboni ardenti. Povero vecchio! lo compatisco.... etcì, etcì, etcì, — e fece altri tre starnuti.",
    "ca": {
-    "facil": "«Qui sap quina pena tindria el teu pobre pare si ara et fes tirar al foc! Pobre vell! Me'n fa llàstima... atxís, atxís, atxís!», i va fer tres esternuts més.",
-    "normal": "«Qui sap quin disgust seria per al teu vell pare si ara et fes tirar entre aquelles brases roents. Pobre vell! El {compadeixo|compadir}... atxís, atxís, atxís!», i va fer tres esternuts més.",
-    "ric": "«Qui sap quin disgust seria per al teu vell pare si ara et fes llançar entre aquelles brases roents. Pobre vell! El {compadeixo|compadir}... atxís, atxís, atxís!», i va deixar anar tres esternuts més."
+    "facil": "«Qui sap quina pena tindria el teu pobre pare si ara et fes tirar al foc! Pobre vell! Me'n fa llàstima… atxís, atxís, atxís!», i va fer tres esternuts més.",
+    "normal": "«Qui sap quin disgust seria per al teu vell pare si ara et fes tirar entre aquelles brases roents. Pobre vell! El {compadeixo|compadir}… atxís, atxís, atxís!», i va fer tres esternuts més.",
+    "ric": "«Qui sap quin disgust seria per al teu vell pare si ara et fes llançar entre aquelles brases roents. Pobre vell! El {compadeixo|compadir}… atxís, atxís, atxís!», i va deixar anar tres esternuts més."
    }
   },
   {
@@ -208,9 +208,9 @@
    "to": "trist",
    "en": "— Pietà, signor Mangiafoco!...",
    "ca": {
-    "facil": "«Pietat, senyor Menjafoc!...»",
-    "normal": "«Pietat, senyor Menjafoc!...»",
-    "ric": "«Pietat, senyor Menjafoc!...»"
+    "facil": "«Pietat, senyor Menjafoc!…»",
+    "normal": "«Pietat, senyor Menjafoc!…»",
+    "ric": "«Pietat, senyor Menjafoc!…»"
    }
   },
   {
@@ -230,9 +230,9 @@
    "to": "trist",
    "en": "— Pietà, signor Cavaliere!...",
    "ca": {
-    "facil": "«Pietat, senyor Cavaller!...»",
-    "normal": "«Pietat, senyor Cavaller!...»",
-    "ric": "«Pietat, senyor Cavaller!...»"
+    "facil": "«Pietat, senyor Cavaller!…»",
+    "normal": "«Pietat, senyor Cavaller!…»",
+    "ric": "«Pietat, senyor Cavaller!…»"
    }
   },
   {
@@ -274,9 +274,9 @@
    "to": "trist",
    "en": "— Pietà, Eccellenza!... —",
    "ca": {
-    "facil": "«Pietat, Excel·lència!...»",
-    "normal": "«Pietat, Excel·lència!...»",
-    "ric": "«Pietat, Excel·lència!...»"
+    "facil": "«Pietat, Excel·lència!…»",
+    "normal": "«Pietat, Excel·lència!…»",
+    "ric": "«Pietat, Excel·lència!…»"
    }
   },
   {
@@ -307,9 +307,9 @@
    "to": "trist",
    "en": "— Vi domando grazia per il povero Arlecchino!...",
    "ca": {
-    "facil": "«Li demano gràcia per al pobre Arlequí!...»",
-    "normal": "«Li demano gràcia per al pobre Arlequí!...»",
-    "ric": "«Li demano gràcia per al pobre Arlequí!...»"
+    "facil": "«Li demano gràcia per al pobre Arlequí!…»",
+    "normal": "«Li demano gràcia per al pobre Arlequí!…»",
+    "ric": "«Li demano gràcia per al pobre Arlequí!…»"
    }
   },
   {
@@ -406,9 +406,9 @@
    "to": "calm",
    "en": "— Pazienza! per questa sera mi rassegnerò a mangiare il montone mezzo crudo: ma un'altra volta, guai a chi toccherà!... —",
    "ca": {
-    "facil": "«Paciència! Aquesta nit menjaré el moltó mig cru. Però una altra vegada, ai de qui el toqui!...»",
-    "normal": "«Paciència! Aquesta nit em {resignaré|resignar_se} a menjar el moltó mig cru, però una altra vegada, ai de qui el toqui!...»",
-    "ric": "«Paciència! Aquesta nit em {resignaré|resignar_se} a menjar el moltó mig cru; però una altra vegada, ai de qui s'hi atreveixi!...»"
+    "facil": "«Paciència! Aquesta nit menjaré el moltó mig cru. Però una altra vegada, ai de qui el toqui!…»",
+    "normal": "«Paciència! Aquesta nit em {resignaré|resignar_se} a menjar el moltó mig cru, però una altra vegada, ai de qui el toqui!…»",
+    "ric": "«Paciència! Aquesta nit em {resignaré|resignar_se} a menjar el moltó mig cru; però una altra vegada, ai de qui s'hi atreveixi!…»"
    }
   },
   {
@@ -934,9 +934,9 @@
    "to": "pensatiu",
    "en": "— No, non ci voglio venire. Oramai sono vicino a casa, e voglio andarmene a casa, dove c'è il mio babbo che m'aspetta. Chi lo sa, povero vecchio, quanto ha sospirato ieri, a non vedermi tornare. Purtroppo io sono stato un figliuolo cattivo, e il Grillo-parlante aveva ragione quando diceva: «I ragazzi disobbedienti non possono aver bene in questo mondo.» Ed io l'ho provato a mie spese, perchè mi sono capitate molte disgrazie, e anche ieri sera in casa di Mangiafoco ho corso pericolo.... Brrr! mi viene i bordoni soltanto a pensarci!",
    "ca": {
-    "facil": "«No, no hi vull anar. Ja soc a prop de casa i vull tornar-hi, on m'espera el meu pare. Qui sap, pobre vell, quant va sospirar ahir en veure que no tornava! He estat un fill dolent, i el Grill Parlador tenia raó quan deia: “Els nois que no obeeixen no poden ser feliços en aquest món.” Ho he après a la meva pell, perquè m'han passat moltes desgràcies. Fins i tot ahir al vespre, a casa d'en Menjafoc, vaig córrer perill... Brr! {Se'm posa la pell de gallina|pell_de_gallina} només de pensar-hi!»",
-    "normal": "«No, no hi vull anar. Ja soc a prop de casa i vull tornar-hi, on hi ha el meu pare que m'espera. Qui sap, pobre vell, quant va sospirar ahir en veure que no tornava. Malauradament he estat un fill dolent, i el Grill Parlador tenia raó quan deia: “Els nois desobedients no poden tenir res de bo en aquest món.” Ho he après a la meva pròpia pell, perquè m'han passat moltes desgràcies, i fins i tot ahir al vespre, a casa d'en Menjafoc, vaig córrer perill... Brr! {Se'm posa la pell de gallina|pell_de_gallina} només de pensar-hi!»",
-    "ric": "«No, no hi vull anar. Ja soc a tocar de casa i vull tornar-hi, on hi ha el meu pare, que m'espera. Qui sap, pobre vell, quant va sospirar ahir en veure que no tornava. Ai, he estat un fill dolent, i el Grill Parlador tenia raó quan deia: “Els nois desobedients no poden tenir res de bo en aquest món.” Ho he après a la meva pròpia pell: m'han caigut moltes desgràcies, fins i tot ahir al vespre, a casa d'en Menjafoc, vaig passar perill... Brr! {Se'm posa la pell de gallina|pell_de_gallina} només de pensar-hi!»"
+    "facil": "«No, no hi vull anar. Ja soc a prop de casa i vull tornar-hi, on m'espera el meu pare. Qui sap, pobre vell, quant va sospirar ahir en veure que no tornava! He estat un fill dolent, i el Grill Parlador tenia raó quan deia: “Els nois que no obeeixen no poden ser feliços en aquest món.” Ho he après a la meva pell, perquè m'han passat moltes desgràcies. Fins i tot ahir al vespre, a casa d'en Menjafoc, vaig córrer perill… Brr! {Se'm posa la pell de gallina|pell_de_gallina} només de pensar-hi!»",
+    "normal": "«No, no hi vull anar. Ja soc a prop de casa i vull tornar-hi, on hi ha el meu pare que m'espera. Qui sap, pobre vell, quant va sospirar ahir en veure que no tornava. Malauradament he estat un fill dolent, i el Grill Parlador tenia raó quan deia: “Els nois desobedients no poden tenir res de bo en aquest món.” Ho he après a la meva pròpia pell, perquè m'han passat moltes desgràcies, i fins i tot ahir al vespre, a casa d'en Menjafoc, vaig córrer perill… Brr! {Se'm posa la pell de gallina|pell_de_gallina} només de pensar-hi!»",
+    "ric": "«No, no hi vull anar. Ja soc a tocar de casa i vull tornar-hi, on hi ha el meu pare, que m'espera. Qui sap, pobre vell, quant va sospirar ahir en veure que no tornava. Ai, he estat un fill dolent, i el Grill Parlador tenia raó quan deia: “Els nois desobedients no poden tenir res de bo en aquest món.” Ho he après a la meva pròpia pell: m'han caigut moltes desgràcies, fins i tot ahir al vespre, a casa d'en Menjafoc, vaig passar perill… Brr! {Se'm posa la pell de gallina|pell_de_gallina} només de pensar-hi!»"
    }
   },
   {

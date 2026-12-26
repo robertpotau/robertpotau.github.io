@@ -527,9 +527,9 @@
    "to": "calm",
    "en": "Die Brigitte ging hinaus. Eben schlug der Alm-Öhi mit großer Gewalt neue Kloben in die Mauer; Brigitte trat an ihn heran und sagte: \"Ich wünsche Euch guten Abend, Öhi, und die Mutter auch, und wir haben Euch zu danken, dass Ihr uns einen solchen Dienst tut, und die Mutter möchte Euch noch gern eigens danken drinnen; sicher, es hätte uns das nicht gerad einer getan, wir wollen Euch auch dran denken, denn sicher--\"",
    "ca": {
-    "facil": "La Brigitte va sortir. L'Oncle de l'Alm estava clavant amb força uns {ganxos|grapa} nous a la paret. La Brigitte s'hi va acostar i va dir: «Bon vespre, Oncle, i la mare també us el desitja. Us hem de donar les gràcies per aquest favor. La mare us vol donar les gràcies a dins. Segur que no ho hauria fet qualsevol, i no ho oblidarem, segur que...»",
-    "normal": "La Brigitte va sortir. L'Oncle de l'Alm estava clavant amb gran força unes {grapes|grapa} noves a la paret. La Brigitte se li va acostar i va dir: «Us desitjo bon vespre, Oncle, i la mare també, i us hem d'agrair que ens feu aquest servei, i la mare us voldria donar les gràcies ella mateixa a dins. Segur que no ens ho hauria fet ningú així com així, i no ho oblidarem, perquè és clar que...»",
-    "ric": "La Brigitte va sortir. L'Oncle de l'Alm clavava amb un vigor enorme unes {grapes|grapa} noves a la paret. La Brigitte se li va acostar i va dir: «Us desitjo bon vespre, Oncle, i la mare també, i us hem d'agrair que ens feu aquest servei, i la mare us voldria donar les gràcies ella mateixa a dins. Segur que no ens ho hauria fet ningú així com així, i no ho oblidarem pas, perquè és clar que...»"
+    "facil": "La Brigitte va sortir. L'Oncle de l'Alm estava clavant amb força uns {ganxos|grapa} nous a la paret. La Brigitte s'hi va acostar i va dir: «Bon vespre, Oncle, i la mare també us el desitja. Us hem de donar les gràcies per aquest favor. La mare us vol donar les gràcies a dins. Segur que no ho hauria fet qualsevol, i no ho oblidarem, segur que…»",
+    "normal": "La Brigitte va sortir. L'Oncle de l'Alm estava clavant amb gran força unes {grapes|grapa} noves a la paret. La Brigitte se li va acostar i va dir: «Us desitjo bon vespre, Oncle, i la mare també, i us hem d'agrair que ens feu aquest servei, i la mare us voldria donar les gràcies ella mateixa a dins. Segur que no ens ho hauria fet ningú així com així, i no ho oblidarem, perquè és clar que…»",
+    "ric": "La Brigitte va sortir. L'Oncle de l'Alm clavava amb un vigor enorme unes {grapes|grapa} noves a la paret. La Brigitte se li va acostar i va dir: «Us desitjo bon vespre, Oncle, i la mare també, i us hem d'agrair que ens feu aquest servei, i la mare us voldria donar les gràcies ella mateixa a dins. Segur que no ens ho hauria fet ningú així com així, i no ho oblidarem pas, perquè és clar que…»"
    }
   },
   {
@@ -674,7 +674,7 @@
    "categoria": "frase_feta",
    "dificultat": 1,
    "lema": "passar volant (el temps)",
-   "en": "so geschwind ist mir ... vergangen",
+   "en": "so geschwind ist mir … vergangen",
    "definicio": "passar molt de pressa, sense adonar-se'n",
    "sinonim": "passar de pressa",
    "exemple": "Jugant, la tarda m'ha passat volant.",

@@ -441,7 +441,7 @@
    "ca": {
     "facil": "Sense voler, la Mary havia començat a escoltar. Tot allò era tan diferent de l'Índia! I qualsevol novetat l'atreia. Però no volia fer veure que s'hi interessava. Era una de les seves maneres desagradables. Així que es va quedar quieta.",
     "normal": "La Mary, sense voler, havia començat a escoltar. Tot allò sonava tan diferent de l'Índia, i qualsevol novetat l'atreia una mica. Però no pensava fer veure que s'hi interessava: era una de les seves maneres desgraciades i desagradables. Així que es va quedar quieta.",
-    "ric": "Sense adonar-se'n, la Mary havia començat a escoltar. Tot allò sonava tan diferent de l'Índia, i qualsevol novetat l'atreia tant... Però no pensava deixar entreveure el seu interès, perquè era una de les seves maneres desgraciades i antipàtiques. Així doncs, va romandre immòbil."
+    "ric": "Sense adonar-se'n, la Mary havia començat a escoltar. Tot allò sonava tan diferent de l'Índia, i qualsevol novetat l'atreia tant… Però no pensava deixar entreveure el seu interès, perquè era una de les seves maneres desgraciades i antipàtiques. Així doncs, va romandre immòbil."
    }
   },
   {

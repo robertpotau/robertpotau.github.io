@@ -693,7 +693,7 @@
   },
   "gt2_rum_rum": {
    "tipus": "vocabulari",
-   "categoria": "interjecció",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "rum-rum",
    "en": "purr",
@@ -771,7 +771,7 @@
   },
   "gt2_uix": {
    "tipus": "vocabulari",
-   "categoria": "interjecció",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "uix!",
    "en": "Ouh! Chee!",

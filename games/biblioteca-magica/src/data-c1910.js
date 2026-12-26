@@ -55,8 +55,8 @@
    "en": "\"Sperrangelweit offen die Tür\", keuchte Johann, \"und auf der Treppe eine weiße Gestalt, siehst du, Sebastian, nur so die Treppe hinauf-- husch und verschwunden.\"",
    "ca": {
     "facil": "«La porta oberta del tot», va dir en Johann panteixant. «I a l'escala hi havia una figura blanca. Va pujar l'escala i, zas, va desaparèixer.»",
-    "normal": "«La porta oberta de bat a bat», va dir en Johann, panteixant, «i a l'escala una figura blanca, saps, Sebastian, que pujava així, escales amunt... i, zas, desapareguda.»",
-    "ric": "«La porta badada de bat a bat», va dir en Johann, panteixant, «i a l'escala una figura blanca, saps, Sebastian, que s'enfilava graons amunt... i, zas!, fosa com el fum.»"
+    "normal": "«La porta oberta de bat a bat», va dir en Johann, panteixant, «i a l'escala una figura blanca, saps, Sebastian, que pujava així, escales amunt… i, zas, desapareguda.»",
+    "ric": "«La porta badada de bat a bat», va dir en Johann, panteixant, «i a l'escala una figura blanca, saps, Sebastian, que s'enfilava graons amunt… i, zas!, fosa com el fum.»"
    }
   },
   {
@@ -659,9 +659,9 @@
    "to": "calm",
    "en": "\"Sesemann\", entgegnete der Doktor ernsthaft, \"bedenke, was du tust! Dieser Zustand ist keine Krankheit, die man mit Pulvern und Pillen heilt. Das Kind hat keine zähe Natur, indessen, wenn du es jetzt gleich wieder in die kräftige Bergluft hinaufschickst, an die es gewöhnt ist, so kann es wieder völlig gesunden; wenn nicht--du willst nicht, dass das Kind dem Großvater unheilbar oder gar nicht mehr zurückkomme?\"",
    "ca": {
-    "facil": "«Sesemann», va dir el doctor, seriós, «pensa què fas! Això no és una malaltia que es curi amb pólvores i pastilles. La nena no és gaire forta. Si l'envies ara mateix a l'aire sa de la muntanya, al qual està acostumada, es pot curar del tot. Si no... No voldràs que torni a casa de l'avi quan ja no es pugui curar, o que no hi torni mai?»",
-    "normal": "«Sesemann», va replicar el doctor amb gravetat, «pensa bé què fas! Aquest estat no és una malaltia que es curi amb pólvores i pastilles. La criatura no té una naturalesa gaire {robusta|robust}; ara bé, si la tornes a enviar de seguida a l'aire vigorós de la muntanya, al qual està acostumada, pot recuperar-se del tot; si no... no voldràs que torni a casa del seu avi quan ja no es pugui curar, o que no hi torni mai?»",
-    "ric": "«Sesemann», va replicar el doctor amb gravetat, «mesura bé el que fas! Aquest estat no és cap malaltia que es curi amb pólvores i pastilles. La criatura no té una naturalesa gaire {robusta|robust}; ara bé, si ara mateix la tornes a l'aire vigorós de la muntanya, on s'ha criat, pot refer-se del tot; si no... no voldràs que torni a casa del seu avi quan ja no hi hagi remei, o que no hi torni mai?»"
+    "facil": "«Sesemann», va dir el doctor, seriós, «pensa què fas! Això no és una malaltia que es curi amb pólvores i pastilles. La nena no és gaire forta. Si l'envies ara mateix a l'aire sa de la muntanya, al qual està acostumada, es pot curar del tot. Si no… No voldràs que torni a casa de l'avi quan ja no es pugui curar, o que no hi torni mai?»",
+    "normal": "«Sesemann», va replicar el doctor amb gravetat, «pensa bé què fas! Aquest estat no és una malaltia que es curi amb pólvores i pastilles. La criatura no té una naturalesa gaire {robusta|robust}; ara bé, si la tornes a enviar de seguida a l'aire vigorós de la muntanya, al qual està acostumada, pot recuperar-se del tot; si no… no voldràs que torni a casa del seu avi quan ja no es pugui curar, o que no hi torni mai?»",
+    "ric": "«Sesemann», va replicar el doctor amb gravetat, «mesura bé el que fas! Aquest estat no és cap malaltia que es curi amb pólvores i pastilles. La criatura no té una naturalesa gaire {robusta|robust}; ara bé, si ara mateix la tornes a l'aire vigorós de la muntanya, on s'ha criat, pot refer-se del tot; si no… no voldràs que torni a casa del seu avi quan ja no hi hagi remei, o que no hi torni mai?»"
    }
   },
   {

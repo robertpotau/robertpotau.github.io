@@ -21,9 +21,9 @@
    "to": "pensatiu",
    "en": "\"I should see the garden far better,\" said Alice to herself, \"if I could get to the top of that hill: and here's a path that leads straight to it—at least, no, it doesn't do that—\" (after going a few yards along the path, and turning several sharp corners), \"but I suppose it will at last. But how curiously it twists! It's more like a corkscrew than a path! Well, this turn goes to the hill, I suppose—no, it doesn't! This goes straight back to the house! Well then, I'll try it the other way.\"",
    "ca": {
-    "facil": "«Veuria el jardí molt millor», es va dir l'Alícia, «si pogués pujar dalt d'aquell turó. I aquí hi ha un camí que hi va de dret... bé, no, no hi va...» (després de caminar uns metres i de passar uns quants {revolts|revolt}), «però suposo que al final hi arribarà. Quantes voltes que fa! Sembla un {tirabuixó|tirabuixo} més que un camí! Aquest revolt va cap al turó, suposo... no, tampoc! Aquest torna a la casa! Doncs ho provaré per l'altre cantó.»",
-    "normal": "«Veuria el jardí molt millor», es va dir l'Alícia, «si pogués arribar dalt d'aquell turó. I aquí hi ha un camí que hi va de dret... bé, no, de dret no hi va...» (després de caminar uns quants metres i de prendre uns quants {revolts|revolt} tancats), «però suposo que al final hi arribarà. Quantes voltes que fa! Més que un camí sembla un {tirabuixó|tirabuixo}! Bé, aquest revolt va cap al turó, suposo... no, tampoc! Aquest torna de dret a la casa! Doncs ho provaré per l'altre cantó.»",
-    "ric": "«Veuria el jardí molt millor», va rumiar l'Alícia, «si pogués arribar al cim d'aquell turó. I mira, aquí hi ha un camí que hi mena de dret... bé, no, de dret no hi mena...» (després de caminar uns quants metres i d'ensopegar amb diversos {revolts|revolt} tancats), «però deu ser que al capdavall hi arribarà. Quin embull de voltes que fa! Sembla més un {tirabuixó|tirabuixo} que no pas un camí! Aquest revolt porta al turó, suposo... no, tampoc! Aquest torna de dret a la casa! Doncs bé, ho provaré per l'altre cantó.»"
+    "facil": "«Veuria el jardí molt millor», es va dir l'Alícia, «si pogués pujar dalt d'aquell turó. I aquí hi ha un camí que hi va de dret… bé, no, no hi va…» (després de caminar uns metres i de passar uns quants {revolts|revolt}), «però suposo que al final hi arribarà. Quantes voltes que fa! Sembla un {tirabuixó|tirabuixo} més que un camí! Aquest revolt va cap al turó, suposo… no, tampoc! Aquest torna a la casa! Doncs ho provaré per l'altre cantó.»",
+    "normal": "«Veuria el jardí molt millor», es va dir l'Alícia, «si pogués arribar dalt d'aquell turó. I aquí hi ha un camí que hi va de dret… bé, no, de dret no hi va…» (després de caminar uns quants metres i de prendre uns quants {revolts|revolt} tancats), «però suposo que al final hi arribarà. Quantes voltes que fa! Més que un camí sembla un {tirabuixó|tirabuixo}! Bé, aquest revolt va cap al turó, suposo… no, tampoc! Aquest torna de dret a la casa! Doncs ho provaré per l'altre cantó.»",
+    "ric": "«Veuria el jardí molt millor», va rumiar l'Alícia, «si pogués arribar al cim d'aquell turó. I mira, aquí hi ha un camí que hi mena de dret… bé, no, de dret no hi mena…» (després de caminar uns quants metres i d'ensopegar amb diversos {revolts|revolt} tancats), «però deu ser que al capdavall hi arribarà. Quin embull de voltes que fa! Sembla més un {tirabuixó|tirabuixo} que no pas un camí! Aquest revolt porta al turó, suposo… no, tampoc! Aquest torna de dret a la casa! Doncs bé, ho provaré per l'altre cantó.»"
    }
   },
   {
@@ -55,8 +55,8 @@
    "en": "So, resolutely turning her back upon the house, she set out once more down the path, determined to keep straight on till she got to the hill. For a few minutes all went on well, and she was just saying, \"I really shall do it this time—\" when the path gave a sudden twist and shook itself (as she described it afterwards), and the next moment she found herself actually walking in at the door.",
    "ca": {
     "facil": "Va girar l'esquena a la casa i va tornar a anar pel camí. Estava decidida a seguir sempre de dret fins al turó. Uns minuts tot va anar bé, i just deia: «Aquesta vegada ho aconseguiré!», quan el camí va fer un tomb de cop i es va sacsejar (així ho va explicar ella més tard). Un moment després, l'Alícia entrava per la porta de la casa.",
-    "normal": "Així doncs, girant l'esquena a la casa amb decisió, va tornar a posar-se en marxa pel camí, decidida a continuar de dret fins que arribés al turó. Durant uns minuts tot va anar bé, i just estava dient: «Aquesta vegada ho aconseguiré de debò...», quan el camí va fer un tomb de sobte i es va sacsejar (així ho va explicar ella després), i al cap d'un moment es va trobar entrant per la porta de la casa.",
-    "ric": "Així doncs, va girar l'esquena a la casa amb ferma resolució i es va posar de nou en camí, decidida a no desviar-se fins a arribar al turó. Durant uns minuts tot va anar a pedra, i tot just havia dit: «Aquest cop sí que ho aconseguiré...», quan el camí va fer un tomb sobtat i es va sacsejar (així ho va explicar ella després), i un instant més tard l'Alícia es va veure entrant per la porta de la casa."
+    "normal": "Així doncs, girant l'esquena a la casa amb decisió, va tornar a posar-se en marxa pel camí, decidida a continuar de dret fins que arribés al turó. Durant uns minuts tot va anar bé, i just estava dient: «Aquesta vegada ho aconseguiré de debò…», quan el camí va fer un tomb de sobte i es va sacsejar (així ho va explicar ella després), i al cap d'un moment es va trobar entrant per la porta de la casa.",
+    "ric": "Així doncs, va girar l'esquena a la casa amb ferma resolució i es va posar de nou en camí, decidida a no desviar-se fins a arribar al turó. Durant uns minuts tot va anar a pedra, i tot just havia dit: «Aquest cop sí que ho aconseguiré…», quan el camí va fer un tomb sobtat i es va sacsejar (així ho va explicar ella després), i un instant més tard l'Alícia es va veure entrant per la porta de la casa."
    }
   },
   {
@@ -340,9 +340,9 @@
    "to": "divertit",
    "en": "\"There's one other flower in the garden that can move about like you,\" said the Rose. \"I wonder how you do it—\" (\"You're always wondering,\" said the Tiger-lily), \"but she's more bushy than you are.\"",
    "ca": {
-    "facil": "«Al jardí hi ha una altra flor que es pot moure com tu», va dir la Rosa. «Em pregunto com ho feu...» («Sempre et preguntes coses», va dir el Lliri Tigrat), «però ella té més fulles que tu.»",
-    "normal": "«Al jardí hi ha una altra flor que es pot moure com tu», va dir la Rosa. «Em pregunto com ho feu...» («Sempre et preguntes coses», va dir el Lliri Tigrat), «però ella és més {frondosa|frondos} que tu.»",
-    "ric": "«Al jardí hi ha una altra flor que es pot bellugar com tu», va dir la Rosa. «Em demano com ho feu...» («Tu sempre et demanes coses», va dir el Lliri Tigrat), «però ella és més {frondosa|frondos} que tu.»"
+    "facil": "«Al jardí hi ha una altra flor que es pot moure com tu», va dir la Rosa. «Em pregunto com ho feu…» («Sempre et preguntes coses», va dir el Lliri Tigrat), «però ella té més fulles que tu.»",
+    "normal": "«Al jardí hi ha una altra flor que es pot moure com tu», va dir la Rosa. «Em pregunto com ho feu…» («Sempre et preguntes coses», va dir el Lliri Tigrat), «però ella és més {frondosa|frondos} que tu.»",
+    "ric": "«Al jardí hi ha una altra flor que es pot bellugar com tu», va dir la Rosa. «Em demano com ho feu…» («Tu sempre et demanes coses», va dir el Lliri Tigrat), «però ella és més {frondosa|frondos} que tu.»"
    }
   },
   {
@@ -549,9 +549,9 @@
    "to": "tensio",
    "en": "\"I don't know what you mean by your way,\" said the Queen: \"all the ways about here belong to me—but why did you come out here at all?\" she added in a kinder tone. \"Curtsey while you're thinking what to say, it saves time.\"",
    "ca": {
-    "facil": "«No sé què vols dir amb el teu camí», va dir la Reina. «Tots els camins d'aquí són meus... però, per cert, per què has sortit fins aquí?», va afegir en un to més amable. «Fes una {reverència|reverencia} mentre penses què dius: estalvia temps.»",
-    "normal": "«No sé què vols dir amb el teu camí», va dir la Reina. «Tots els camins d'aquí són meus... però per què has sortit fins aquí, en fi?», va afegir en un to més amable. «Fes una {reverència|reverencia} mentre penses què dius, que estalvia temps.»",
-    "ric": "«No entenc què vols dir amb “el teu camí”», va dir la Reina. «Tots els camins d'aquí em pertanyen... però, vaja, per què has sortit fins aquí?», va afegir amb un to més suau. «Fes una {reverència|reverencia} mentre cerques què has de dir, que s'estalvia temps.»"
+    "facil": "«No sé què vols dir amb el teu camí», va dir la Reina. «Tots els camins d'aquí són meus… però, per cert, per què has sortit fins aquí?», va afegir en un to més amable. «Fes una {reverència|reverencia} mentre penses què dius: estalvia temps.»",
+    "normal": "«No sé què vols dir amb el teu camí», va dir la Reina. «Tots els camins d'aquí són meus… però per què has sortit fins aquí, en fi?», va afegir en un to més amable. «Fes una {reverència|reverencia} mentre penses què dius, que estalvia temps.»",
+    "ric": "«No entenc què vols dir amb “el teu camí”», va dir la Reina. «Tots els camins d'aquí em pertanyen… però, vaja, per què has sortit fins aquí?», va afegir amb un to més suau. «Fes una {reverència|reverencia} mentre cerques què has de dir, que s'estalvia temps.»"
    }
   },
   {
@@ -582,9 +582,9 @@
    "to": "calm",
    "en": "\"I only wanted to see what the garden was like, your Majesty—\"",
    "ca": {
-    "facil": "«Només volia veure com era el jardí, Majestat...»",
-    "normal": "«Només volia veure com era el jardí, Majestat...»",
-    "ric": "«Només volia veure com era el jardí, Majestat...»"
+    "facil": "«Només volia veure com era el jardí, Majestat…»",
+    "normal": "«Només volia veure com era el jardí, Majestat…»",
+    "ric": "«Només volia veure com era el jardí, Majestat…»"
    }
   },
   {
@@ -593,9 +593,9 @@
    "to": "tensio",
    "en": "\"That's right,\" said the Queen, patting her on the head, which Alice didn't like at all, \"though, when you say 'garden,'—I've seen gardens, compared with which this would be a wilderness.\"",
    "ca": {
-    "facil": "«Molt bé», va dir la Reina, donant-li uns copets al cap, cosa que a l'Alícia no li va agradar gens. «Però, això de “jardí”... n'he vist, de jardins, al costat dels quals aquest seria un {erm|erm}.»",
-    "normal": "«Molt bé», va dir la Reina, donant-li uns copets al cap, cosa que a l'Alícia no li va agradar gens, «tot i que, quan dius “jardí”... n'he vist, de jardins, al costat dels quals aquest seria un {erm|erm}.»",
-    "ric": "«Així es parla», va dir la Reina, fent-li uns copets al cap, cosa que a l'Alícia no va fer cap gràcia, «bé que això de “jardí”... he vist jardins en comparació dels quals aquest seria un {erm|erm}.»"
+    "facil": "«Molt bé», va dir la Reina, donant-li uns copets al cap, cosa que a l'Alícia no li va agradar gens. «Però, això de “jardí”… n'he vist, de jardins, al costat dels quals aquest seria un {erm|erm}.»",
+    "normal": "«Molt bé», va dir la Reina, donant-li uns copets al cap, cosa que a l'Alícia no li va agradar gens, «tot i que, quan dius “jardí”… n'he vist, de jardins, al costat dels quals aquest seria un {erm|erm}.»",
+    "ric": "«Així es parla», va dir la Reina, fent-li uns copets al cap, cosa que a l'Alícia no va fer cap gràcia, «bé que això de “jardí”… he vist jardins en comparació dels quals aquest seria un {erm|erm}.»"
    }
   },
   {
@@ -604,9 +604,9 @@
    "to": "tensio",
    "en": "Alice didn't dare to argue the point, but went on: \"—and I thought I'd try and find my way to the top of that hill—\"",
    "ca": {
-    "facil": "L'Alícia no es va atrevir a discutir-ho i va continuar: «...i vaig pensar que provaria d'arribar dalt d'aquell turó...»",
-    "normal": "L'Alícia no es va atrevir a discutir-ho i va continuar: «...i vaig pensar que provaria de trobar el camí fins al cim d'aquell turó...»",
-    "ric": "L'Alícia no va gosar {dir ni piu|dir_ni_piu} sobre aquell punt, sinó que va continuar: «...i vaig pensar que provaria d'enfilar el camí fins al cim d'aquell turó...»"
+    "facil": "L'Alícia no es va atrevir a discutir-ho i va continuar: «…i vaig pensar que provaria d'arribar dalt d'aquell turó…»",
+    "normal": "L'Alícia no es va atrevir a discutir-ho i va continuar: «…i vaig pensar que provaria de trobar el camí fins al cim d'aquell turó…»",
+    "ric": "L'Alícia no va gosar {dir ni piu|dir_ni_piu} sobre aquell punt, sinó que va continuar: «…i vaig pensar que provaria d'enfilar el camí fins al cim d'aquell turó…»"
    }
   },
   {
@@ -626,9 +626,9 @@
    "to": "tensio",
    "en": "\"No, I shouldn't,\" said Alice, surprised into contradicting her at last: \"a hill can't be a valley, you know. That would be nonsense—\"",
    "ca": {
-    "facil": "«No, no ho diria», va dir l'Alícia, que de la sorpresa la va contradir per fi. «Un turó no pot ser una vall, ja ho sap. Això seria un disbarat...»",
-    "normal": "«No, no ho diria», va dir l'Alícia, que de la sorpresa la va contradir per fi. «Un turó no pot ser una vall, ja ho sap. Això seria un disbarat...»",
-    "ric": "«No, que no», va replicar l'Alícia, empesa per la sorpresa a contradir-la finalment. «Un turó no pot ser una fondalada, ja ho sap. Això seria un absurd...»"
+    "facil": "«No, no ho diria», va dir l'Alícia, que de la sorpresa la va contradir per fi. «Un turó no pot ser una vall, ja ho sap. Això seria un disbarat…»",
+    "normal": "«No, no ho diria», va dir l'Alícia, que de la sorpresa la va contradir per fi. «Un turó no pot ser una vall, ja ho sap. Això seria un disbarat…»",
+    "ric": "«No, que no», va replicar l'Alícia, empesa per la sorpresa a contradir-la finalment. «Un turó no pot ser una fondalada, ja ho sap. Això seria un absurd…»"
    }
   },
   {
@@ -672,7 +672,7 @@
    "ca": {
     "facil": "«Està dividit exactament com un gran {tauler d'escacs|tauler}!», va dir l'Alícia per fi. «Hi hauria d'haver peces movent-se per algun lloc... i sí que n'hi ha!», va afegir encantada, i el cor va començar a bategar-li de pressa d'emoció. «És una partida d'escacs enorme, que es juga per tot el món... si és que això és el món, vaja. Ai, que divertit! Tant de bo fos una d'elles! No m'importaria ser un {peó|peo}, només que em deixessin jugar, tot i que, és clar, el que m'agradaria més és ser reina.»",
     "normal": "«Està dividit exactament com un gran {tauler d'escacs|tauler}!», va dir l'Alícia per fi. «Hi hauria d'haver algunes peces movent-se per algun lloc... i sí que n'hi ha!», va afegir encantada, i el cor va començar a bategar-li de pressa d'emoció mentre continuava: «És una partida d'{escacs|escacs} enorme, que es juga per tot el món... si és que això és el món, vaja. Ai, que divertit que és! Tant de bo fos una d'elles! No m'importaria ser un {peó|peo}, només que em deixessin jugar, tot i que, és clar, el que m'agradaria més és ser reina.»",
-    "ric": "«Això està marcat exactament com un gran {tauler d'escacs|tauler}!», va dir l'Alícia per fi. «Hi hauria d'haver alguns homes que es moguessin per algun lloc... i sí que n'hi ha!», va afegir amb deler, mentre el cor li bategava d'emoció. «És una partida d'{escacs|escacs} descomunal, que es juga per tot el món... si és que això és el món, ja m'enteneu. Ai, quina diversió! Tant de bo fos una d'aquestes figures! No em feria res ser un {peó|peo}, només que m'admetessin al joc, encara que, és clar, el que més m'agradaria és ser reina.»"
+    "ric": "«Això està marcat exactament com un gran {tauler d'escacs|tauler}!», va dir l'Alícia per fi. «Hi hauria d'haver alguns homes que es moguessin per algun lloc… i sí que n'hi ha!», va afegir amb deler, mentre el cor li bategava d'emoció. «És una partida d'{escacs|escacs} descomunal, que es juga per tot el món… si és que això és el món, ja m'enteneu. Ai, quina diversió! Tant de bo fos una d'aquestes figures! No em feria res ser un {peó|peo}, només que m'admetessin al joc, encara que, és clar, el que més m'agradaria és ser reina.»"
    }
   },
   {
@@ -681,9 +681,9 @@
    "to": "alegre",
    "en": "She glanced rather shyly at the real Queen as she said this, but her companion only smiled pleasantly, and said, \"That's easily managed. You can be the White Queen's Pawn, if you like, as Lily's too young to play; and you're in the Second Square to begin with: when you get to the Eighth Square you'll be a Queen—\" Just at this moment, somehow or other, they began to run.",
    "ca": {
-    "facil": "Va mirar {de reüll|de_reuell} la reina de debò mentre ho deia, una mica tímida, però la seva companya només va somriure i va dir: «Això es pot arreglar. Pots ser el {peó|peo} de la Reina Blanca, si vols, perquè la Lily és massa petita per jugar. Per començar ets a la segona {casella|casella}: quan arribis a la vuitena casella series reina...» En aquell moment, no se sap com, van començar a córrer.",
-    "normal": "Va mirar {de reüll|de_reuell}, una mica tímida, la reina de debò mentre ho deia, però la seva companya només va somriure amablement i va dir: «Això es pot arreglar fàcilment. Pots ser el {peó|peo} de la Reina Blanca, si vols, ja que la Lily és massa petita per jugar; i per començar ets a la segona {casella|casella}: quan arribis a la vuitena casella series reina...» En aquell moment, d'una manera o altra, van començar a córrer.",
-    "ric": "Va mirar {de reüll|de_reuell} la reina de debò mentre ho deia, no sense timidesa, però la seva companya només va somriure amb afabilitat i va dir: «Això s'arregla de seguida. Pots ser el {peó|peo} de la Reina Blanca, si vols, perquè la Lily és massa jove per jugar; i per començar ets a la segona {casella|casella}: quan arribis a la vuitena casella series reina...» Just aleshores, no se sap com, van arrencar a córrer."
+    "facil": "Va mirar {de reüll|de_reuell} la reina de debò mentre ho deia, una mica tímida, però la seva companya només va somriure i va dir: «Això es pot arreglar. Pots ser el {peó|peo} de la Reina Blanca, si vols, perquè la Lily és massa petita per jugar. Per començar ets a la segona {casella|casella}: quan arribis a la vuitena casella series reina…» En aquell moment, no se sap com, van començar a córrer.",
+    "normal": "Va mirar {de reüll|de_reuell}, una mica tímida, la reina de debò mentre ho deia, però la seva companya només va somriure amablement i va dir: «Això es pot arreglar fàcilment. Pots ser el {peó|peo} de la Reina Blanca, si vols, ja que la Lily és massa petita per jugar; i per començar ets a la segona {casella|casella}: quan arribis a la vuitena casella series reina…» En aquell moment, d'una manera o altra, van començar a córrer.",
+    "ric": "Va mirar {de reüll|de_reuell} la reina de debò mentre ho deia, no sense timidesa, però la seva companya només va somriure amb afabilitat i va dir: «Això s'arregla de seguida. Pots ser el {peó|peo} de la Reina Blanca, si vols, perquè la Lily és massa jove per jugar; i per començar ets a la segona {casella|casella}: quan arribis a la vuitena casella series reina…» Just aleshores, no se sap com, van arrencar a córrer."
    }
   },
   {
@@ -846,9 +846,9 @@
    "to": "curiositat",
    "en": "\"At the end of two yards,\" she said, putting in a peg to mark the distance, \"I shall give you your directions—have another biscuit?\"",
    "ca": {
-    "facil": "«Al cap de dos metres», va dir, clavant una estaca per marcar la distància, «et donaré les indicacions... vols una altra galeta?»",
-    "normal": "«Al cap de dues {iardes|iarda}», va dir, clavant una estaca per marcar la distància, «et donaré les indicacions... vols una altra galeta?»",
-    "ric": "«Al final de dues {iardes|iarda}», va dir, plantant una estaca per assenyalar la distància, «et donaré les indicacions... vols una altra galeta?»"
+    "facil": "«Al cap de dos metres», va dir, clavant una estaca per marcar la distància, «et donaré les indicacions… vols una altra galeta?»",
+    "normal": "«Al cap de dues {iardes|iarda}», va dir, clavant una estaca per marcar la distància, «et donaré les indicacions… vols una altra galeta?»",
+    "ric": "«Al final de dues {iardes|iarda}», va dir, plantant una estaca per assenyalar la distància, «et donaré les indicacions… vols una altra galeta?»"
    }
   },
   {
@@ -901,9 +901,9 @@
    "to": "curiositat",
    "en": "At the two-yard peg she faced round, and said, \"A pawn goes two squares in its first move, you know. So you'll go very quickly through the Third Square—by railway, I should think—and you'll find yourself in the Fourth Square in no time. Well, that square belongs to Tweedledum and Tweedledee—the Fifth is mostly water—the Sixth belongs to Humpty Dumpty—But you make no remark?\"",
    "ca": {
-    "facil": "A l'estaca dels dos metres es va girar i va dir: «Un peó avança dues caselles en el primer moviment, ja ho saps. Així que passaràs molt de pressa per la tercera casella, amb tren, suposo, i et trobaràs a la quarta casella {en un tres i no res|tres_i_no_res}. Aquesta casella és d'en Tweedledum i d'en Tweedledee; la cinquena és sobretot aigua; la sisena és d'en Humpty Dumpty... Però no dius res?»",
-    "normal": "A l'estaca de les dues iardes es va girar i va dir: «Un peó avança dues caselles en el primer moviment, ja ho saps. Així que passaràs molt de pressa per la tercera casella, amb tren, suposo, i et trobaràs a la quarta casella {en un tres i no res|tres_i_no_res}. Bé, aquesta casella és d'en Tweedledum i d'en Tweedledee; la cinquena és sobretot aigua; la sisena és d'en Humpty Dumpty... Però no dius res?»",
-    "ric": "A l'estaca de les dues iardes es va girar de cara i va dir: «Un peó avança dues caselles en el primer moviment, ja ho saps. Així que travessaràs molt ràpidament la tercera casella, amb tren, suposo, i et trobaràs a la quarta {en un tres i no res|tres_i_no_res}. Bé, aquesta casella pertany a en Tweedledum i a en Tweedledee; la cinquena és majoritàriament aigua; la sisena és d'en Humpty Dumpty... Però no dius res?»"
+    "facil": "A l'estaca dels dos metres es va girar i va dir: «Un peó avança dues caselles en el primer moviment, ja ho saps. Així que passaràs molt de pressa per la tercera casella, amb tren, suposo, i et trobaràs a la quarta casella {en un tres i no res|tres_i_no_res}. Aquesta casella és d'en Tweedledum i d'en Tweedledee; la cinquena és sobretot aigua; la sisena és d'en Humpty Dumpty… Però no dius res?»",
+    "normal": "A l'estaca de les dues iardes es va girar i va dir: «Un peó avança dues caselles en el primer moviment, ja ho saps. Així que passaràs molt de pressa per la tercera casella, amb tren, suposo, i et trobaràs a la quarta casella {en un tres i no res|tres_i_no_res}. Bé, aquesta casella és d'en Tweedledum i d'en Tweedledee; la cinquena és sobretot aigua; la sisena és d'en Humpty Dumpty… Però no dius res?»",
+    "ric": "A l'estaca de les dues iardes es va girar de cara i va dir: «Un peó avança dues caselles en el primer moviment, ja ho saps. Així que travessaràs molt ràpidament la tercera casella, amb tren, suposo, i et trobaràs a la quarta {en un tres i no res|tres_i_no_res}. Bé, aquesta casella pertany a en Tweedledum i a en Tweedledee; la cinquena és majoritàriament aigua; la sisena és d'en Humpty Dumpty… Però no dius res?»"
    }
   },
   {
@@ -912,9 +912,9 @@
    "to": "calm",
    "en": "\"I—I didn't know I had to make one—just then,\" Alice faltered out.",
    "ca": {
-    "facil": "«Jo... no sabia que n'havia de dir cap... just ara», va dir l'Alícia, {balbucejant|balbucejar}.",
-    "normal": "«Jo... no sabia que n'havia de dir cap... just ara», va {balbucejar|balbucejar} l'Alícia.",
-    "ric": "«Jo... no sabia que n'havia de dir cap... just ara», va {balbucejar|balbucejar} l'Alícia."
+    "facil": "«Jo… no sabia que n'havia de dir cap… just ara», va dir l'Alícia, {balbucejant|balbucejar}.",
+    "normal": "«Jo… no sabia que n'havia de dir cap… just ara», va {balbucejar|balbucejar} l'Alícia.",
+    "ric": "«Jo… no sabia que n'havia de dir cap… just ara», va {balbucejar|balbucejar} l'Alícia."
    }
   },
   {
@@ -923,9 +923,9 @@
    "to": "alegre",
    "en": "\"You should have said, 'It's extremely kind of you to tell me all this'—however, we'll suppose it said—the Seventh Square is all forest—however, one of the Knights will show you the way—and in the Eighth Square we shall be Queens together, and it's all feasting and fun!\" Alice got up and curtseyed, and sat down again.",
    "ca": {
-    "facil": "«Hauries d'haver dit: “Vostè és molt amable d'explicar-me tot això”... però fem com si ho haguessis dit. La setena casella és tota bosc; però un dels {Cavallers|cavaller} t'ensenyarà el camí; i a la vuitena casella serem reines juntes, i tot serà festa!» L'Alícia es va aixecar, va fer una reverència i es va tornar a seure.",
-    "normal": "«Hauries d'haver dit: “Vostè és molt amable d'explicar-me tot això”... però fem com si ho haguessis dit. La setena casella és tota bosc; però un dels {Cavallers|cavaller} t'ensenyarà el camí; i a la vuitena casella serem reines juntes, i tot serà festa i {gresca|gresca}!» L'Alícia es va aixecar, va fer una reverència i es va tornar a seure.",
-    "ric": "«Hauries d'haver dit: “Vostè és summament amable d'explicar-me tot això”... però farem veure que ho has dit. La setena casella és tota bosc; això sí, un dels {Cavallers|cavaller} t'indicarà el camí; i a la vuitena casella serem reines juntes, i tot serà banquet i {gresca|gresca}!» L'Alícia es va alçar, va fer una reverència i va tornar a seure."
+    "facil": "«Hauries d'haver dit: “Vostè és molt amable d'explicar-me tot això”… però fem com si ho haguessis dit. La setena casella és tota bosc; però un dels {Cavallers|cavaller} t'ensenyarà el camí; i a la vuitena casella serem reines juntes, i tot serà festa!» L'Alícia es va aixecar, va fer una reverència i es va tornar a seure.",
+    "normal": "«Hauries d'haver dit: “Vostè és molt amable d'explicar-me tot això”… però fem com si ho haguessis dit. La setena casella és tota bosc; però un dels {Cavallers|cavaller} t'ensenyarà el camí; i a la vuitena casella serem reines juntes, i tot serà festa i {gresca|gresca}!» L'Alícia es va aixecar, va fer una reverència i es va tornar a seure.",
+    "ric": "«Hauries d'haver dit: “Vostè és summament amable d'explicar-me tot això”… però farem veure que ho has dit. La setena casella és tota bosc; això sí, un dels {Cavallers|cavaller} t'indicarà el camí; i a la vuitena casella serem reines juntes, i tot serà banquet i {gresca|gresca}!» L'Alícia es va alçar, va fer una reverència i va tornar a seure."
    }
   },
   {

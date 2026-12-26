@@ -263,9 +263,9 @@
    "to": "tensio",
    "en": "'If you say another word about what my mother said--' the Jaguar answered, but he had not finished the sentence before Slow-and-Solid quietly dived into the turbid Amazon, swam under water for a long way, and came out on the bank where Stickly-Prickly was waiting for him.",
    "ca": {
-    "facil": "«Si dius una paraula més sobre el que va dir la meva mare...», va respondre el Jaguar. Però no havia acabat la frase que la Lenta-i-Sòlida es va {capbussar|capbussar} tranquil·lament al tèrbol Amazones. Va nedar sota l'aigua un bon tros i va sortir a la riba, on l'esperava el Punxa-Punxós.",
-    "normal": "«Si dius una paraula més sobre el que va dir la meva mare...», va respondre el Jaguar, però no havia acabat la frase que la Lenta-i-Sòlida es va {capbussar|capbussar} tranquil·lament al tèrbol Amazones, va nedar sota l'aigua durant un bon tros i va sortir a la riba on l'esperava el Punxa-Punxós.",
-    "ric": "«Si dius una paraula més sobre el que va dir la meva mare...», va replicar el Jaguar, però no havia acabat la frase que la Lenta-i-Sòlida es va {capbussar|capbussar} amb tota calma al tèrbol Amazones, va nedar sota l'aigua una bona estona i va sortir a la riba on l'esperava el Punxa-Punxós."
+    "facil": "«Si dius una paraula més sobre el que va dir la meva mare…», va respondre el Jaguar. Però no havia acabat la frase que la Lenta-i-Sòlida es va {capbussar|capbussar} tranquil·lament al tèrbol Amazones. Va nedar sota l'aigua un bon tros i va sortir a la riba, on l'esperava el Punxa-Punxós.",
+    "normal": "«Si dius una paraula més sobre el que va dir la meva mare…», va respondre el Jaguar, però no havia acabat la frase que la Lenta-i-Sòlida es va {capbussar|capbussar} tranquil·lament al tèrbol Amazones, va nedar sota l'aigua durant un bon tros i va sortir a la riba on l'esperava el Punxa-Punxós.",
+    "ric": "«Si dius una paraula més sobre el que va dir la meva mare…», va replicar el Jaguar, però no havia acabat la frase que la Lenta-i-Sòlida es va {capbussar|capbussar} amb tota calma al tèrbol Amazones, va nedar sota l'aigua una bona estona i va sortir a la riba on l'esperava el Punxa-Punxós."
    }
   },
   {
@@ -802,9 +802,9 @@
    "to": "alegre",
    "en": "Unless I go to Rio\nThese wonders to behold--\nRoll down--roll down to Rio--\nRoll really down to Rio!\nOh, I'd love to roll to Rio\nSome day before I'm old!",
    "ca": {
-    "facil": "si no vaig fins a Rio\na {contemplar|contemplar} aquestes meravelles...\nGronxeu-vos, gronxeu-vos cap a Rio...\nGronxeu-vos de debò cap a Rio!\nAi, com m'agradaria gronxar-me fins a Rio\nun dia, abans de fer-me vell!",
-    "normal": "si no vaig fins a Rio\na {contemplar|contemplar} aquestes meravelles...\nGronxeu-vos, gronxeu-vos cap a Rio...\nGronxeu-vos de debò cap a Rio!\nAi, com m'agradaria gronxar-me fins a Rio\nun dia, abans de fer-me vell!",
-    "ric": "si no vaig fins a Rio\na {contemplar|contemplar} aquestes meravelles...\nGronxeu-vos, gronxeu-vos cap a Rio...\nGronxeu-vos de debò cap a Rio!\nAi, com m'agradaria gronxar-me fins a Rio\nun dia, abans de fer-me vell!"
+    "facil": "si no vaig fins a Rio\na {contemplar|contemplar} aquestes meravelles…\nGronxeu-vos, gronxeu-vos cap a Rio…\nGronxeu-vos de debò cap a Rio!\nAi, com m'agradaria gronxar-me fins a Rio\nun dia, abans de fer-me vell!",
+    "normal": "si no vaig fins a Rio\na {contemplar|contemplar} aquestes meravelles…\nGronxeu-vos, gronxeu-vos cap a Rio…\nGronxeu-vos de debò cap a Rio!\nAi, com m'agradaria gronxar-me fins a Rio\nun dia, abans de fer-me vell!",
+    "ric": "si no vaig fins a Rio\na {contemplar|contemplar} aquestes meravelles…\nGronxeu-vos, gronxeu-vos cap a Rio…\nGronxeu-vos de debò cap a Rio!\nAi, com m'agradaria gronxar-me fins a Rio\nun dia, abans de fer-me vell!"
    }
   }
  ],

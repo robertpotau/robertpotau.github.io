@@ -54,9 +54,9 @@
    "to": "suplicant",
    "en": "— O lucciolina, mi faresti la carità di liberarmi da questo supplizio?...",
    "ca": {
-    "facil": "«Ai, cuca de llum, em faries el favor d'alliberar-me d'aquest turment?...»",
-    "normal": "«Ai, cuca de llum, em faries la caritat d'alliberar-me d'aquest {turment|turment}?...»",
-    "ric": "«Oh, cuqueta de llum, tindries la caritat de deslliurar-me d'aquest {turment|turment}?...»"
+    "facil": "«Ai, cuca de llum, em faries el favor d'alliberar-me d'aquest turment?…»",
+    "normal": "«Ai, cuca de llum, em faries la caritat d'alliberar-me d'aquest {turment|turment}?…»",
+    "ric": "«Oh, cuqueta de llum, tindries la caritat de deslliurar-me d'aquest {turment|turment}?…»"
    }
   },
   {
@@ -76,9 +76,9 @@
    "to": "suplicant",
    "en": "— Sono entrato nel campo per cogliere due grappoli di quest'uva moscadella, e....",
    "ca": {
-    "facil": "«Vaig entrar al camp a collir dos raïms d'aquesta vinya, i...»",
-    "normal": "«Vaig entrar al camp a collir dos raïms d'aquest raïm moscatell, i...»",
-    "ric": "«Vaig entrar al camp a collir dos raïms d'aquest moscatell, i...»"
+    "facil": "«Vaig entrar al camp a collir dos raïms d'aquesta vinya, i…»",
+    "normal": "«Vaig entrar al camp a collir dos raïms d'aquest raïm moscatell, i…»",
+    "ric": "«Vaig entrar al camp a collir dos raïms d'aquest moscatell, i…»"
    }
   },
   {
@@ -98,9 +98,9 @@
    "to": "suplicant",
    "en": "— No....",
    "ca": {
-    "facil": "«No....»",
-    "normal": "«No....»",
-    "ric": "«No....»"
+    "facil": "«No…»",
+    "normal": "«No…»",
+    "ric": "«No…»"
    }
   },
   {
@@ -109,9 +109,9 @@
    "to": "calm",
    "en": "— E allora chi t'ha insegnato a portar via la roba degli altri?...",
    "ca": {
-    "facil": "«I llavors, qui t'ha ensenyat a endur-te les coses dels altres?...»",
-    "normal": "«I llavors, qui t'ha ensenyat a endur-te les coses dels altres?...»",
-    "ric": "«I llavors, qui t'ha ensenyat a endur-te la roba dels altres?...»"
+    "facil": "«I llavors, qui t'ha ensenyat a endur-te les coses dels altres?…»",
+    "normal": "«I llavors, qui t'ha ensenyat a endur-te les coses dels altres?…»",
+    "ric": "«I llavors, qui t'ha ensenyat a endur-te la roba dels altres?…»"
    }
   },
   {
@@ -120,9 +120,9 @@
    "to": "suplicant",
    "en": "— Avevo fame....",
    "ca": {
-    "facil": "«Tenia gana....»",
-    "normal": "«Tenia gana....»",
-    "ric": "«Tenia gana....»"
+    "facil": "«Tenia gana…»",
+    "normal": "«Tenia gana…»",
+    "ric": "«Tenia gana…»"
    }
   },
   {
@@ -131,9 +131,9 @@
    "to": "calm",
    "en": "— La fame, ragazzo mio, non è una buona ragione per potersi appropriare la roba che non è nostra...",
    "ca": {
-    "facil": "«La gana, noi, no és una bona raó per quedar-se amb el que no és nostre...»",
-    "normal": "«La gana, noi, no és una bona raó per quedar-se amb el que no és nostre...»",
-    "ric": "«La gana, fill meu, no és cap raó per fer-se seu el que no és nostre...»"
+    "facil": "«La gana, noi, no és una bona raó per quedar-se amb el que no és nostre…»",
+    "normal": "«La gana, noi, no és una bona raó per quedar-se amb el que no és nostre…»",
+    "ric": "«La gana, fill meu, no és cap raó per fer-se seu el que no és nostre…»"
    }
   },
   {
@@ -274,9 +274,9 @@
    "to": "penedit",
    "en": "— Mi sta bene!... Pur troppo mi sta bene! Ho voluto fare lo svogliato, il vagabondo.... ho voluto dar retta ai cattivi compagni, e per questo la fortuna mi perseguita sempre. Se fossi stato un ragazzino per bene, come ce n'è tanti; se avessi avuto voglia di studiare e di lavorare, se fossi rimasto in casa col mio povero babbo, a quest'ora non mi troverei qui, in mezzo ai campi, a fare il cane di guardia alla casa di un contadino. Oh se potessi rinascere un'altra volta!... Ma oramai è tardi e ci vuol pazienza! —",
    "ca": {
-    "facil": "«M'ho tinc ben merescut!... Sí, ben merescut! Vaig voler ser un {mandrós|mandros} i un vagabund... Vaig fer cas dels mals companys, i per això la mala sort em persegueix. Si hagués estat un nen de bé, com n'hi ha tants; si hagués volgut estudiar i treballar; si m'hagués quedat a casa amb el meu pobre pare, ara no seria aquí, enmig dels camps, fent de gos de guarda. Ai, si pogués tornar a néixer!... Però ja és tard, i només queda tenir paciència!»",
-    "normal": "«M'ho tinc ben merescut!... I tant que m'ho tinc ben merescut! He volgut fer el {mandrós|mandros}, el vagabund... he volgut fer cas dels mals companys, i per això la sort em persegueix sempre. Si hagués estat un nen de bé, com n'hi ha tants; si hagués tingut ganes d'estudiar i de treballar, si m'hagués quedat a casa amb el meu pobre pare, a hores d'ara no em trobaria aquí, enmig dels camps, fent de gos de guarda a casa d'un pagès. Ai, si pogués néixer una altra vegada!... Però ja és tard i cal tenir paciència!»",
-    "ric": "«M'ho tinc ben merescut!... I tant que m'ho tinc ben merescut! He volgut fer el {mandrós|mandros} i el vagabund... he volgut escoltar els mals companys, i per això la fortuna em persegueix sempre. Si hagués estat un nen com cal, com n'hi ha tants; si hagués tingut ganes d'estudiar i de treballar, si m'hagués quedat a casa amb el meu pobre pare, a hores d'ara no em trobaria aquí, enmig dels camps, fent de gos de guarda a casa d'un pagès. Ai, si pogués néixer una altra vegada!... Però ja és tard, i cal armar-se de paciència!»"
+    "facil": "«M'ho tinc ben merescut!… Sí, ben merescut! Vaig voler ser un {mandrós|mandros} i un vagabund… Vaig fer cas dels mals companys, i per això la mala sort em persegueix. Si hagués estat un nen de bé, com n'hi ha tants; si hagués volgut estudiar i treballar; si m'hagués quedat a casa amb el meu pobre pare, ara no seria aquí, enmig dels camps, fent de gos de guarda. Ai, si pogués tornar a néixer!… Però ja és tard, i només queda tenir paciència!»",
+    "normal": "«M'ho tinc ben merescut!… I tant que m'ho tinc ben merescut! He volgut fer el {mandrós|mandros}, el vagabund… he volgut fer cas dels mals companys, i per això la sort em persegueix sempre. Si hagués estat un nen de bé, com n'hi ha tants; si hagués tingut ganes d'estudiar i de treballar, si m'hagués quedat a casa amb el meu pobre pare, a hores d'ara no em trobaria aquí, enmig dels camps, fent de gos de guarda a casa d'un pagès. Ai, si pogués néixer una altra vegada!… Però ja és tard i cal tenir paciència!»",
+    "ric": "«M'ho tinc ben merescut!… I tant que m'ho tinc ben merescut! He volgut fer el {mandrós|mandros} i el vagabund… he volgut escoltar els mals companys, i per això la fortuna em persegueix sempre. Si hagués estat un nen com cal, com n'hi ha tants; si hagués tingut ganes d'estudiar i de treballar, si m'hagués quedat a casa amb el meu pobre pare, a hores d'ara no em trobaria aquí, enmig dels camps, fent de gos de guarda a casa d'un pagès. Ai, si pogués néixer una altra vegada!… Però ja és tard, i cal armar-se de paciència!»"
    }
   },
   {
@@ -395,9 +395,9 @@
    "to": "astut",
    "en": "— Morto? povera bestia!... Era tanto buono!... Ma giudicandoti dalla fisonomia, anche te mi sembri un cane di garbo.",
    "ca": {
-    "facil": "«Mort? Pobra bestiola!... Era tan bo!... Però, a jutjar per la cara, tu també em sembles un gos com cal.»",
-    "normal": "«Mort? Pobra bestiola!... Era tan bo!... Però, a jutjar per la cara, tu també em sembles un gos de bon tracte.»",
-    "ric": "«Mort? Pobra bestiola!... Era tan bo!... Però, a jutjar per la {fesomia|fesomia}, tu també em sembles un gos de bon tracte.»"
+    "facil": "«Mort? Pobra bestiola!… Era tan bo!… Però, a jutjar per la cara, tu també em sembles un gos com cal.»",
+    "normal": "«Mort? Pobra bestiola!… Era tan bo!… Però, a jutjar per la cara, tu també em sembles un gos de bon tracte.»",
+    "ric": "«Mort? Pobra bestiola!… Era tan bo!… Però, a jutjar per la {fesomia|fesomia}, tu també em sembles un gos de bon tracte.»"
    }
   },
   {
@@ -406,9 +406,9 @@
    "to": "calm",
    "en": "— Domando scusa, io non sono un cane!...",
    "ca": {
-    "facil": "«Perdona, jo no soc un gos!...»",
-    "normal": "«Perdona, jo no soc un gos!...»",
-    "ric": "«Perdona, jo no soc un gos!...»"
+    "facil": "«Perdona, jo no soc un gos!…»",
+    "normal": "«Perdona, jo no soc un gos!…»",
+    "ric": "«Perdona, jo no soc un gos!…»"
    }
   },
   {
@@ -450,9 +450,9 @@
    "to": "penedit",
    "en": "— Pur troppo: per mia punizione!...",
    "ca": {
-    "facil": "«Per desgràcia: com a càstig!...»",
-    "normal": "«Per desgràcia: com a càstig!...»",
-    "ric": "«Per desgràcia: com a càstig!...»"
+    "facil": "«Per desgràcia: com a càstig!…»",
+    "normal": "«Per desgràcia: com a càstig!…»",
+    "ric": "«Per desgràcia: com a càstig!…»"
    }
   },
   {
@@ -516,9 +516,9 @@
    "to": "amenacador",
    "en": "— Anche troppo bene!... — rispose Pinocchio: e tentennò il capo in un certo modo minaccioso, come se avesse voluto dire: — Fra poco ci riparleremo!... —",
    "ca": {
-    "facil": "«Massa bé!...», va respondre en Pinotxo, i va moure el cap d'una manera amenaçadora, com si hagués volgut dir: “Aviat en tornarem a parlar!...”",
-    "normal": "«Massa bé!...», va respondre en Pinotxo, i va moure el cap d'una manera amenaçadora, com si hagués volgut dir: “Aviat en tornarem a parlar!...”",
-    "ric": "«Massa bé!...», va respondre en Pinotxo, i va moure el cap d'una manera amenaçadora, com si hagués volgut dir: “Aviat en tornarem a parlar!...”"
+    "facil": "«Massa bé!…», va respondre en Pinotxo, i va moure el cap d'una manera amenaçadora, com si hagués volgut dir: “Aviat en tornarem a parlar!…”",
+    "normal": "«Massa bé!…», va respondre en Pinotxo, i va moure el cap d'una manera amenaçadora, com si hagués volgut dir: “Aviat en tornarem a parlar!…”",
+    "ric": "«Massa bé!…», va respondre en Pinotxo, i va moure el cap d'una manera amenaçadora, com si hagués volgut dir: “Aviat en tornarem a parlar!…”"
    }
   },
   {
@@ -637,9 +637,9 @@
    "to": "alegre",
    "en": "— Alla fine siete cascate nelle mie mani! Potrei punirvi, ma sì vil non sono! Mi contenterò, invece, di portarvi domani all'oste del vicino paese, il quale vi spellerà e vi cucinerà a uso lepre dolce e forte. È un onore che non vi meritate, ma gli uomini generosi come me non badano a queste piccolezze!... —",
    "ca": {
-    "facil": "«Per fi heu caigut a les meves mans! Podria castigar-vos, però no soc tan roí! Em conformaré a portar-vos demà a l'hostaler del poble veí, que us pelarà i us cuinarà com a llebre agredolça. És un honor que no us mereixeu, però els homes generosos com jo no es fixen en aquestes petiteses!...»",
-    "normal": "«Per fi heu caigut a les meves mans! Podria castigar-vos, però no soc pas tan roí! Em contentaré, en canvi, de portar-vos demà a l'{hostaler|hostaler} del poble veí, que us pelarà i us cuinarà a la manera de la llebre agredolça. És un honor que no us mereixeu, però els homes generosos com jo no ens fixem en aquestes petiteses!...»",
-    "ric": "«Per fi heu caigut a les meves mans! Podria castigar-vos, però no soc pas tan roí! Em contentaré, en canvi, de portar-vos demà a l'{hostaler|hostaler} del poble veí, que us {escorxarà|escorxar} i us guisarà a la manera de la llebre agredolça. És un honor que no us mereixeu, però els homes magnànims com jo no es fixen en aquestes menudeses!...»"
+    "facil": "«Per fi heu caigut a les meves mans! Podria castigar-vos, però no soc tan roí! Em conformaré a portar-vos demà a l'hostaler del poble veí, que us pelarà i us cuinarà com a llebre agredolça. És un honor que no us mereixeu, però els homes generosos com jo no es fixen en aquestes petiteses!…»",
+    "normal": "«Per fi heu caigut a les meves mans! Podria castigar-vos, però no soc pas tan roí! Em contentaré, en canvi, de portar-vos demà a l'{hostaler|hostaler} del poble veí, que us pelarà i us cuinarà a la manera de la llebre agredolça. És un honor que no us mereixeu, però els homes generosos com jo no ens fixem en aquestes petiteses!…»",
+    "ric": "«Per fi heu caigut a les meves mans! Podria castigar-vos, però no soc pas tan roí! Em contentaré, en canvi, de portar-vos demà a l'{hostaler|hostaler} del poble veí, que us {escorxarà|escorxar} i us guisarà a la manera de la llebre agredolça. És un honor que no us mereixeu, però els homes magnànims com jo no es fixen en aquestes menudeses!…»"
    }
   },
   {
@@ -659,9 +659,9 @@
    "to": "alegre",
    "en": "— Com'hai fatto a scoprire il complotto di queste quattro ladroncelle? E dire che Melampo, il mio fido Melampo, non s'era mai accorto di nulla!... —",
    "ca": {
-    "facil": "«Com has descobert el pla d'aquestes quatre lladronetes? I pensar que en Melampo, el meu fidel Melampo, no se n'havia adonat mai de res!...»",
-    "normal": "«Com has fet per descobrir la trama d'aquestes quatre lladronetes? I dir que en Melampo, el meu fidel Melampo, no se n'havia adonat mai de res!...»",
-    "ric": "«Com t'ho has fet per descobrir el {complot|complot} d'aquestes quatre lladronetes? I dir que en Melampo, el meu fidel Melampo, no havia ensumat mai res!...»"
+    "facil": "«Com has descobert el pla d'aquestes quatre lladronetes? I pensar que en Melampo, el meu fidel Melampo, no se n'havia adonat mai de res!…»",
+    "normal": "«Com has fet per descobrir la trama d'aquestes quatre lladronetes? I dir que en Melampo, el meu fidel Melampo, no se n'havia adonat mai de res!…»",
+    "ric": "«Com t'ho has fet per descobrir el {complot|complot} d'aquestes quatre lladronetes? I dir que en Melampo, el meu fidel Melampo, no havia ensumat mai res!…»"
    }
   },
   {
@@ -670,9 +670,9 @@
    "to": "pensatiu",
    "en": "Il burattino, allora, avrebbe potuto raccontare quel che sapeva; avrebbe potuto, cioè, raccontare i patti vergognosi che passavano tra il cane e le faine; ma ricordandosi che il cane era morto, pensò subito dentro di sè: — A che serve accusare i morti?... I morti son morti, e la miglior cosa che si possa fare è quella di lasciarli in pace!...",
    "ca": {
-    "facil": "Aleshores el titella hauria pogut explicar el que sabia, és a dir, els pactes vergonyosos que hi havia entre el gos i les fagines. Però, recordant que el gos era mort, va pensar de seguida: «De què serveix acusar els morts?... Els morts són morts, i el millor que es pot fer és deixar-los en pau!...»",
-    "normal": "Aleshores el titella hauria pogut explicar el que sabia; hauria pogut, vull dir, explicar els {pactes|pacte} vergonyosos que hi havia entre el gos i les fagines; però, recordant que el gos era mort, va pensar de seguida dins seu: «De què serveix acusar els morts?... Els morts són morts, i el millor que es pot fer és deixar-los en pau!...»",
-    "ric": "Aleshores el titella hauria pogut explicar el que sabia; hauria pogut, vull dir, destapar els {pactes|pacte} vergonyosos que hi havia entre el gos i les fagines; però, recordant que el gos ja era {difunt|difunt}, va pensar de seguida dins seu: «De què serveix acusar els morts?... Els morts són morts, i el millor que es pot fer és deixar-los en pau!...»"
+    "facil": "Aleshores el titella hauria pogut explicar el que sabia, és a dir, els pactes vergonyosos que hi havia entre el gos i les fagines. Però, recordant que el gos era mort, va pensar de seguida: «De què serveix acusar els morts?… Els morts són morts, i el millor que es pot fer és deixar-los en pau!…»",
+    "normal": "Aleshores el titella hauria pogut explicar el que sabia; hauria pogut, vull dir, explicar els {pactes|pacte} vergonyosos que hi havia entre el gos i les fagines; però, recordant que el gos era mort, va pensar de seguida dins seu: «De què serveix acusar els morts?… Els morts són morts, i el millor que es pot fer és deixar-los en pau!…»",
+    "ric": "Aleshores el titella hauria pogut explicar el que sabia; hauria pogut, vull dir, destapar els {pactes|pacte} vergonyosos que hi havia entre el gos i les fagines; però, recordant que el gos ja era {difunt|difunt}, va pensar de seguida dins seu: «De què serveix acusar els morts?… Els morts són morts, i el millor que es pot fer és deixar-los en pau!…»"
    }
   },
   {

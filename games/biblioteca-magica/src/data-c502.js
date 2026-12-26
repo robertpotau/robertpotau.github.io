@@ -231,8 +231,8 @@
    "en": "Akela said nothing. He was thinking of the time that comes to every leader of every pack when his strength goes from him and he gets feebler and feebler, till at last he is killed by the wolves and a new leader comes up--to be killed in his turn.",
    "ca": {
     "facil": "L'Akela no va dir res. Pensava en el moment que arriba a tots els caps de totes les llopades. Les forces se'n van, ell es va afeblint cada cop més, i al final els llops el maten i surt un cap nou. I aquest també serà mort, quan li toqui.",
-    "normal": "L'Akela no va dir res. Pensava en el moment que arriba a tots els caps de totes les llopades, quan les forces l'abandonen i es va afeblint cada vegada més, fins que al final els llops el maten i surt un nou cap... que al seu torn també serà mort.",
-    "ric": "L'Akela va callar. Pensava en l'hora que arriba a tot cabdill de tota llopada, quan la força l'abandona i es va afeblint de mica en mica, fins que els llops l'acaben matant i s'alça un nou cap... que al seu torn també caurà."
+    "normal": "L'Akela no va dir res. Pensava en el moment que arriba a tots els caps de totes les llopades, quan les forces l'abandonen i es va afeblint cada vegada més, fins que al final els llops el maten i surt un nou cap… que al seu torn també serà mort.",
+    "ric": "L'Akela va callar. Pensava en l'hora que arriba a tot cabdill de tota llopada, quan la força l'abandona i es va afeblint de mica en mica, fins que els llops l'acaben matant i s'alça un nou cap… que al seu torn també caurà."
    }
   },
   {
@@ -439,9 +439,9 @@
    "to": "sorpresa",
    "en": "\"But why--but why should any wish to kill me?\" said Mowgli.",
    "ca": {
-    "facil": "«Però per què... per què algú voldria matar-me?», va dir en Mowgli.",
-    "normal": "«Però per què... per què algú voldria matar-me?», va dir en Mowgli.",
-    "ric": "«Però per què... per què hi hauria ningú que em volgués matar?», va preguntar en Mowgli."
+    "facil": "«Però per què… per què algú voldria matar-me?», va dir en Mowgli.",
+    "normal": "«Però per què… per què algú voldria matar-me?», va dir en Mowgli.",
+    "ric": "«Però per què… per què hi hauria ningú que em volgués matar?», va preguntar en Mowgli."
    }
   },
   {
@@ -462,8 +462,8 @@
    "en": "\"That is why,\" he said, shifting his paw on the leaves. \"Not even I can look thee between the eyes, and I was born among men, and I love thee, Little Brother. The others they hate thee because their eyes cannot meet thine; because thou art wise; because thou hast pulled out thorns from their feet--because thou art a man.\"",
    "ca": {
     "facil": "«Per això», va dir, movent la pota damunt les fulles. «Ni tan sols jo et puc mirar als ulls, i vaig néixer entre els homes, i t'estimo, Germanet. Els altres t'odien perquè els seus ulls no poden aguantar els teus. T'odien perquè ets savi. T'odien perquè els has tret les espines de les potes. T'odien perquè ets un home.»",
-    "normal": "«Per això», va dir, movent la pota damunt les fulles. «Ni tan sols jo et puc mirar als ulls, i vaig néixer entre els homes, i t'estimo, Germanet. Els altres t'odien perquè els seus ulls no poden trobar-se amb els teus, perquè ets savi, perquè els has tret les espines de les potes... perquè ets un home.»",
-    "ric": "«Per això», va dir, tot canviant de lloc la pota damunt les fulles. «Ni tan sols jo no puc sostenir-te la mirada, i vaig néixer entre els homes, i t'estimo, Germanet. Els altres t'odien perquè els seus ulls no poden aguantar els teus, perquè ets savi, perquè els has tret les espines de les potes... perquè ets un home.»"
+    "normal": "«Per això», va dir, movent la pota damunt les fulles. «Ni tan sols jo et puc mirar als ulls, i vaig néixer entre els homes, i t'estimo, Germanet. Els altres t'odien perquè els seus ulls no poden trobar-se amb els teus, perquè ets savi, perquè els has tret les espines de les potes… perquè ets un home.»",
+    "ric": "«Per això», va dir, tot canviant de lloc la pota damunt les fulles. «Ni tan sols jo no puc sostenir-te la mirada, i vaig néixer entre els homes, i t'estimo, Germanet. Els altres t'odien perquè els seus ulls no poden aguantar els teus, perquè ets savi, perquè els has tret les espines de les potes… perquè ets un home.»"
    }
   },
   {
@@ -483,9 +483,9 @@
    "to": "tensio",
    "en": "\"What is the Law of the Jungle? Strike first and then give tongue. By thy very carelessness they know that thou art a man. But be wise. It is in my heart that when Akela misses his next kill--and at each hunt it costs him more to pin the buck--the Pack will turn against him and against thee. They will hold a jungle Council at the Rock, and then--and then--I have it!\" said Bagheera, leaping up. \"Go thou down quickly to the men's huts in the valley, and take some of the Red Flower which they grow there, so that when the time comes thou mayest have even a stronger friend than I or Baloo or those of the Pack that love thee. Get the Red Flower.\"",
    "ca": {
-    "facil": "«Quina és la Llei de la Jungla? Primer colpeja i després parla. Només de veure que vius sense pensar, ja saben que ets un home. Però sigues savi. Tinc el pressentiment que, quan l'Akela falli la seva propera caça (i a cada cacera li costa més clavar el cérvol a terra), la Llopada es girarà contra ell i contra tu. Faran un Consell de la jungla a la Roca, i llavors... i llavors... ja ho tinc!», va dir en Bagheera, saltant. «Baixa de pressa a les {cabanes|cabana} dels homes de la vall i porta una mica de la {Flor Vermella|flor_vermella} que hi fan créixer. Així, quan arribi el moment, tindràs un amic encara més fort que jo, que en Baloo i que els de la Llopada que t'estimen. Porta la Flor Vermella.»",
-    "normal": "«Quina és la Llei de la Jungla? Primer colpeja i després parla. Només amb aquest teu viure {a la babalà|ff_a_la_babala} ja saben que ets un home. Però sigues savi. Tinc el pressentiment que, quan l'Akela falli la seva propera caça —i a cada cacera li costa més immobilitzar el cérvol—, la Llopada es girarà contra ell i contra tu. Faran un Consell de la jungla a la Roca, i llavors... i llavors... ja ho tinc!», va dir en Bagheera, tot saltant. «Baixa de pressa a les {cabanes|cabana} dels homes de la vall i porta una mica de la {Flor Vermella|flor_vermella} que hi fan créixer, perquè, quan arribi el moment, tinguis un amic encara més fort que jo, que en Baloo o que els de la Llopada que t'estimen. Porta la Flor Vermella.»",
-    "ric": "«Quina és la Llei de la Jungla? Primer el cop i després la paraula. Només amb el teu viure {a la babalà|ff_a_la_babala} ja saben que ets un home. Però sigues prudent. Em penso que, quan l'Akela falli la seva propera caça —i a cada cacera li costa més immobilitzar el cérvol—, la Llopada es girarà contra ell i contra tu. Convocaran un Consell de la jungla a la Roca, i llavors... i llavors... ja ho tinc!», va exclamar en Bagheera, tot incorporant-se d'un salt. «Baixa de pressa a les {cabanes|cabana} dels homes de la vall, i pren una mica de la {Flor Vermella|flor_vermella} que hi cultiven, perquè, quan sigui l'hora, tinguis un aliat encara més poderós que jo, que en Baloo o que els llops de la Llopada que t'estimen. Porta la Flor Vermella.»"
+    "facil": "«Quina és la Llei de la Jungla? Primer colpeja i després parla. Només de veure que vius sense pensar, ja saben que ets un home. Però sigues savi. Tinc el pressentiment que, quan l'Akela falli la seva propera caça (i a cada cacera li costa més clavar el cérvol a terra), la Llopada es girarà contra ell i contra tu. Faran un Consell de la jungla a la Roca, i llavors… i llavors… ja ho tinc!», va dir en Bagheera, saltant. «Baixa de pressa a les {cabanes|cabana} dels homes de la vall i porta una mica de la {Flor Vermella|flor_vermella} que hi fan créixer. Així, quan arribi el moment, tindràs un amic encara més fort que jo, que en Baloo i que els de la Llopada que t'estimen. Porta la Flor Vermella.»",
+    "normal": "«Quina és la Llei de la Jungla? Primer colpeja i després parla. Només amb aquest teu viure {a la babalà|ff_a_la_babala} ja saben que ets un home. Però sigues savi. Tinc el pressentiment que, quan l'Akela falli la seva propera caça —i a cada cacera li costa més immobilitzar el cérvol—, la Llopada es girarà contra ell i contra tu. Faran un Consell de la jungla a la Roca, i llavors… i llavors… ja ho tinc!», va dir en Bagheera, tot saltant. «Baixa de pressa a les {cabanes|cabana} dels homes de la vall i porta una mica de la {Flor Vermella|flor_vermella} que hi fan créixer, perquè, quan arribi el moment, tinguis un amic encara més fort que jo, que en Baloo o que els de la Llopada que t'estimen. Porta la Flor Vermella.»",
+    "ric": "«Quina és la Llei de la Jungla? Primer el cop i després la paraula. Només amb el teu viure {a la babalà|ff_a_la_babala} ja saben que ets un home. Però sigues prudent. Em penso que, quan l'Akela falli la seva propera caça —i a cada cacera li costa més immobilitzar el cérvol—, la Llopada es girarà contra ell i contra tu. Convocaran un Consell de la jungla a la Roca, i llavors… i llavors… ja ho tinc!», va exclamar en Bagheera, tot incorporant-se d'un salt. «Baixa de pressa a les {cabanes|cabana} dels homes de la vall, i pren una mica de la {Flor Vermella|flor_vermella} que hi cultiven, perquè, quan sigui l'hora, tinguis un aliat encara més poderós que jo, que en Baloo o que els llops de la Llopada que t'estimen. Porta la Flor Vermella.»"
    }
   },
   {
@@ -595,7 +595,7 @@
   },
   "mireu_be_oh_llops": {
    "tipus": "paraula_autor",
-   "categoria": "fórmula",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Mireu bé, oh llops!",
    "en": "Look well, O Wolves!",
@@ -647,7 +647,7 @@
   },
   "pany_trencat": {
    "tipus": "paraula_autor",
-   "categoria": "fórmula",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Pany Trencat",
    "en": "Broken Lock",
@@ -660,7 +660,7 @@
   },
   "toro_que_em_va_comprar": {
    "tipus": "paraula_autor",
-   "categoria": "fórmula",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Toro que em va comprar",
    "en": "the Bull that bought me",

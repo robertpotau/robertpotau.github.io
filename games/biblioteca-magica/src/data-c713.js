@@ -144,7 +144,7 @@
    "ca": {
     "facil": "«Cal que respongui, doncs?», vaig preguntar amb una veu molt {tremolosa|tremolos}. Amb tota aquella {mofa|mofa} notava l'amenaça de mort que tenia al damunt. Les galtes em cremaven i el cor em bategava amb força al pit.",
     "normal": "«Cal que respongui, doncs?», vaig preguntar amb una veu molt {tremolosa|tremolos}. Tota aquella xerrada plena de {mofa|mofa} em feia sentir l'amenaça de mort que penjava damunt meu, i les galtes em cremaven i el cor em bategava dolorosament dins el pit.",
-    "ric": "«Haig de respondre, doncs?», vaig preguntar amb una veu molt {tremolosa|tremolos}. Rere aquell to de {mofa|mofa} sentia l'amenaça de mort que penjava damunt meu, i les galtes em ardien i el cor em bategava amb dolor dins el pit."
+    "ric": "«He de respondre, doncs?», vaig preguntar amb una veu molt {tremolosa|tremolos}. Rere aquell to de {mofa|mofa} sentia l'amenaça de mort que penjava damunt meu, i les galtes em ardien i el cor em bategava amb dolor dins el pit."
    }
   },
   {

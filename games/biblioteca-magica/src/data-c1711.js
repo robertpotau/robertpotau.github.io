@@ -450,9 +450,9 @@
    "to": "emotiu",
    "en": "\"Yes,\" said Scrooge. \"That is my name, and I fear it may not be pleasant to you. Allow me to ask your pardon. And will you have the goodness\"--here Scrooge whispered in his ear.",
    "ca": {
-    "facil": "«Sí», va dir en Scrooge. «Aquest és el meu nom, i temo que no li sigui gaire agradable. Permeti que li demani perdó. I tindria la bondat de...» En aquest punt en Scrooge li va xiuxiuejar {a cau d'orella|a_cau_dorella}.",
-    "normal": "«Sí», va dir en Scrooge. «Aquest és el meu nom, i temo que no li sigui gaire agradable. Permeti que li demani perdó. I tindria la bondat de...» En aquest punt en Scrooge li va xiuxiuejar {a cau d'orella|a_cau_dorella}.",
-    "ric": "«Sí», va dir en Scrooge. «Aquest és el meu nom, i temo que no li sigui plaent. Permeti que li demani perdó. I tindria la bondat de...» En aquest punt en Scrooge li va xiuxiuejar una xifra {a cau d'orella|a_cau_dorella}."
+    "facil": "«Sí», va dir en Scrooge. «Aquest és el meu nom, i temo que no li sigui gaire agradable. Permeti que li demani perdó. I tindria la bondat de…» En aquest punt en Scrooge li va xiuxiuejar {a cau d'orella|a_cau_dorella}.",
+    "normal": "«Sí», va dir en Scrooge. «Aquest és el meu nom, i temo que no li sigui gaire agradable. Permeti que li demani perdó. I tindria la bondat de…» En aquest punt en Scrooge li va xiuxiuejar {a cau d'orella|a_cau_dorella}.",
+    "ric": "«Sí», va dir en Scrooge. «Aquest és el meu nom, i temo que no li sigui plaent. Permeti que li demani perdó. I tindria la bondat de…» En aquest punt en Scrooge li va xiuxiuejar una xifra {a cau d'orella|a_cau_dorella}."
    }
   },
   {
@@ -483,9 +483,9 @@
    "to": "emotiu",
    "en": "\"My dear sir,\" said the other, shaking hands with him. \"I don't know what to say to such munifi--\"",
    "ca": {
-    "facil": "«Estimat senyor», va dir l'altre, donant-li la mà. «No sé què dir davant tanta generositat...»",
-    "normal": "«{Benvolgut|benvolgut} senyor», va dir l'altre, donant-li la mà. «No sé què dir davant tanta {munificència|munificencia}...»",
-    "ric": "«{Benvolgut|benvolgut} senyor», va dir l'altre, estrenyent-li la mà. «No sé què dir davant tanta {munificència|munificencia}...»"
+    "facil": "«Estimat senyor», va dir l'altre, donant-li la mà. «No sé què dir davant tanta generositat…»",
+    "normal": "«{Benvolgut|benvolgut} senyor», va dir l'altre, donant-li la mà. «No sé què dir davant tanta {munificència|munificencia}…»",
+    "ric": "«{Benvolgut|benvolgut} senyor», va dir l'altre, estrenyent-li la mà. «No sé què dir davant tanta {munificència|munificencia}…»"
    }
   },
   {

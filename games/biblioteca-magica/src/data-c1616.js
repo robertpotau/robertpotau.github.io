@@ -32,9 +32,9 @@
    "to": "sorpresa",
    "en": "Ve lo dirò io, miei cari e piccoli lettori: la sorpresa fu che a Pinocchio, svegliandosi, gli venne fatto naturalmente di grattarsi il capo; e nel grattarsi il capo si accòrse...",
    "ca": {
-    "facil": "Us ho diré jo, estimats lectors petits. En Pinotxo es va despertar i, com és natural, es va gratar el cap. I, mentre es gratava el cap, es va adonar d'una cosa...",
-    "normal": "Us ho diré jo, estimats i petits lectors: la sorpresa va ser que en Pinotxo, en despertar-se, va anar a gratar-se el cap, com és natural; i, tot gratant-se'l, es va adonar...",
-    "ric": "Us ho diré jo, estimats lectorets: la sorpresa va ser que en Pinotxo, tot just desvetllat, es va gratar el cap sense pensar-hi, com és ben natural; i, mentre es gratava el cap, va caure en el compte..."
+    "facil": "Us ho diré jo, estimats lectors petits. En Pinotxo es va despertar i, com és natural, es va gratar el cap. I, mentre es gratava el cap, es va adonar d'una cosa…",
+    "normal": "Us ho diré jo, estimats i petits lectors: la sorpresa va ser que en Pinotxo, en despertar-se, va anar a gratar-se el cap, com és natural; i, tot gratant-se'l, es va adonar…",
+    "ric": "Us ho diré jo, estimats lectorets: la sorpresa va ser que en Pinotxo, tot just desvetllat, es va gratar el cap sense pensar-hi, com és ben natural; i, mentre es gratava el cap, va caure en el compte…"
    }
   },
   {
@@ -109,9 +109,9 @@
    "to": "tensio",
    "en": "— Sono malato, Marmottina mia, molto malato.... e malato d'una malattia che mi fa paura! te ne intendi tu del polso?",
    "ca": {
-    "facil": "«Estic malalt, Marmoteta meva, molt malalt... Tinc una malaltia que em fa por! Hi entens, tu, de prendre el pols?»",
-    "normal": "«Estic malalt, Marmoteta meva, molt malalt... i d'una malaltia que em fa por! Tu hi entens, de prendre el pols?»",
-    "ric": "«Estic malalt, Marmoteta meva, malalt de mort... i d'un mal que em fa tremolar! Tu hi entens, en això de prendre el pols?»"
+    "facil": "«Estic malalt, Marmoteta meva, molt malalt… Tinc una malaltia que em fa por! Hi entens, tu, de prendre el pols?»",
+    "normal": "«Estic malalt, Marmoteta meva, molt malalt… i d'una malaltia que em fa por! Tu hi entens, de prendre el pols?»",
+    "ric": "«Estic malalt, Marmoteta meva, malalt de mort… i d'un mal que em fa tremolar! Tu hi entens, en això de prendre el pols?»"
    }
   },
   {
@@ -153,9 +153,9 @@
    "to": "trist",
    "en": "— Amico mio, mi dispiace doverti dare una cattiva notizia!...",
    "ca": {
-    "facil": "«Amic meu, em sap greu haver-te de donar una mala notícia!...»",
-    "normal": "«Amic meu, em sap greu haver-te de donar una mala notícia!...»",
-    "ric": "«Amic meu, em sap molt de greu haver de portar-te una mala nova!...»"
+    "facil": "«Amic meu, em sap greu haver-te de donar una mala notícia!…»",
+    "normal": "«Amic meu, em sap greu haver-te de donar una mala notícia!…»",
+    "ric": "«Amic meu, em sap molt de greu haver de portar-te una mala nova!…»"
    }
   },
   {
@@ -219,9 +219,9 @@
    "to": "trist",
    "en": "— Allora te la spiegherò io; — soggiunse la Marmottina — sappi dunque, che fra due o tre ore tu non sarai più nè un burattino, nè un ragazzo....",
    "ca": {
-    "facil": "«Doncs t'ho explicaré jo», va afegir la Marmoteta. «Has de saber que d'aquí a dues o tres hores ja no seràs ni titella ni nen...»",
-    "normal": "«Aleshores te l'explicaré jo», va afegir la Marmoteta. «Has de saber, doncs, que d'aquí a dues o tres hores no seràs ni un titella ni un nen...»",
-    "ric": "«Doncs te l'explicaré jo», va afegir la Marmoteta, «perquè has de saber que d'aquí a dues o tres hores no seràs ni titella ni minyó...»"
+    "facil": "«Doncs t'ho explicaré jo», va afegir la Marmoteta. «Has de saber que d'aquí a dues o tres hores ja no seràs ni titella ni nen…»",
+    "normal": "«Aleshores te l'explicaré jo», va afegir la Marmoteta. «Has de saber, doncs, que d'aquí a dues o tres hores no seràs ni un titella ni un nen…»",
+    "ric": "«Doncs te l'explicaré jo», va afegir la Marmoteta, «perquè has de saber que d'aquí a dues o tres hores no seràs ni titella ni minyó…»"
    }
   },
   {
@@ -296,9 +296,9 @@
    "to": "tensio",
    "en": "— Ma la colpa non è mia: la colpa, credilo, Marmottina, è tutta di Lucignolo!...",
    "ca": {
-    "facil": "«Però la culpa no és meva. La culpa, creu-me, Marmoteta, és tota d'en Ble!...»",
-    "normal": "«Però la culpa no és meva: la culpa, creu-me, Marmoteta, és tota d'en Ble!...»",
-    "ric": "«Però jo no en tinc la culpa: la culpa, creu-me, Marmoteta, és tota d'en Ble!...»"
+    "facil": "«Però la culpa no és meva. La culpa, creu-me, Marmoteta, és tota d'en Ble!…»",
+    "normal": "«Però la culpa no és meva: la culpa, creu-me, Marmoteta, és tota d'en Ble!…»",
+    "ric": "«Però jo no en tinc la culpa: la culpa, creu-me, Marmoteta, és tota d'en Ble!…»"
    }
   },
   {
@@ -318,9 +318,9 @@
    "to": "trist",
    "en": "— Un mio compagno di scuola. Io volevo tornare a casa: io volevo essere ubbidiente: io volevo seguitare a studiare e a farmi onore.... ma Lucignolo mi disse: — «Perchè vuoi tu annoiarti a studiare? perchè vuoi andare alla scuola?... Vieni piuttosto con me, nel Paese dei balocchi: lì non studieremo più; lì ci divertiremo dalla mattina alla sera e staremo sempre allegri.»",
    "ca": {
-    "facil": "«Un company meu d'escola. Jo volia tornar a casa. Volia ser obedient. Volia seguir estudiant i fer-me honor... però en Ble em va dir: “Per què t'has d'avorrir estudiant? Per què vols anar a escola? Vine amb mi, millor, al País de les Joguines: allà no estudiarem mai més. Allà ens divertirem de matí a vespre i estarem sempre contents.”»",
-    "normal": "«Un company meu d'escola. Jo volia tornar a casa; jo volia ser obedient; jo volia seguir estudiant i fer-me honor... però en Ble em va dir: “Per què t'has d'avorrir estudiant? Per què vols anar a escola?... Vine més aviat amb mi, al País de les Joguines: allà no estudiarem més; allà ens divertirem de matí a vespre i estarem sempre contents.”»",
-    "ric": "«Un company meu d'escola. Jo volia tornar a casa, jo volia ser obedient, jo volia continuar els estudis i fer-me honor... però en Ble em va dir: “Per què t'has d'avorrir estudiant? Per què vols anar a escola?... Vine més aviat amb mi al País de les Joguines: allà no estudiarem mai més; allà ens divertirem de matí a vespre i viurem sempre de festa.”»"
+    "facil": "«Un company meu d'escola. Jo volia tornar a casa. Volia ser obedient. Volia seguir estudiant i fer-me honor… però en Ble em va dir: “Per què t'has d'avorrir estudiant? Per què vols anar a escola? Vine amb mi, millor, al País de les Joguines: allà no estudiarem mai més. Allà ens divertirem de matí a vespre i estarem sempre contents.”»",
+    "normal": "«Un company meu d'escola. Jo volia tornar a casa; jo volia ser obedient; jo volia seguir estudiant i fer-me honor… però en Ble em va dir: “Per què t'has d'avorrir estudiant? Per què vols anar a escola?… Vine més aviat amb mi, al País de les Joguines: allà no estudiarem més; allà ens divertirem de matí a vespre i estarem sempre contents.”»",
+    "ric": "«Un company meu d'escola. Jo volia tornar a casa, jo volia ser obedient, jo volia continuar els estudis i fer-me honor… però en Ble em va dir: “Per què t'has d'avorrir estudiant? Per què vols anar a escola?… Vine més aviat amb mi al País de les Joguines: allà no estudiarem mai més; allà ens divertirem de matí a vespre i viurem sempre de festa.”»"
    }
   },
   {
@@ -340,9 +340,9 @@
    "to": "trist",
    "en": "— Perchè?... perchè, Marmottina mia, io sono un burattino senza giudizio.... e senza cuore. Oh! se avessi avuto un zinzino di cuore, non avrei mai abbandonata quella buona Fata, che mi voleva bene come una mamma e che aveva fatto tanto per me!... e a quest'ora non sarei più un burattino.... ma sarei invece un ragazzino ammodo, come ce n'è tanti! Oh!... ma se incontro Lucignolo, guai a lui! Gliene voglio dire un sacco e una sporta. —",
    "ca": {
-    "facil": "«Per què?... Perquè, Marmoteta meva, jo soc un titella sense seny... i sense cor. Ai, si hagués tingut una {engruna|engruna} de cor, mai no hauria deixat aquella bona Fada, que m'estimava com una mare i que havia fet tant per mi! I ara ja no seria un titella... sinó un nen {assenyat|assenyat}, com n'hi ha tants! Ai!... Però si trobo en Ble, pobre d'ell! Tinc ganes de {dir-ne de tots colors|dir_ne_de_tots_colors} a aquell murri!»",
-    "normal": "«Per què?... Perquè, Marmoteta meva, jo soc un titella sense seny... i sense cor. Ai, si hagués tingut una {engruna|engruna} de cor, mai no hauria abandonat aquella bona Fada, que m'estimava com una mare i que havia fet tant per mi!... I ara ja no seria un titella... sinó un nen {assenyat|assenyat}, com n'hi ha tants! Ai!... Però si trobo en Ble, pobre d'ell! Vull {dir-ne de tots colors|dir_ne_de_tots_colors} a aquell murri.»",
-    "ric": "«Per què?... Perquè, Marmoteta meva, jo soc un titella sense seny... i sense cor. Ai, si hagués tingut una {engruna|engruna} de cor, mai no hauria abandonat aquella bona Fada, que em volia com una mare i que havia fet tant per mi!... I ara ja no seria un titella... sinó un nen {assenyat|assenyat}, com n'hi ha tants! Ai!... Però si em trobo en Ble, pobre d'ell! Tinc ganes de {dir-ne de tots colors|dir_ne_de_tots_colors} a aquell murri.»"
+    "facil": "«Per què?… Perquè, Marmoteta meva, jo soc un titella sense seny… i sense cor. Ai, si hagués tingut una {engruna|engruna} de cor, mai no hauria deixat aquella bona Fada, que m'estimava com una mare i que havia fet tant per mi! I ara ja no seria un titella… sinó un nen {assenyat|assenyat}, com n'hi ha tants! Ai!… Però si trobo en Ble, pobre d'ell! Tinc ganes de {dir-ne de tots colors|dir_ne_de_tots_colors} a aquell murri!»",
+    "normal": "«Per què?… Perquè, Marmoteta meva, jo soc un titella sense seny… i sense cor. Ai, si hagués tingut una {engruna|engruna} de cor, mai no hauria abandonat aquella bona Fada, que m'estimava com una mare i que havia fet tant per mi!… I ara ja no seria un titella… sinó un nen {assenyat|assenyat}, com n'hi ha tants! Ai!… Però si trobo en Ble, pobre d'ell! Vull {dir-ne de tots colors|dir_ne_de_tots_colors} a aquell murri.»",
+    "ric": "«Per què?… Perquè, Marmoteta meva, jo soc un titella sense seny… i sense cor. Ai, si hagués tingut una {engruna|engruna} de cor, mai no hauria abandonat aquella bona Fada, que em volia com una mare i que havia fet tant per mi!… I ara ja no seria un titella… sinó un nen {assenyat|assenyat}, com n'hi ha tants! Ai!… Però si em trobo en Ble, pobre d'ell! Tinc ganes de {dir-ne de tots colors|dir_ne_de_tots_colors} a aquell murri.»"
    }
   },
   {
@@ -439,9 +439,9 @@
    "to": "curiositat",
    "en": "— Che l'amico sia malato della mia medesima malattia? Che abbia anche lui la febbre del ciuchino?... —",
    "ca": {
-    "facil": "«Potser l'amic té la mateixa malaltia que jo? Potser també té la febre del ruc?...»",
-    "normal": "«Que potser l'amic està malalt de la meva mateixa malaltia? Que potser també té la {febre del ruc|febre_del_ruc}?...»",
-    "ric": "«Que potser l'amic pateix del meu mateix mal? Que potser també ha agafat la {febre del ruc|febre_del_ruc}?...»"
+    "facil": "«Potser l'amic té la mateixa malaltia que jo? Potser també té la febre del ruc?…»",
+    "normal": "«Que potser l'amic està malalt de la meva mateixa malaltia? Que potser també té la {febre del ruc|febre_del_ruc}?…»",
+    "ric": "«Que potser l'amic pateix del meu mateix mal? Que potser també ha agafat la {febre del ruc|febre_del_ruc}?…»"
    }
   },
   {
@@ -549,9 +549,9 @@
    "to": "humor",
    "en": "— Oh! povero Lucignolo!... —",
    "ca": {
-    "facil": "«Ai, pobre Ble!...»",
-    "normal": "«Ai, pobre Ble!...»",
-    "ric": "«Ai, pobret d'en Ble!...»"
+    "facil": "«Ai, pobre Ble!…»",
+    "normal": "«Ai, pobre Ble!…»",
+    "ric": "«Ai, pobret d'en Ble!…»"
    }
   },
   {
@@ -593,9 +593,9 @@
    "to": "humor",
    "en": "— Mai!... e tu?",
    "ca": {
-    "facil": "«Mai!... I tu?»",
-    "normal": "«Mai!... I tu?»",
-    "ric": "«Mai de la vida!... I tu?»"
+    "facil": "«Mai!… I tu?»",
+    "normal": "«Mai!… I tu?»",
+    "ric": "«Mai de la vida!… I tu?»"
    }
   },
   {
@@ -626,9 +626,9 @@
    "to": "humor",
    "en": "— Anche tu?... E qual è l'orecchio che ti duole?",
    "ca": {
-    "facil": "«Tu també?... I quina orella et fa mal?»",
-    "normal": "«Tu també?... I quina és, l'orella que et fa mal?»",
-    "ric": "«Tu també?... I quina és, l'orella que et fa patir?»"
+    "facil": "«Tu també?… I quina orella et fa mal?»",
+    "normal": "«Tu també?… I quina és, l'orella que et fa mal?»",
+    "ric": "«Tu també?… I quina és, l'orella que et fa patir?»"
    }
   },
   {

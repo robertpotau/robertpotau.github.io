@@ -32,9 +32,9 @@
    "to": "calma",
    "en": "While the city lay there so desolate, Akka, the wild goose, and her flock, came flying toward it over Vemmön and Pantarholmen. They were out in the late evening to seek a sleeping place on the islands. They couldn't remain inland because they were disturbed by Smirre Fox wherever they lighted.",
    "ca": {
-    "facil": "La guineu Smirre perseguia les oques pertot arreu. Aquell vespre, l'Akka i el seu estol volaven cap a la ciutat. Buscaven una illa per dormir. A terra ferma no es podien quedar, perquè en Smirre les molestava on fos que es posessin.",
-    "normal": "Mentre la ciutat estava tan deserta, l'Akka, l'oca salvatge, i el seu estol hi arribaven volant per damunt de Vemmön i de Pantarholmen. Eren fora tan tard per buscar un lloc on dormir a les illes, perquè a terra ferma la guineu Smirre, que les perseguia pertot arreu, les destorbava on fos que es posessin.",
-    "ric": "Mentre la ciutat restava així, muda i buida, l'Akka i el seu estol hi arribaven aletejant per damunt de Vemmön i de Pantarholmen. Voltaven tan de vespre a la recerca d'un jaç per passar la nit a les illes, perquè terra endins la guineu Smirre, que les empaitava pertot arreu, no les deixava reposar enlloc."
+    "facil": "La guineu Smirre perseguia les oques per tot arreu. Aquell vespre, l'Akka i el seu estol volaven cap a la ciutat. Buscaven una illa per dormir. A terra ferma no es podien quedar, perquè en Smirre les molestava on fos que es posessin.",
+    "normal": "Mentre la ciutat estava tan deserta, l'Akka, l'oca salvatge, i el seu estol hi arribaven volant per damunt de Vemmön i de Pantarholmen. Eren fora tan tard per buscar un lloc on dormir a les illes, perquè a terra ferma la guineu Smirre, que les perseguia per tot arreu, les destorbava on fos que es posessin.",
+    "ric": "Mentre la ciutat restava així, muda i buida, l'Akka i el seu estol hi arribaven aletejant per damunt de Vemmön i de Pantarholmen. Voltaven tan de vespre a la recerca d'un jaç per passar la nit a les illes, perquè terra endins la guineu Smirre, que les empaitava per tot arreu, no les deixava reposar enlloc."
    }
   },
   {
@@ -752,7 +752,7 @@
   },
   "claror_lluna": {
    "tipus": "vocabulari",
-   "categoria": "ambient",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "claror de lluna",
    "en": "moonlight",
@@ -765,7 +765,7 @@
   },
   "aventurar": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "aventurar-se",
    "en": "ventured out",
@@ -778,7 +778,7 @@
   },
   "fantasmagoric": {
    "tipus": "vocabulari",
-   "categoria": "ambient",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "fantasmagòric",
    "en": "spook-like",
@@ -791,7 +791,7 @@
   },
   "illot": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "illot",
    "en": "islet",
@@ -804,7 +804,7 @@
   },
   "cuirassat": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "cuirassat",
    "en": "armour-clad battleship",
@@ -817,7 +817,7 @@
   },
   "xemeneia": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "xemeneia",
    "en": "smokestack",
@@ -830,7 +830,7 @@
   },
   "drassana": {
    "tipus": "vocabulari",
-   "categoria": "llocs",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "drassana",
    "en": "warship dock, shipyard",
@@ -843,7 +843,7 @@
   },
   "fortificacio": {
    "tipus": "vocabulari",
-   "categoria": "llocs",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "fortificació",
    "en": "fortification",
@@ -856,7 +856,7 @@
   },
   "parallamps": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "parallamps",
    "en": "lightning-rod",
@@ -869,7 +869,7 @@
   },
   "baixant": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "baixant",
    "en": "waterspout",
@@ -882,7 +882,7 @@
   },
   "llambordes": {
    "tipus": "vocabulari",
-   "categoria": "llocs",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "llamborda",
    "en": "round stones",
@@ -895,7 +895,7 @@
   },
   "pedestal": {
    "tipus": "vocabulari",
-   "categoria": "llocs",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "pedestal",
    "en": "pedestal",
@@ -908,7 +908,7 @@
   },
   "fornit": {
    "tipus": "vocabulari",
-   "categoria": "persones",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "fornit",
    "en": "brawny",
@@ -921,7 +921,7 @@
   },
   "tricorni": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "tricorni",
    "en": "three-cornered hat",
@@ -934,7 +934,7 @@
   },
   "nas_aquili": {
    "tipus": "vocabulari",
-   "categoria": "persones",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "aquilí",
    "en": "hooked nose",
@@ -947,7 +947,7 @@
   },
   "descarat": {
    "tipus": "vocabulari",
-   "categoria": "persones",
+   "categoria": "adjectiu",
    "dificultat": 1,
    "lema": "descarat",
    "en": "audacious, impudent",
@@ -960,7 +960,7 @@
   },
   "rabassut": {
    "tipus": "vocabulari",
-   "categoria": "persones",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "rabassut",
    "en": "thick-set",
@@ -973,7 +973,7 @@
   },
   "envernissat": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "envernissar",
    "en": "varnished",
@@ -986,7 +986,7 @@
   },
   "guardiola": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "guardiola",
    "en": "poor-box",
@@ -999,7 +999,7 @@
   },
   "ressonant": {
    "tipus": "vocabulari",
-   "categoria": "ambient",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "ressonant",
    "en": "resonant",
@@ -1012,7 +1012,7 @@
   },
   "grinyolar": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "grinyolar",
    "en": "creaked",
@@ -1025,7 +1025,7 @@
   },
   "contramestre": {
    "tipus": "vocabulari",
-   "categoria": "persones",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "contramestre",
    "en": "boatswain",
@@ -1038,7 +1038,7 @@
   },
   "sagrista": {
    "tipus": "vocabulari",
-   "categoria": "persones",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "sagristà",
    "en": "sexton",
@@ -1051,7 +1051,7 @@
   },
   "corcat": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "corcat",
    "en": "mouldy",
@@ -1064,7 +1064,7 @@
   },
   "darsena": {
    "tipus": "vocabulari",
-   "categoria": "llocs",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "dàrsena",
    "en": "harbour basin",
@@ -1077,7 +1077,7 @@
   },
   "maqueta": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "maqueta",
    "en": "model",
@@ -1090,7 +1090,7 @@
   },
   "eixarcia": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "eixàrcia",
    "en": "ropes",
@@ -1103,7 +1103,7 @@
   },
   "fragata": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "fragata",
    "en": "frigate",
@@ -1116,7 +1116,7 @@
   },
   "torpediner": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "torpediner",
    "en": "torpedo boat",
@@ -1129,7 +1129,7 @@
   },
   "arsenal": {
    "tipus": "vocabulari",
-   "categoria": "llocs",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "arsenal",
    "en": "arsenal",
@@ -1142,7 +1142,7 @@
   },
   "amarrar": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "amarrar",
    "en": "moored",
@@ -1155,7 +1155,7 @@
   },
   "mascaro": {
    "tipus": "vocabulari",
-   "categoria": "objectes",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "mascaró de proa",
    "en": "galley model",
@@ -1168,7 +1168,7 @@
   },
   "encongir": {
    "tipus": "verb",
-   "categoria": "accio",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "encongir-se",
    "en": "shrivelled up",

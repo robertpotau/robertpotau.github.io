@@ -87,9 +87,9 @@
    "to": "trist",
    "en": "— Il Grillo-parlante aveva ragione. Ho fatto male a rivoltarmi al mio babbo e a fuggire di casa.... Se il mio babbo fosse qui ora non mi troverei a morire di sbadigli! Oh! che brutta malattia che è la fame! —",
    "ca": {
-    "facil": "«El Grill Parlador tenia raó. Vaig fer mal fet de revoltar-me contra el meu pare i de fugir de casa... Si el meu pare fos aquí, ara no em moriria de badalls! Ai, quina malaltia més lletja, la gana!»",
-    "normal": "«El Grill Parlador tenia raó. Vaig fer mal fet de revoltar-me contra el meu pare i de fugir de casa... Si el meu pare fos aquí ara, no em trobaria a punt de morir de badalls! Oh! Quina malaltia més lletja que és la gana!»",
-    "ric": "«El Grill Parlador tenia tota la raó. Vaig fer molt mal fet de revoltar-me contra el meu pare i d'escapar-me de casa... Si el meu pare fos aquí ara, no em veuria morir de badalls! Oh! Quina malaltia més maleïda que és la gana!»"
+    "facil": "«El Grill Parlador tenia raó. Vaig fer mal fet de revoltar-me contra el meu pare i de fugir de casa… Si el meu pare fos aquí, ara no em moriria de badalls! Ai, quina malaltia més lletja, la gana!»",
+    "normal": "«El Grill Parlador tenia raó. Vaig fer mal fet de revoltar-me contra el meu pare i de fugir de casa… Si el meu pare fos aquí ara, no em trobaria a punt de morir de badalls! Oh! Quina malaltia més lletja que és la gana!»",
+    "ric": "«El Grill Parlador tenia tota la raó. Vaig fer molt mal fet de revoltar-me contra el meu pare i d'escapar-me de casa… Si el meu pare fos aquí ara, no em veuria morir de badalls! Oh! Quina malaltia més maleïda que és la gana!»"
    }
   },
   {
@@ -120,9 +120,9 @@
    "to": "alegre",
    "en": "— E ora come dovrò cuocerlo? Ne farò una frittata?... No, è meglio cuocerlo nel piatto!... o non sarebbe più saporito se lo friggessi in padella? O se invece lo cuocessi a uso uovo a bere? No, la più lesta di tutte è di cuocerlo nel piatto o nel tegamino: ho troppa voglia di mangiarmelo! —",
    "ca": {
-    "facil": "«I ara com el cuinaré? En faré una truita?... No, millor fer-lo al plat!... O no seria més bo fregit a la paella? O potser passat per aigua? No, el més ràpid és fer-lo al plat o a la {paelleta|paelleta}: tinc massa ganes de menjar-me'l!»",
-    "normal": "«I ara com l'he de coure? En faré una truita?... No, més val coure'l al plat!... O no seria més saborós si el fregís a la paella? O si, en canvi, el cuinés com un {ou passat per aigua|ou_passat_per_aigua}? No, el més llest de tot és coure'l al plat o a la {paelleta|paelleta}: tinc massa ganes de menjar-me'l!»",
-    "ric": "«I ara com l'haig de coure? En faré una truita?... No, val més coure'l al plat!... O no seria més saborós si el fregís a la paella? O si, en canvi, el cuinés com un {ou passat per aigua|ou_passat_per_aigua}? No, el més llest de tot és coure'l al plat o a la paelleta: tinc massa ganes de menjar-me'l!»"
+    "facil": "«I ara com el cuinaré? En faré una truita?… No, millor fer-lo al plat!… O no seria més bo fregit a la paella? O potser passat per aigua? No, el més ràpid és fer-lo al plat o a la {paelleta|paelleta}: tinc massa ganes de menjar-me'l!»",
+    "normal": "«I ara com l'he de coure? En faré una truita?… No, més val coure'l al plat!… O no seria més saborós si el fregís a la paella? O si, en canvi, el cuinés com un {ou passat per aigua|ou_passat_per_aigua}? No, el més llest de tot és coure'l al plat o a la {paelleta|paelleta}: tinc massa ganes de menjar-me'l!»",
+    "ric": "«I ara com l'he de coure? En faré una truita?… No, val més coure'l al plat!… O no seria més saborós si el fregís a la paella? O si, en canvi, el cuinés com un {ou passat per aigua|ou_passat_per_aigua}? No, el més llest de tot és coure'l al plat o a la paelleta: tinc massa ganes de menjar-me'l!»"
    }
   },
   {
@@ -131,9 +131,9 @@
    "to": "tensio",
    "en": "Detto fatto, pose un tegamino sopra un caldano pieno di brace accesa: messe nel tegamino, invece d'olio o di burro, un po' d'acqua: e quando l'acqua principiò a fumare, tac!... spezzò il guscio dell'uovo, e fece l'atto di scodellarvelo dentro.",
    "ca": {
-    "facil": "Dit i fet, va posar una paelleta sobre un {braser|braser} ple de brases enceses. En lloc d'oli o de mantega, hi va posar una mica d'aigua. Quan l'aigua va començar a fumejar, zas!... va trencar la closca de l'ou i va fer el gest de buidar-lo a dins.",
-    "normal": "Dit i fet, va posar una {paelleta|paelleta} sobre un {braser|braser} ple de brases enceses; hi va posar, en lloc d'oli o de mantega, una mica d'aigua; i quan l'aigua va començar a fumejar, zas!... va trencar la closca de l'ou i va fer el gest de buidar-lo a dins.",
-    "ric": "Dit i fet, va col·locar una {paelleta|paelleta} damunt d'un {braser|braser} ple de brases roents; hi va abocar, en lloc d'oli o de mantega, una mica d'aigua; i quan l'aigua va començar a fumejar, zas!... va esquerdar la closca de l'ou i va fer el gest de buidar-lo a dins."
+    "facil": "Dit i fet, va posar una paelleta sobre un {braser|braser} ple de brases enceses. En lloc d'oli o de mantega, hi va posar una mica d'aigua. Quan l'aigua va començar a fumejar, zas!… va trencar la closca de l'ou i va fer el gest de buidar-lo a dins.",
+    "normal": "Dit i fet, va posar una {paelleta|paelleta} sobre un {braser|braser} ple de brases enceses; hi va posar, en lloc d'oli o de mantega, una mica d'aigua; i quan l'aigua va començar a fumejar, zas!… va trencar la closca de l'ou i va fer el gest de buidar-lo a dins.",
+    "ric": "Dit i fet, va col·locar una {paelleta|paelleta} damunt d'un {braser|braser} ple de brases roents; hi va abocar, en lloc d'oli o de mantega, una mica d'aigua; i quan l'aigua va començar a fumejar, zas!… va esquerdar la closca de l'ou i va fer el gest de buidar-lo a dins."
    }
   },
   {
@@ -186,9 +186,9 @@
    "to": "trist",
    "en": "— Eppure il Grillo-parlante aveva ragione! Se non fossi scappato di casa e se il mio babbo fosse qui, ora non mi troverei a morire di fame. Eh! che brutta malattia che è la fame!... —",
    "ca": {
-    "facil": "«I tanmateix el Grill Parlador tenia raó! Si no m'hagués escapat de casa i el meu pare fos aquí, ara no em moriria de gana. Ai, quina malaltia més lletja, la gana!...»",
-    "normal": "«I tanmateix el Grill Parlador tenia raó! Si no hagués fugit de casa i el meu pare fos aquí, ara no em moriria de gana. Ai, quina malaltia més lletja que és la gana!...»",
-    "ric": "«I pensar que el Grill Parlador tenia tota la raó! Si no m'hagués escapat de casa i el meu pare fos aquí, ara no em veuria morir de gana. Ai, quina malaltia més maleïda que és la gana!...»"
+    "facil": "«I tanmateix el Grill Parlador tenia raó! Si no m'hagués escapat de casa i el meu pare fos aquí, ara no em moriria de gana. Ai, quina malaltia més lletja, la gana!…»",
+    "normal": "«I tanmateix el Grill Parlador tenia raó! Si no hagués fugit de casa i el meu pare fos aquí, ara no em moriria de gana. Ai, quina malaltia més lletja que és la gana!…»",
+    "ric": "«I pensar que el Grill Parlador tenia tota la raó! Si no m'hagués escapat de casa i el meu pare fos aquí, ara no em veuria morir de gana. Ai, quina malaltia més maleïda que és la gana!…»"
    }
   },
   {
@@ -439,9 +439,9 @@
    "to": "trist",
    "en": "— Babbo mio, non posso.... — rispondeva il burattino piangendo e ruzzolandosi per terra.",
    "ca": {
-    "facil": "«Papà meu, no puc...», responia el titella plorant i rebolcant-se per terra.",
-    "normal": "«Papà meu, no puc...», responia el titella plorant i rebolcant-se per terra.",
-    "ric": "«Papà meu, no puc...», responia el titella entre sanglots, rebolcant-se per terra."
+    "facil": "«Papà meu, no puc…», responia el titella plorant i rebolcant-se per terra.",
+    "normal": "«Papà meu, no puc…», responia el titella plorant i rebolcant-se per terra.",
+    "ric": "«Papà meu, no puc…», responia el titella entre sanglots, rebolcant-se per terra."
    }
   },
   {
@@ -549,9 +549,9 @@
    "to": "trist",
    "en": "— Non lo so, babbo, ma credetelo che è stata una nottata d'inferno, e me ne ricorderò fin che campo. Tonava, balenava e io avevo una gran fame, e allora il Grillo-parlante mi disse: «Ti sta bene: sei stato cattivo e te lo meriti» e io gli dissi: «Bada, Grillo!...» e lui mi disse: «Tu sei un burattino e hai la testa di legno» e io gli tirai un manico di martello, e lui morì, ma la colpa fu sua, perchè io non volevo ammazzarlo, prova ne sia, che messi un tegamino sulla brace accesa del caldano, ma il pulcino scappò fuori e disse: «Arrivedella,... e tanti saluti a casa.» E la fame cresceva sempre, motivo per cui quel vecchino col berretto da notte, affacciandosi alla finestra mi disse: «Fatti sotto e para il cappello» e io con quella catinellata d'acqua sul capo, perchè il chiedere un po' di pane non è vergogna, non è vero? me ne tornai subito a casa, e perchè avevo sempre una gran fame, messi i piedi sul caldano per rasciugarmi, e voi siete tornato, e me li sono trovati bruciati, e intanto la fame l'ho sempre e i piedi non li ho più! ih!... ih!... ih!... ih!... —",
    "ca": {
-    "facil": "«No ho sé, papà, però creu-me: ha estat una nit d'infern i me'n recordaré tota la vida. Tronava, queien llamps i jo tenia molta gana. Llavors el Grill Parlador em va dir: “T'ho mereixes: has estat dolent.” I jo li vaig dir: “Vigila, Grill!” I ell em va dir: “Ets un titella i tens el cap de fusta.” Jo li vaig tirar un mànec de martell i ell va morir. Però la culpa va ser seva, perquè jo no el volia matar. Després vaig posar una paelleta sobre les brases, però el pollet va sortir i em va dir: “Fins a la vista, i molts records a casa”. La gana creixia. Un vellet amb gorra de dormir se'm va assomar a la finestra i em va dir: “Fes-te cap aquí i para el barret”. Em va caure una galleda d'aigua al cap. Perquè demanar pa no és cap vergonya, oi que no? Vaig tornar de seguida a casa i, com que tenia molta gana, vaig posar els peus sobre el braser per eixugar-me. Tu has tornat, i me'ls he trobat cremats. Ara tinc gana i no tinc peus! Ih!... ih!... ih!... ih!...»",
-    "normal": "«No ho sé, papà, però creu-me que ha estat una nit d'infern i me'n recordaré mentre visqui. Tronava, queien llamps i jo tenia molta gana. Llavors el Grill Parlador em va dir: “T'ho has buscat: has estat dolent i t'ho mereixes.” I jo li vaig dir: “Vigila, Grill!...” I ell em va dir: “Ets un titella i tens el cap de fusta.” I jo li vaig tirar un mànec de martell, i ell va morir, però la culpa va ser seva, perquè jo no el volia matar. La prova és que vaig posar una paelleta sobre les brases enceses del braser, però el pollet va sortir i va dir: “Fins a la vista,... i molts records a casa.” I la gana creixia sempre, i per això aquell vellet amb la gorra de dormir, assomant-se a la finestra, em va dir: “Fes-te cap aquí i para el barret.” I jo, amb aquella palangana d'aigua al cap, perquè demanar una mica de pa no és cap vergonya, oi que no? Me'n vaig tornar de seguida a casa i, com que tenia sempre molta gana, vaig posar els peus sobre el braser per eixugar-me. I tu has tornat, i me'ls he trobat cremats. I mentrestant la gana la tinc sempre i els peus ja no els tinc! Ih!... ih!... ih!... ih!...»",
-    "ric": "«No ho sé, papà, però creu-me que ha estat una nit d'infern, i me'n recordaré mentre tingui un alè de vida. Tronava, espurnejaven els llamps i jo tenia una gana ferotge. Llavors el Grill Parlador em va dir: “T'ho has buscat: has estat dolent i t'ho tens ben merescut”. I jo li vaig contestar: “Vigila, Grill!...” I ell em va replicar: “Ets un titella i tens el cap de fusta.” I jo li vaig llançar un mànec de martell, i ell va morir, però la culpa va ser seva, perquè jo no el volia pas matar. La prova és que vaig posar una {paelleta|paelleta} sobre les brases del {braser|braser}, però el pollet va saltar fora i em va dir: “Fins a la vista,... i molts records a casa.” I la gana anava creixent, i per això aquell vellet amb la gorra de dormir, assomant-se a la finestra, em va dir: “Fes-te cap aquí i para el barret.” I jo, amb aquella palangana d'aigua al cap, perquè demanar una mica de pa no és cap vergonya, oi que no? Me'n vaig tornar de seguida a casa i, com que tenia encara molta gana, vaig posar els peus sobre el braser per eixugar-me. I tu has tornat, i me'ls he trobat cremats. I mentrestant la gana la tinc sempre i els peus ja no els tinc! Ih!... ih!... ih!... ih!...»"
+    "facil": "«No ho sé, papà, però creu-me: ha estat una nit d'infern i me'n recordaré tota la vida. Tronava, queien llamps i jo tenia molta gana. Llavors el Grill Parlador em va dir: “T'ho mereixes: has estat dolent.” I jo li vaig dir: “Vigila, Grill!” I ell em va dir: “Ets un titella i tens el cap de fusta.” Jo li vaig tirar un mànec de martell i ell va morir. Però la culpa va ser seva, perquè jo no el volia matar. Després vaig posar una paelleta sobre les brases, però el pollet va sortir i em va dir: “Fins a la vista, i molts records a casa”. La gana creixia. Un vellet amb gorra de dormir se'm va assomar a la finestra i em va dir: “Fes-te cap aquí i para el barret”. Em va caure una galleda d'aigua al cap. Perquè demanar pa no és cap vergonya, oi que no? Vaig tornar de seguida a casa i, com que tenia molta gana, vaig posar els peus sobre el braser per eixugar-me. Tu has tornat, i me'ls he trobat cremats. Ara tinc gana i no tinc peus! Ih!… ih!… ih!… ih!…»",
+    "normal": "«No ho sé, papà, però creu-me que ha estat una nit d'infern i me'n recordaré mentre visqui. Tronava, queien llamps i jo tenia molta gana. Llavors el Grill Parlador em va dir: “T'ho has buscat: has estat dolent i t'ho mereixes.” I jo li vaig dir: “Vigila, Grill!…” I ell em va dir: “Ets un titella i tens el cap de fusta.” I jo li vaig tirar un mànec de martell, i ell va morir, però la culpa va ser seva, perquè jo no el volia matar. La prova és que vaig posar una paelleta sobre les brases enceses del braser, però el pollet va sortir i va dir: “Fins a la vista,… i molts records a casa.” I la gana creixia sempre, i per això aquell vellet amb la gorra de dormir, assomant-se a la finestra, em va dir: “Fes-te cap aquí i para el barret.” I jo, amb aquella palangana d'aigua al cap, perquè demanar una mica de pa no és cap vergonya, oi que no? Me'n vaig tornar de seguida a casa i, com que tenia sempre molta gana, vaig posar els peus sobre el braser per eixugar-me. I tu has tornat, i me'ls he trobat cremats. I mentrestant la gana la tinc sempre i els peus ja no els tinc! Ih!… ih!… ih!… ih!…»",
+    "ric": "«No ho sé, papà, però creu-me que ha estat una nit d'infern, i me'n recordaré mentre tingui un alè de vida. Tronava, espurnejaven els llamps i jo tenia una gana ferotge. Llavors el Grill Parlador em va dir: “T'ho has buscat: has estat dolent i t'ho tens ben merescut”. I jo li vaig contestar: “Vigila, Grill!…” I ell em va replicar: “Ets un titella i tens el cap de fusta.” I jo li vaig llançar un mànec de martell, i ell va morir, però la culpa va ser seva, perquè jo no el volia pas matar. La prova és que vaig posar una {paelleta|paelleta} sobre les brases del {braser|braser}, però el pollet va saltar fora i em va dir: “Fins a la vista,… i molts records a casa.” I la gana anava creixent, i per això aquell vellet amb la gorra de dormir, assomant-se a la finestra, em va dir: “Fes-te cap aquí i para el barret.” I jo, amb aquella palangana d'aigua al cap, perquè demanar una mica de pa no és cap vergonya, oi que no? Me'n vaig tornar de seguida a casa i, com que tenia encara molta gana, vaig posar els peus sobre el braser per eixugar-me. I tu has tornat, i me'ls he trobat cremats. I mentrestant la gana la tinc sempre i els peus ja no els tinc! Ih!… ih!… ih!… ih!…»"
    }
   },
   {
@@ -604,9 +604,9 @@
    "to": "sorpresa",
    "en": "— Sbucciarle? — replicò Geppetto meravigliato. — Non avrei mai creduto, ragazzo mio, che tu fossi così boccuccia e così schizzinoso di palato. Male! In questo mondo, fin da bambini, bisogna avvezzarsi abboccati e a saper mangiar di tutto, perchè non si sa mai quel che ci può capitare. I casi son tanti!...",
    "ca": {
-    "facil": "«Pelar-les?», va dir en Geppetto, sorprès. «No m'imaginava, fill meu, que fossis tan exigent per menjar. Mal fet! En aquest món, des de petits, cal acostumar-se a menjar de tot, perquè mai se sap què ens pot passar. A la vida passa de tot!...»",
-    "normal": "«Pelar-les?», va replicar en Geppetto, meravellat. «Mai no m'hauria cregut, fill meu, que fossis tan {primmirat|primmirat} i tan delicat de paladar. Mal fet! En aquest món, des de petits, cal acostumar-se a menjar de tot, perquè mai se sap què ens pot passar. {A la vida passa de tot|a_la_vida_passa_de_tot}!...»",
-    "ric": "«Pelar-les?», va replicar en Geppetto, estupefacte. «No m'hauria pensat mai, fill meu, que fossis tan {primmirat|primmirat} ni tan exigent de paladar. Mal fet! En aquest món, des de ben petits, cal avesar-se a no fer ascos a res i a menjar de tot, perquè mai se sap què ens pot caure al damunt. {A la vida passa de tot|a_la_vida_passa_de_tot}!...»"
+    "facil": "«Pelar-les?», va dir en Geppetto, sorprès. «No m'imaginava, fill meu, que fossis tan exigent per menjar. Mal fet! En aquest món, des de petits, cal acostumar-se a menjar de tot, perquè mai se sap què ens pot passar. A la vida passa de tot!…»",
+    "normal": "«Pelar-les?», va replicar en Geppetto, meravellat. «Mai no m'hauria cregut, fill meu, que fossis tan {primmirat|primmirat} i tan delicat de paladar. Mal fet! En aquest món, des de petits, cal acostumar-se a menjar de tot, perquè mai se sap què ens pot passar. {A la vida passa de tot|a_la_vida_passa_de_tot}!…»",
+    "ric": "«Pelar-les?», va replicar en Geppetto, estupefacte. «No m'hauria pensat mai, fill meu, que fossis tan {primmirat|primmirat} ni tan exigent de paladar. Mal fet! En aquest món, des de ben petits, cal avesar-se a no fer ascos a res i a menjar de tot, perquè mai se sap què ens pot caure al damunt. {A la vida passa de tot|a_la_vida_passa_de_tot}!…»"
    }
   },
   {
@@ -659,9 +659,9 @@
    "to": "divertit",
    "en": "— Ma io il torsolo non lo mangio davvero!... — gridò il burattino rivoltandosi come una vipera.",
    "ca": {
-    "facil": "«Però jo el rosegó no me'l menjo pas!...», va cridar el titella, enfurismat com una serp.",
-    "normal": "«Però jo el rosegó no me'l menjo pas!...», va cridar el titella, revoltant-se com un {escurçó|escurco}.",
-    "ric": "«Però jo el rosegó no me'l menjo pas!...», va cridar el titella, revoltant-se com un {escurçó|escurco}."
+    "facil": "«Però jo el rosegó no me'l menjo pas!…», va cridar el titella, enfurismat com una serp.",
+    "normal": "«Però jo el rosegó no me'l menjo pas!…», va cridar el titella, revoltant-se com un {escurçó|escurco}.",
+    "ric": "«Però jo el rosegó no me'l menjo pas!…», va cridar el titella, revoltant-se com un {escurçó|escurco}."
    }
   },
   {
@@ -670,9 +670,9 @@
    "to": "calm",
    "en": "— Chi lo sa! I casi son tanti!... — ripetè Geppetto, senza riscaldarsi.",
    "ca": {
-    "facil": "«Qui sap! A la vida passa de tot!...», va repetir en Geppetto, sense escalfar-se.",
-    "normal": "«Qui sap! A la vida passa de tot!...», va repetir en Geppetto, sense escalfar-se.",
-    "ric": "«Qui sap! A la vida passa de tot!...», va repetir en Geppetto, sense escalfar-se."
+    "facil": "«Qui sap! A la vida passa de tot!…», va repetir en Geppetto, sense escalfar-se.",
+    "normal": "«Qui sap! A la vida passa de tot!…», va repetir en Geppetto, sense escalfar-se.",
+    "ric": "«Qui sap! A la vida passa de tot!…», va repetir en Geppetto, sense escalfar-se."
    }
   },
   {
@@ -780,9 +780,9 @@
    "to": "calm",
    "en": "— Vedi, dunque, — osservò Geppetto — che avevo ragione io, quando ti dicevo che non bisogna avvezzarsi nè troppo sofistici nè troppo delicati di palato. Caro mio, non si sa mai quel che ci può capitare in questo mondo. I casi son tanti!... —",
    "ca": {
-    "facil": "«Veus?», va dir en Geppetto. «Tenia raó quan et deia que no és bo ser massa exigent amb el menjar. Mai se sap què ens pot passar en aquest món. A la vida passa de tot!...»",
-    "normal": "«Veus, doncs», va observar en Geppetto, «que tenia raó jo quan et deia que no cal acostumar-se a ser ni massa exigent ni massa delicat de paladar. Fill meu, mai se sap què ens pot passar en aquest món. A la vida passa de tot!...»",
-    "ric": "«Veus, doncs», va fer notar en Geppetto, «que jo tenia raó quan et deia que no convé avesar-se a ser ni massa refinat ni massa delicat de paladar. Fill meu, en aquest món mai se sap què ens pot passar. A la vida passa de tot!...»"
+    "facil": "«Veus?», va dir en Geppetto. «Tenia raó quan et deia que no és bo ser massa exigent amb el menjar. Mai se sap què ens pot passar en aquest món. A la vida passa de tot!…»",
+    "normal": "«Veus, doncs», va observar en Geppetto, «que tenia raó jo quan et deia que no cal acostumar-se a ser ni massa exigent ni massa delicat de paladar. Fill meu, mai se sap què ens pot passar en aquest món. A la vida passa de tot!…»",
+    "ric": "«Veus, doncs», va fer notar en Geppetto, «que jo tenia raó quan et deia que no convé avesar-se a ser ni massa refinat ni massa delicat de paladar. Fill meu, en aquest món mai se sap què ens pot passar. A la vida passa de tot!…»"
    }
   }
  ],

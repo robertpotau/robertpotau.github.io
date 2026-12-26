@@ -32,9 +32,9 @@
    "to": "pensatiu",
    "en": "\"I'll wait till the song's over,\" thought Alice, \"and then I'll ring—the—which bell must I ring?\" she went on, very much puzzled by the names. \"I'm not a visitor, and I'm not a servant. There ought to be one marked 'Queen,' you know—\"",
    "ca": {
-    "facil": "«Esperaré que s'acabi la cançó», va pensar l'Alícia, «i després trucaré... però quin timbre he de tocar?», va continuar, molt confosa pels noms. «No soc una visita, ni soc una criada. N'hi hauria d'haver un que digués “Reina”, no trobes?»",
-    "normal": "«Esperaré que s'acabi la cançó», va pensar l'Alícia, «i després trucaré... trucaré... quin timbre he de tocar?», va continuar, molt desconcertada pels noms. «No soc una visita, ni soc una criada. N'hi hauria d'haver un que digués “Reina”, no trobes?»",
-    "ric": "«Esperaré que acabi la cançó», va rumiar l'Alícia, «i després trucaré... trucaré... quin dels dos timbres he de tocar?», va continuar, del tot desconcertada pels noms. «No soc cap visita, ni soc cap criada. N'hi hauria d'haver un amb la inscripció “Reina”, no trobes?»"
+    "facil": "«Esperaré que s'acabi la cançó», va pensar l'Alícia, «i després trucaré… però quin timbre he de tocar?», va continuar, molt confosa pels noms. «No soc una visita, ni soc una criada. N'hi hauria d'haver un que digués “Reina”, no trobes?»",
+    "normal": "«Esperaré que s'acabi la cançó», va pensar l'Alícia, «i després trucaré… trucaré… quin timbre he de tocar?», va continuar, molt desconcertada pels noms. «No soc una visita, ni soc una criada. N'hi hauria d'haver un que digués “Reina”, no trobes?»",
+    "ric": "«Esperaré que acabi la cançó», va rumiar l'Alícia, «i després trucaré… trucaré… quin dels dos timbres he de tocar?», va continuar, del tot desconcertada pels noms. «No soc cap visita, ni soc cap criada. N'hi hauria d'haver un amb la inscripció “Reina”, no trobes?»"
    }
   },
   {
@@ -164,9 +164,9 @@
    "to": "humor",
    "en": "\"Shouldn't do that—shouldn't do that—\" the Frog muttered. \"Vexes it, you know.\" Then he went up and gave the door a kick with one of his great feet. \"You let it alone,\" he panted out, as he hobbled back to his tree, \"and it'll let you alone, you know.\"",
    "ca": {
-    "facil": "«No fer això, no fer això...», va remugar la Granota. «Li enfada, saps?» Després es va acostar i va donar una puntada de peu a la porta amb un dels seus peus enormes. «Tu deixar-la en pau», va dir, tot panteixant, mentre tornava cap a l'arbre, «i ella deixar-te en pau a tu, saps?»",
-    "normal": "«No fer això, no fer això...», va remugar la Granota. «Li enfada, saps?» Després es va acostar i va donar una puntada de peu a la porta amb un dels seus peus enormes. «Tu deixar-la en pau», va dir, tot panteixant, mentre tornava {coixejant|coixejar} cap a l'arbre, «i ella deixar-te en pau a tu, saps?»",
-    "ric": "«No fer això, no fer això...», va remugar la Granota. «Li enfada, saps?» Tot seguit es va acostar i va clavar una puntada de peu a la porta amb una de les seves grans potes. «Tu deixar-la en pau», va dir, panteixant, mentre tornava {coixejant|coixejar} cap a l'arbre, «i ella deixar-te en pau a tu, saps?»"
+    "facil": "«No fer això, no fer això…», va remugar la Granota. «Li enfada, saps?» Després es va acostar i va donar una puntada de peu a la porta amb un dels seus peus enormes. «Tu deixar-la en pau», va dir, tot panteixant, mentre tornava cap a l'arbre, «i ella deixar-te en pau a tu, saps?»",
+    "normal": "«No fer això, no fer això…», va remugar la Granota. «Li enfada, saps?» Després es va acostar i va donar una puntada de peu a la porta amb un dels seus peus enormes. «Tu deixar-la en pau», va dir, tot panteixant, mentre tornava {coixejant|coixejar} cap a l'arbre, «i ella deixar-te en pau a tu, saps?»",
+    "ric": "«No fer això, no fer això…», va remugar la Granota. «Li enfada, saps?» Tot seguit es va acostar i va clavar una puntada de peu a la porta amb una de les seves grans potes. «Tu deixar-la en pau», va dir, panteixant, mentre tornava {coixejant|coixejar} cap a l'arbre, «i ella deixar-te en pau a tu, saps?»"
    }
   },
   {
@@ -571,9 +571,9 @@
    "to": "tensio",
    "en": "In fact it was rather difficult for her to keep in her place while she made her speech: the two Queens pushed her so, one on each side, that they nearly lifted her up into the air: \"I rise to return thanks—\" Alice began: and she really did rise as she spoke, several inches; but she got hold of the edge of the table, and managed to pull herself down again.",
    "ca": {
-    "facil": "De fet, li costava molt quedar-se al seu lloc mentre feia el discurs: les dues Reines l'{empentejaven|empentejar} tant, una a cada costat, que gairebé la van fer volar. «M'alço per donar les gràcies...», va començar l'Alícia, i de debò es va alçar uns quants centímetres mentre ho deia; però es va agafar a la vora de la taula i va aconseguir tornar a baixar.",
-    "normal": "De fet, li era ben difícil mantenir-se al seu lloc mentre feia el discurs: les dues Reines l'{empentejaven|empentejar} tant, una a cada costat, que gairebé la van aixecar en l'aire. «M'alço per donar les gràcies...», va començar l'Alícia, i de debò es va alçar unes quantes polzades mentre ho deia; però va agafar la vora de la taula i es va poder tornar a abaixar.",
-    "ric": "La veritat és que li va costar mantenir-se al seu lloc mentre pronunciava el discurs: les dues Reines l'{empentejaven|empentejar} de tal manera, una a cada costat, que gairebé la van alçar en l'aire. «M'alço per donar les gràcies...», va començar l'Alícia, i de debò es va elevar unes quantes polzades mentre ho deia; però es va aferrar a la vora de la taula i va aconseguir de tornar a baixar."
+    "facil": "De fet, li costava molt quedar-se al seu lloc mentre feia el discurs: les dues Reines l'{empentejaven|empentejar} tant, una a cada costat, que gairebé la van fer volar. «M'alço per donar les gràcies…», va començar l'Alícia, i de debò es va alçar uns quants centímetres mentre ho deia; però es va agafar a la vora de la taula i va aconseguir tornar a baixar.",
+    "normal": "De fet, li era ben difícil mantenir-se al seu lloc mentre feia el discurs: les dues Reines l'{empentejaven|empentejar} tant, una a cada costat, que gairebé la van aixecar en l'aire. «M'alço per donar les gràcies…», va començar l'Alícia, i de debò es va alçar unes quantes polzades mentre ho deia; però va agafar la vora de la taula i es va poder tornar a abaixar.",
+    "ric": "La veritat és que li va costar mantenir-se al seu lloc mentre pronunciava el discurs: les dues Reines l'{empentejaven|empentejar} de tal manera, una a cada costat, que gairebé la van alçar en l'aire. «M'alço per donar les gràcies…», va començar l'Alícia, i de debò es va elevar unes quantes polzades mentre ho deia; però es va aferrar a la vora de la taula i va aconseguir de tornar a baixar."
    }
   },
   {
@@ -670,9 +670,9 @@
    "to": "misteri",
    "en": "The Red Queen made no resistance whatever; only her face grew very small, and her eyes got large and green: and still, as Alice went on shaking her, she kept on growing shorter—and fatter—and softer—and rounder—and—",
    "ca": {
-    "facil": "La Reina Vermella no va oposar cap resistència; només la seva cara es va fer molt petita, i els ulls li van créixer i es van fer verds. I mentre l'Alícia continuava sacsejant-la, ella s'anava fent més baixa, més grassa, més suau, més rodona i...",
-    "normal": "La Reina Vermella no va oposar cap resistència; només la seva cara es va fer molt petita, i els ulls li van créixer i es van fer verds. I mentre l'Alícia continuava sacsejant-la, ella s'anava fent més baixa, més grassa, més suau, més rodona i...",
-    "ric": "La Reina Vermella no va oferir cap resistència; només la seva cara es va fer minúscula, i els ulls li van créixer i es van tornar verds. I mentre l'Alícia continuava sacsejant-la, ella s'anava fent més baixeta, més grassa, més tova, més rodona i..."
+    "facil": "La Reina Vermella no va oposar cap resistència; només la seva cara es va fer molt petita, i els ulls li van créixer i es van fer verds. I mentre l'Alícia continuava sacsejant-la, ella s'anava fent més baixa, més grassa, més suau, més rodona i…",
+    "normal": "La Reina Vermella no va oposar cap resistència; només la seva cara es va fer molt petita, i els ulls li van créixer i es van fer verds. I mentre l'Alícia continuava sacsejant-la, ella s'anava fent més baixa, més grassa, més suau, més rodona i…",
+    "ric": "La Reina Vermella no va oferir cap resistència; només la seva cara es va fer minúscula, i els ulls li van créixer i es van tornar verds. I mentre l'Alícia continuava sacsejant-la, ella s'anava fent més baixeta, més grassa, més tova, més rodona i…"
    }
   },
   {
@@ -681,9 +681,9 @@
    "to": "misteri",
    "en": "—and it really was a kitten, after all.",
    "ca": {
-    "facil": "...i era de debò un {gatet|gatet}, després de tot.",
-    "normal": "...i era de debò un {gatet|gatet}, després de tot.",
-    "ric": "...i era de debò un {gatet|gatet}, després de tot."
+    "facil": "…i era de debò un {gatet|gatet}, després de tot.",
+    "normal": "…i era de debò un {gatet|gatet}, després de tot.",
+    "ric": "…i era de debò un {gatet|gatet}, després de tot."
    }
   }
  ],

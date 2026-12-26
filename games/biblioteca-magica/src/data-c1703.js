@@ -120,9 +120,9 @@
    "to": "tensio",
    "en": "\"Can you--can you sit down?\" asked Scrooge, looking doubtfully at him.",
    "ca": {
-    "facil": "«Pots... pots seure?», va preguntar en Scrooge, mirant-lo amb dubte.",
-    "normal": "«Pots... pots seure?», va preguntar en Scrooge, mirant-lo amb dubte.",
-    "ric": "«Pots... és que pots seure?», va preguntar en Scrooge, mirant-lo amb recel."
+    "facil": "«Pots… pots seure?», va preguntar en Scrooge, mirant-lo amb dubte.",
+    "normal": "«Pots… pots seure?», va preguntar en Scrooge, mirant-lo amb dubte.",
+    "ric": "«Pots… és que pots seure?», va preguntar en Scrooge, mirant-lo amb recel."
    }
   },
   {
@@ -736,9 +736,9 @@
    "to": "por",
    "en": "\"I--I think I'd rather not,\" said Scrooge.",
    "ca": {
-    "facil": "«Jo... jo crec que preferiria que no», va dir en Scrooge.",
-    "normal": "«Jo... jo crec que preferiria que no», va dir en Scrooge.",
-    "ric": "«Jo... jo penso que més aviat ho deixaria córrer», va dir en Scrooge."
+    "facil": "«Jo… jo crec que preferiria que no», va dir en Scrooge.",
+    "normal": "«Jo… jo crec que preferiria que no», va dir en Scrooge.",
+    "ric": "«Jo… jo penso que més aviat ho deixaria córrer», va dir en Scrooge."
    }
   },
   {

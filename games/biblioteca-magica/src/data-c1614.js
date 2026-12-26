@@ -99,8 +99,8 @@
    "en": "— Salvami, Alidoro! Se non mi salvi, son fritto!... —",
    "ca": {
     "facil": "«Salva'm, Alidoro! Si no em salves, estic {fregit|estar_fregit}!»",
-    "normal": "«Salva'm, Alidoro! Si no em salves, estic {fregit|estar_fregit}!...»",
-    "ric": "«Salva'm, Alidoro! Si no em lliures d'aquesta, estic {fregit|estar_fregit}!...»"
+    "normal": "«Salva'm, Alidoro! Si no em salves, estic {fregit|estar_fregit}!…»",
+    "ric": "«Salva'm, Alidoro! Si no em lliures d'aquesta, estic {fregit|estar_fregit}!…»"
    }
   },
   {
@@ -186,9 +186,9 @@
    "to": "calm",
    "en": "— Ero sempre qui disteso sulla spiaggia più morto che vivo, quando il vento mi ha portato da lontano un odorino di frittura. Quell'odorino mi ha stuzzicato l'appetito, e io gli sono andato dietro. Se arrivavo un minuto più tardi!...",
    "ca": {
-    "facil": "«Era estirat a la platja, molt afeblit. De sobte el vent m'ha portat una olor de fregit. M'ha vingut gana i l'he seguida. Si hagués arribat un minut més tard!...»",
-    "normal": "«Era aquí estirat a la platja, esgotat del tot, quan el vent m'ha portat de lluny una oloreta de fregit. Aquella oloreta m'ha {obert la gana|obrir_la_gana} i l'he seguida. Si hagués arribat un minut més tard!...»",
-    "ric": "«Estava aquí mateix, ajagut a la platja, sense forces per bellugar-me, quan el vent m'ha portat de lluny una oloreta de fregit. Aquella oloreta m'ha {obert la gana|obrir_la_gana} i l'he seguida. Si hagués arribat un minut més tard!...»"
+    "facil": "«Era estirat a la platja, molt afeblit. De sobte el vent m'ha portat una olor de fregit. M'ha vingut gana i l'he seguida. Si hagués arribat un minut més tard!…»",
+    "normal": "«Era aquí estirat a la platja, esgotat del tot, quan el vent m'ha portat de lluny una oloreta de fregit. Aquella oloreta m'ha {obert la gana|obrir_la_gana} i l'he seguida. Si hagués arribat un minut més tard!…»",
+    "ric": "«Estava aquí mateix, ajagut a la platja, sense forces per bellugar-me, quan el vent m'ha portat de lluny una oloreta de fregit. Aquella oloreta m'ha {obert la gana|obrir_la_gana} i l'he seguida. Si hagués arribat un minut més tard!…»"
    }
   },
   {
@@ -197,9 +197,9 @@
    "to": "tensio",
    "en": "— Non me lo dire! — urlò Pinocchio che tremava ancora dalla paura. — Non me lo dire! Se tu arrivavi un minuto più tardi, a quest'ora io ero bell'e fritto, mangiato e digerito. Brrr! mi vengono i brividi soltanto a pensarvi!... —",
    "ca": {
-    "facil": "«No m'ho diguis!», va cridar en Pinotxo, que encara tremolava de por. «Si haguessis arribat un minut més tard, ara seria fregit, menjat i digerit. Brrr! Em ve un {calfred|calfred} només de pensar-hi!...»",
-    "normal": "«No m'ho diguis!», va cridar en Pinotxo, que encara tremolava de por. «No m'ho diguis! Si haguessis arribat un minut més tard, a aquestes hores jo ja seria fregit, menjat i digerit. Brrr! Em venen {calfreds|calfred} només de pensar-hi!...»",
-    "ric": "«No m'ho diguis!», va exclamar en Pinotxo, que encara tremolava d'esglai. «No m'ho diguis! Si haguessis arribat un minut més tard, a hores d'ara jo ja seria fregit, empassat i digerit. Brrr! Només de pensar-hi em venen {calfreds|calfred}!...»"
+    "facil": "«No m'ho diguis!», va cridar en Pinotxo, que encara tremolava de por. «Si haguessis arribat un minut més tard, ara seria fregit, menjat i digerit. Brrr! Em ve un {calfred|calfred} només de pensar-hi!…»",
+    "normal": "«No m'ho diguis!», va cridar en Pinotxo, que encara tremolava de por. «No m'ho diguis! Si haguessis arribat un minut més tard, a aquestes hores jo ja seria fregit, menjat i digerit. Brrr! Em venen {calfreds|calfred} només de pensar-hi!…»",
+    "ric": "«No m'ho diguis!», va exclamar en Pinotxo, que encara tremolava d'esglai. «No m'ho diguis! Si haguessis arribat un minut més tard, a hores d'ara jo ja seria fregit, empassat i digerit. Brrr! Només de pensar-hi em venen {calfreds|calfred}!…»"
    }
   },
   {
@@ -241,9 +241,9 @@
    "to": "calm",
    "en": "— Il ragazzo è stato portato da alcuni pescatori in questa capanna, e ora....",
    "ca": {
-    "facil": "«Uns pescadors van portar el noi a aquesta cabana, i ara...»",
-    "normal": "«El noi el van portar uns pescadors a aquesta cabana, i ara....»",
-    "ric": "«Uns pescadors van dur el noi a aquesta cabana, i ara....»"
+    "facil": "«Uns pescadors van portar el noi a aquesta cabana, i ara…»",
+    "normal": "«El noi el van portar uns pescadors a aquesta cabana, i ara…»",
+    "ric": "«Uns pescadors van dur el noi a aquesta cabana, i ara…»"
    }
   },
   {
@@ -252,9 +252,9 @@
    "to": "trist",
    "en": "— Ora sarà morto!... — interruppe Pinocchio, con gran dolore.",
    "ca": {
-    "facil": "«Ara deu ser mort!...», va interrompre en Pinotxo, amb gran dolor.",
-    "normal": "«Ara serà mort!...», va interrompre en Pinotxo, amb gran dolor.",
-    "ric": "«Ara deu ser mort!...», el va interrompre en Pinotxo, desfet de dolor."
+    "facil": "«Ara deu ser mort!…», va interrompre en Pinotxo, amb gran dolor.",
+    "normal": "«Ara serà mort!…», va interrompre en Pinotxo, amb gran dolor.",
+    "ric": "«Ara deu ser mort!…», el va interrompre en Pinotxo, desfet de dolor."
    }
   },
   {
@@ -274,9 +274,9 @@
    "to": "alegre",
    "en": "— Davvero?... davvero?... — gridò il burattino, saltando dall'allegrezza. — Dunque la ferita non era grave?...",
    "ca": {
-    "facil": "«De debò?... De debò?...», va cridar el titella, saltant d'alegria. «Llavors la ferida no era greu?...»",
-    "normal": "«De debò?... De debò?...», va cridar el titella, saltant d'alegria. «Així, la ferida no era greu?...»",
-    "ric": "«De debò?... De debò?...», va exclamar el titella, saltant d'alegria. «Vol dir que la ferida no era greu?...»"
+    "facil": "«De debò?… De debò?…», va cridar el titella, saltant d'alegria. «Llavors la ferida no era greu?…»",
+    "normal": "«De debò?… De debò?…», va cridar el titella, saltant d'alegria. «Així, la ferida no era greu?…»",
+    "ric": "«De debò?… De debò?…», va exclamar el titella, saltant d'alegria. «Vol dir que la ferida no era greu?…»"
    }
   },
   {
@@ -307,9 +307,9 @@
    "to": "calm",
    "en": "— Un suo compagno di scuola: un certo Pinocchio....",
    "ca": {
-    "facil": "«Un company seu d'escola: un tal Pinotxo....»",
-    "normal": "«Un company seu d'escola: un tal Pinotxo....»",
-    "ric": "«Un company seu d'escola: un tal Pinotxo....»"
+    "facil": "«Un company seu d'escola: un tal Pinotxo…»",
+    "normal": "«Un company seu d'escola: un tal Pinotxo…»",
+    "ric": "«Un company seu d'escola: un tal Pinotxo…»"
    }
   },
   {
@@ -384,9 +384,9 @@
    "to": "divertit",
    "en": "— A me mi pare un gran buon figliuolo, pieno di voglia di studiare, obbediente, affezionato al suo babbo e alla sua famiglia.... —",
    "ca": {
-    "facil": "«A mi em sembla un molt bon noi, amb moltes ganes d'estudiar, obedient i que estima el seu pare i la seva família....»",
-    "normal": "«A mi em sembla un molt bon xicot, ple de ganes d'estudiar, obedient, afectuós amb el seu pare i amb tota la família....»",
-    "ric": "«A mi em sembla un noi molt bo, ple d'afany d'estudiar, obedient, afectuós amb el seu pare i amb tota la família....»"
+    "facil": "«A mi em sembla un molt bon noi, amb moltes ganes d'estudiar, obedient i que estima el seu pare i la seva família…»",
+    "normal": "«A mi em sembla un molt bon xicot, ple de ganes d'estudiar, obedient, afectuós amb el seu pare i amb tota la família…»",
+    "ric": "«A mi em sembla un noi molt bo, ple d'afany d'estudiar, obedient, afectuós amb el seu pare i amb tota la família…»"
    }
   },
   {
@@ -439,9 +439,9 @@
    "to": "tensio",
    "en": "— Vi dirò.... senza avvedermene, mi sono strofinato a un muro, che era imbiancato di fresco — rispose il burattino vergognandosi a raccontare che lo avevano infarinato come un pesce, per poi friggerlo in padella.",
    "ca": {
-    "facil": "«Li diré... Sense adonar-me'n, m'he fregat contra una paret que acabaven de pintar de blanc», va respondre el titella. Li feia vergonya dir que l'havien enfarinat com un peix per fregir-lo a la paella.",
-    "normal": "«Li diré...., sense adonar-me'n, m'he fregat contra una paret que acabaven d'{emblanquinar|emblanquinar}», va respondre el titella, avergonyit de contar que l'havien enfarinat com un peix per fregir-lo després a la paella.",
-    "ric": "«Li diré...., sense adonar-me'n, m'he fregat contra una paret que acabaven d'{emblanquinar|emblanquinar}», va respondre el titella, que s'avergonyia de confessar que l'havien enfarinat com un peix per fregir-lo després a la paella."
+    "facil": "«Li diré… Sense adonar-me'n, m'he fregat contra una paret que acabaven de pintar de blanc», va respondre el titella. Li feia vergonya dir que l'havien enfarinat com un peix per fregir-lo a la paella.",
+    "normal": "«Li diré…, sense adonar-me'n, m'he fregat contra una paret que acabaven d'{emblanquinar|emblanquinar}», va respondre el titella, avergonyit de contar que l'havien enfarinat com un peix per fregir-lo després a la paella.",
+    "ric": "«Li diré…, sense adonar-me'n, m'he fregat contra una paret que acabaven d'{emblanquinar|emblanquinar}», va respondre el titella, que s'avergonyia de confessar que l'havien enfarinat com un peix per fregir-lo després a la paella."
    }
   },
   {
@@ -494,9 +494,9 @@
    "to": "tensio",
    "en": "— Come farò a presentarmi alla mia buona Fatina? Che dirà quando mi vedrà?... Vorrà perdonarmi questa seconda birichinata?... Scommetto che non me la perdona!... oh! non me la perdona di certo!... E mi sta il dovere: perchè io sono un monello che prometto sempre di correggermi, e non mantengo mai!... —",
    "ca": {
-    "facil": "«Com me'n sortiré de presentar-me davant la meva bona Fadeta? Què dirà quan em vegi?... Voldrà perdonar-me aquesta segona entremaliadura?... Aposto que no me la perdona!... Oh, segur que no! I m'ho tinc ben merescut: soc un {galifardeu|galifardeu} que sempre promet que s'esmenarà i no ho fa mai!...»",
-    "normal": "«Com me'n sortiré de presentar-me davant la meva bona Fadeta? Què dirà quan em vegi?... Voldrà perdonar-me aquesta segona malifeta?... Aposto que no me la perdona!... Oh, no me la perdona de cap manera!... I m'ho tinc ben merescut: perquè soc un {galifardeu|galifardeu} que sempre promet esmenar-se, i no ho compleix mai!...»",
-    "ric": "«Com tindré cara de presentar-me davant la meva bona Fadeta? Què dirà quan em vegi?... Voldrà perdonar-me aquesta segona malifeta?... Aposto que no me la perdona!... Oh, no, de cap manera!... I ben merescut que ho tinc: perquè soc un {galifardeu|galifardeu} que sempre promet esmenar-se i mai no ho compleix!...»"
+    "facil": "«Com me'n sortiré de presentar-me davant la meva bona Fadeta? Què dirà quan em vegi?… Voldrà perdonar-me aquesta segona entremaliadura?… Aposto que no me la perdona!… Oh, segur que no! I m'ho tinc ben merescut: soc un {galifardeu|galifardeu} que sempre promet que s'esmenarà i no ho fa mai!…»",
+    "normal": "«Com me'n sortiré de presentar-me davant la meva bona Fadeta? Què dirà quan em vegi?… Voldrà perdonar-me aquesta segona malifeta?… Aposto que no me la perdona!… Oh, no me la perdona de cap manera!… I m'ho tinc ben merescut: perquè soc un {galifardeu|galifardeu} que sempre promet esmenar-se, i no ho compleix mai!…»",
+    "ric": "«Com tindré cara de presentar-me davant la meva bona Fadeta? Què dirà quan em vegi?… Voldrà perdonar-me aquesta segona malifeta?… Aposto que no me la perdona!… Oh, no, de cap manera!… I ben merescut que ho tinc: perquè soc un {galifardeu|galifardeu} que sempre promet esmenar-se i mai no ho compleix!…»"
    }
   },
   {
@@ -802,9 +802,9 @@
    "to": "tensio",
    "en": "— Pregate la Fata da parte mia!...",
    "ca": {
-    "facil": "«Demani-ho a la Fada de part meva!...»",
-    "normal": "«Demani-ho a la Fada de part meva!...»",
-    "ric": "«Demani-ho a la Fada de part meva!...»"
+    "facil": "«Demani-ho a la Fada de part meva!…»",
+    "normal": "«Demani-ho a la Fada de part meva!…»",
+    "ric": "«Demani-ho a la Fada de part meva!…»"
    }
   },
   {
@@ -923,9 +923,9 @@
    "to": "calm",
    "en": "— Anche per questa volta ti perdono: — gli disse la Fata — ma guai a te, se me ne fai un'altra delle tue!... —",
    "ca": {
-    "facil": "«Per aquesta vegada també et perdono», li va dir la Fada. «Però ai de tu si me'n fas una altra de les teves!...»",
-    "normal": "«Per aquesta vegada també et perdono», li va dir la Fada, «però ai de tu si me'n fas una altra de les teves!...»",
-    "ric": "«Per aquesta vegada també et perdono», li va dir la Fada, «però ai de tu si me'n fas una altra de les teves!...»"
+    "facil": "«Per aquesta vegada també et perdono», li va dir la Fada. «Però ai de tu si me'n fas una altra de les teves!…»",
+    "normal": "«Per aquesta vegada també et perdono», li va dir la Fada, «però ai de tu si me'n fas una altra de les teves!…»",
+    "ric": "«Per aquesta vegada també et perdono», li va dir la Fada, «però ai de tu si me'n fas una altra de les teves!…»"
    }
   },
   {
@@ -978,9 +978,9 @@
    "to": "alegre",
    "en": "Chi non ha veduto la gioia di Pinocchio, a questa notizia tanto sospirata, non potrà mai figurarsela. Tutti i suoi amici e compagni di scuola dovevano essere invitati per il giorno dopo a una gran colazione in casa della Fata, per festeggiare insieme il grande avvenimento: e la Fata aveva fatto preparare dugento tazze di caffè-e-latte e quattrocento panini imburrati di dentro e di fuori. Quella giornata prometteva di riuscire molto bella e molto allegra: ma....",
    "ca": {
-    "facil": "Qui no hagi vist l'alegria d'en Pinotxo davant d'aquesta notícia, no se la podrà imaginar mai. Tots els seus amics i companys d'escola havien de ser convidats l'endemà a un gran esmorzar a casa de la Fada, per celebrar-ho plegats. La Fada havia fet preparar dues-centes tasses de cafè amb llet i quatre-cents panets untats de mantega per dins i per fora. Aquell dia prometia ser molt bonic i molt alegre: però....",
-    "normal": "Qui no hagi vist l'alegria d'en Pinotxo davant d'aquesta notícia tan {anhelada|anhelar}, no se la podrà imaginar mai. Tots els seus amics i companys d'escola havien de ser convidats l'endemà a un gran esmorzar a casa de la Fada, per celebrar plegats el gran esdeveniment: i la Fada havia fet preparar dues-centes tasses de cafè amb llet i quatre-cents panets untats de mantega per dins i per fora. Aquell dia prometia ser molt bonic i molt alegre: però....",
-    "ric": "Qui no hagi vist l'alegria d'en Pinotxo davant d'aquesta notícia tan {anhelada|anhelar}, no se la podrà representar mai. Tots els seus amics i companys d'escola havien de ser convidats l'endemà a un gran esmorzar a casa de la Fada, per celebrar plegats l'esdeveniment: i la Fada havia fet preparar dues-centes tasses de cafè amb llet i quatre-cents panets untats de mantega per dins i per fora. Aquella jornada prometia ser molt bonica i molt alegre: però...."
+    "facil": "Qui no hagi vist l'alegria d'en Pinotxo davant d'aquesta notícia, no se la podrà imaginar mai. Tots els seus amics i companys d'escola havien de ser convidats l'endemà a un gran esmorzar a casa de la Fada, per celebrar-ho plegats. La Fada havia fet preparar dues-centes tasses de cafè amb llet i quatre-cents panets untats de mantega per dins i per fora. Aquell dia prometia ser molt bonic i molt alegre: però…",
+    "normal": "Qui no hagi vist l'alegria d'en Pinotxo davant d'aquesta notícia tan {anhelada|anhelar}, no se la podrà imaginar mai. Tots els seus amics i companys d'escola havien de ser convidats l'endemà a un gran esmorzar a casa de la Fada, per celebrar plegats el gran esdeveniment: i la Fada havia fet preparar dues-centes tasses de cafè amb llet i quatre-cents panets untats de mantega per dins i per fora. Aquell dia prometia ser molt bonic i molt alegre: però…",
+    "ric": "Qui no hagi vist l'alegria d'en Pinotxo davant d'aquesta notícia tan {anhelada|anhelar}, no se la podrà representar mai. Tots els seus amics i companys d'escola havien de ser convidats l'endemà a un gran esmorzar a casa de la Fada, per celebrar plegats l'esdeveniment: i la Fada havia fet preparar dues-centes tasses de cafè amb llet i quatre-cents panets untats de mantega per dins i per fora. Aquella jornada prometia ser molt bonica i molt alegre: però…"
    }
   },
   {

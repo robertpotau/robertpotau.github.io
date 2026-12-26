@@ -43,9 +43,9 @@
    "to": "curiositat",
    "en": "E cominciò a tirare la fune, con la quale lo aveva legato per una gamba: e tira, tira, tira, alla fine vide apparire a fior d'acqua.... Indovinate? Invece di un ciuchino morto, vide apparire a fior d'acqua un burattino vivo che scodinzolava come un'anguilla.",
    "ca": {
-    "facil": "I va començar a estirar la corda amb què el tenia lligat per una pota. I estira, estira, estira, al final va veure aparèixer a la superfície de l'aigua... Endevineu què? En lloc d'un ruc mort, va veure aparèixer un titella viu que es meneava com una anguila.",
-    "normal": "I va començar a estirar la corda amb què el tenia lligat per una pota: i estira, estira, estira, al final va veure aparèixer a flor d'aigua... Endevineu què? En lloc d'un ruc mort, va veure aparèixer a flor d'aigua un titella viu que es meneava com una anguila.",
-    "ric": "I es va posar a estirar la corda amb què el tenia lligat per una pota; i estira que estiraràs, al capdavall va veure emergir a flor d'aigua... Endevineu què? En comptes d'un ruc mort, va veure sortir un titella viu, que s'agitava com una anguila."
+    "facil": "I va començar a estirar la corda amb què el tenia lligat per una pota. I estira, estira, estira, al final va veure aparèixer a la superfície de l'aigua… Endevineu què? En lloc d'un ruc mort, va veure aparèixer un titella viu que es meneava com una anguila.",
+    "normal": "I va començar a estirar la corda amb què el tenia lligat per una pota: i estira, estira, estira, al final va veure aparèixer a flor d'aigua… Endevineu què? En lloc d'un ruc mort, va veure aparèixer a flor d'aigua un titella viu que es meneava com una anguila.",
+    "ric": "I es va posar a estirar la corda amb què el tenia lligat per una pota; i estira que estiraràs, al capdavall va veure emergir a flor d'aigua… Endevineu què? En comptes d'un ruc mort, va veure sortir un titella viu, que s'agitava com una anguila."
    }
   },
   {
@@ -76,9 +76,9 @@
    "to": "sorpresa",
    "en": "— E il ciuchino che ho gettato in mare dov'è?...",
    "ca": {
-    "facil": "«I el ruc que vaig tirar al mar, on és?...»",
-    "normal": "«I el ruc que he llançat al mar, on és?...»",
-    "ric": "«I aquell ruc que he llançat al mar, on para ara?...»"
+    "facil": "«I el ruc que vaig tirar al mar, on és?…»",
+    "normal": "«I el ruc que he llançat al mar, on és?…»",
+    "ric": "«I aquell ruc que he llançat al mar, on para ara?…»"
    }
   },
   {
@@ -100,7 +100,7 @@
    "ca": {
     "facil": "«Tu?»",
     "normal": "«Tu?»",
-    "ric": "«Tu?...»"
+    "ric": "«Tu?…»"
    }
   },
   {
@@ -142,9 +142,9 @@
    "to": "curiositat",
    "en": "— Ma come mai tu, che poco fa eri un ciuchino, ora stando nell'acqua, sei diventato un burattino di legno?...",
    "ca": {
-    "facil": "«Però com pot ser? Fa poc eres un ruc i ara, dins de l'aigua, ets un titella de fusta?...»",
-    "normal": "«Però com és que tu, que fa poc eres un ruc, ara, dins l'aigua, t'has convertit en un titella de fusta?...»",
-    "ric": "«Però com ha pogut ser que tu, que fa un moment eres un ruc, ara, dins l'aigua, t'hagis transformat en un titella de fusta?...»"
+    "facil": "«Però com pot ser? Fa poc eres un ruc i ara, dins de l'aigua, ets un titella de fusta?…»",
+    "normal": "«Però com és que tu, que fa poc eres un ruc, ara, dins l'aigua, t'has convertit en un titella de fusta?…»",
+    "ric": "«Però com ha pogut ser que tu, que fa un moment eres un ruc, ara, dins l'aigua, t'hagis transformat en un titella de fusta?…»"
    }
   },
   {
@@ -165,8 +165,8 @@
    "en": "— Bada, burattino, bada!... Non credere di divertirti alle mie spalle. Guai a te, se mi scappa la pazienza!",
    "ca": {
     "facil": "«Ves amb compte, titella! No et pensis que et divertiràs a costa meva. Ai de tu, si {perdo la paciència|perdre_la_paciencia}!»",
-    "normal": "«Ves amb compte, titella, ves amb compte!... No pensis divertir-te a les meves esquenes. Ai de tu, si {perdo la paciència|perdre_la_paciencia}!»",
-    "ric": "«Compte, titella, compte!... No et pensis que et divertiràs a costa meva. Ai de tu, si {perdo la paciència|perdre_la_paciencia}!»"
+    "normal": "«Ves amb compte, titella, ves amb compte!… No pensis divertir-te a les meves esquenes. Ai de tu, si {perdo la paciència|perdre_la_paciencia}!»",
+    "ric": "«Compte, titella, compte!… No et pensis que et divertiràs a costa meva. Ai de tu, si {perdo la paciència|perdre_la_paciencia}!»"
    }
   },
   {
@@ -198,8 +198,8 @@
    "en": "— Sappiate dunque che io ero un burattino di legno come sono oggi: ma mi trovavo a tocco e non tocco di diventare un ragazzo, come in questo mondo ce n'è tanti: se non che, per la mia poca voglia di studiare e per dar retta ai cattivi compagni, scappai di casa.... e un bel giorno, svegliandomi, mi trovai cambiato in un somaro con tanto d'orecchi.... e con tanto di coda!... Che vergogna fu quella per me!... Una vergogna, caro padrone, che Sant'Antonio benedetto non la faccia provare neppure a voi! Portato a vendere sul mercato degli asini, fui comprato dal Direttore di una compagnia equestre, il quale si messe in capo di far di me un gran ballerino o un gran saltatore di cerchi; ma una sera durante lo spettacolo, feci in teatro una brutta cascata, e rimasi zoppo da tutt'e due le gambe. Allora il Direttore non sapendo che cosa farsi d'un asino zoppo, mi mandò a rivendere, e voi mi avete comprato!",
    "ca": {
     "facil": "«Sàpiga que jo era un titella de fusta, com ara. Però estava a punt de convertir-me en un nen, com n'hi ha tants al món. No tenia ganes d'estudiar i vaig fer cas dels mals companys, i vaig fugir de casa. Un bon dia em vaig despertar i era un ruc, amb unes orelles ben grans i una cua ben llarga! Quina vergonya! Estimat amo, que sant Antoni beneït no li faci passar mai una vergonya així! Em van portar a vendre al mercat de rucs i em va comprar el director d'un circ. Volia fer de mi un gran ballarí o un gran saltador de cèrcols. Però una nit, durant l'espectacle, vaig caure malament i em vaig quedar coix de les dues cames. El director no sabia què fer d'un ruc coix, i em va tornar a vendre. I vostè m'ha comprat!»",
-    "normal": "«Sàpiga, doncs, que jo era un titella de fusta com ho soc avui; però estava a punt de convertir-me en un nen, com n'hi ha tants en aquest món. Només que, per les poques ganes d'estudiar i per fer cas dels mals companys, vaig fugir de casa... i un bon dia, en despertar-me, em vaig trobar canviat en un ruc amb unes orelles així de grans... i amb una cua així de gran!... Quina vergonya vaig passar!... Una vergonya, estimat amo, que sant Antoni beneït no la faci passar ni a vostè! Portat a vendre al mercat de rucs, em va comprar el Director d'una companyia eqüestre, que es va ficar al cap de fer de mi un gran ballarí o un gran saltador de cèrcols. Però una nit, durant l'espectacle, vaig fer una mala caiguda a l'escenari i em vaig quedar coix de les dues cames. Llavors el Director, que no sabia què fer d'un ruc coix, em va enviar a revendre, i vostè m'ha comprat!»",
-    "ric": "«Sàpiga, doncs, que jo era un titella de fusta, com ho soc avui; però estava a punt de fer-me un nen com tants altres que hi ha en aquest món, si no fos que, per les poques ganes d'estudiar i per haver fet cas dels mals companys, vaig fugir de casa... i un bon dia, en despertar-me, em vaig veure canviat en un ruc amb unes orelles així de llargues... i amb una cua d'aquestes!... Quina vergonya vaig passar!... Una vergonya, estimat amo, que sant Antoni beneït no li la faci passar ni a vostè! Dut a vendre al mercat de rucs, em va comprar el Director d'una companyia eqüestre, que es va encaparrar a fer de mi un gran ballarí o un gran saltador de cèrcols. Però una nit, durant la funció, vaig fer una mala caiguda a l'escenari i em vaig quedar coix de les dues cames. Llavors el Director, que no sabia què fer d'un ruc coix, em va enviar a revendre, i vostè m'ha comprat!»"
+    "normal": "«Sàpiga, doncs, que jo era un titella de fusta com ho soc avui; però estava a punt de convertir-me en un nen, com n'hi ha tants en aquest món. Només que, per les poques ganes d'estudiar i per fer cas dels mals companys, vaig fugir de casa… i un bon dia, en despertar-me, em vaig trobar canviat en un ruc amb unes orelles així de grans… i amb una cua així de gran!… Quina vergonya vaig passar!… Una vergonya, estimat amo, que sant Antoni beneït no la faci passar ni a vostè! Portat a vendre al mercat de rucs, em va comprar el Director d'una companyia eqüestre, que es va ficar al cap de fer de mi un gran ballarí o un gran saltador de cèrcols. Però una nit, durant l'espectacle, vaig fer una mala caiguda a l'escenari i em vaig quedar coix de les dues cames. Llavors el Director, que no sabia què fer d'un ruc coix, em va enviar a revendre, i vostè m'ha comprat!»",
+    "ric": "«Sàpiga, doncs, que jo era un titella de fusta, com ho soc avui; però estava a punt de fer-me un nen com tants altres que hi ha en aquest món, si no fos que, per les poques ganes d'estudiar i per haver fet cas dels mals companys, vaig fugir de casa… i un bon dia, en despertar-me, em vaig veure canviat en un ruc amb unes orelles així de llargues… i amb una cua d'aquestes!… Quina vergonya vaig passar!… Una vergonya, estimat amo, que sant Antoni beneït no li la faci passar ni a vostè! Dut a vendre al mercat de rucs, em va comprar el Director d'una companyia eqüestre, que es va encaparrar a fer de mi un gran ballarí o un gran saltador de cèrcols. Però una nit, durant la funció, vaig fer una mala caiguda a l'escenari i em vaig quedar coix de les dues cames. Llavors el Director, que no sabia què fer d'un ruc coix, em va enviar a revendre, i vostè m'ha comprat!»"
    }
   },
   {
@@ -210,7 +210,7 @@
    "ca": {
     "facil": "«Per desgràcia! Et vaig pagar vint sous. I ara, qui em torna els meus pobres vint sous?»",
     "normal": "«Ai, per desgràcia! I et vaig pagar vint sous. I ara, qui em torna els meus pobres vint sous?»",
-    "ric": "«Ai, per desgràcia!... Vint sous que et vaig pagar. I ara, qui em tornarà els meus pobres vint sous?»"
+    "ric": "«Ai, per desgràcia!… Vint sous que et vaig pagar. I ara, qui em tornarà els meus pobres vint sous?»"
    }
   },
   {
@@ -219,9 +219,9 @@
    "to": "tensio",
    "en": "— E perchè mi avete comprato? Voi mi avete comprato per fare con la mia pelle un tamburo!... un tamburo!...",
    "ca": {
-    "facil": "«I per què em va comprar? Em va comprar per fer amb la meva pell un tambor!... un tambor!...»",
-    "normal": "«I per què em va comprar? Vostè em va comprar per fer amb la meva pell un tambor!... un tambor!...»",
-    "ric": "«I per què em va comprar, vostè? Doncs per fer amb la meva pell un tambor!... un tambor!...»"
+    "facil": "«I per què em va comprar? Em va comprar per fer amb la meva pell un tambor!… un tambor!…»",
+    "normal": "«I per què em va comprar? Vostè em va comprar per fer amb la meva pell un tambor!… un tambor!…»",
+    "ric": "«I per què em va comprar, vostè? Doncs per fer amb la meva pell un tambor!… un tambor!…»"
    }
   },
   {
@@ -231,8 +231,8 @@
    "en": "— Pur troppo! E ora dove troverò un'altra pelle!...",
    "ca": {
     "facil": "«Per desgràcia! I ara, on trobaré una altra pell?»",
-    "normal": "«Ai, per desgràcia! I ara, on trobaré una altra pell!...»",
-    "ric": "«Ai, per desgràcia!... I ara, on trobaré una altra pell!...»"
+    "normal": "«Ai, per desgràcia! I ara, on trobaré una altra pell!…»",
+    "ric": "«Ai, per desgràcia!… I ara, on trobaré una altra pell!…»"
    }
   },
   {
@@ -263,9 +263,9 @@
    "to": "ironic",
    "en": "— No, — rispose il burattino — ci sono altre due parole, e poi è finita. Dopo avermi comprato, mi avete condotto in questo luogo per uccidermi, ma poi, cedendo a un sentimento pietoso d'umanità, avete preferito di legarmi un sasso al collo e di gettarmi in fondo al mare. Questo sentimento di delicatezza vi onora moltissimo, e io ve ne serberò eterna riconoscenza. Per altro, caro padrone, questa volta avete fatto i vostri conti senza la Fata....",
    "ca": {
-    "facil": "«No», va respondre el titella, «encara en queden dues paraules, i s'ha acabat. Quan em va comprar, em va portar aquí per matar-me. Però després va sentir pietat i va preferir lligar-me una pedra al coll i llançar-me al fons del mar. Aquesta bondat l'honora molt, i jo li estaré sempre agraït. Però, estimat amo, aquesta vegada no ha comptat amb la Fada...»",
-    "normal": "«No», va respondre el titella, «encara hi ha dues paraules més, i s'ha acabat. Després de comprar-me, em va portar en aquest lloc per matar-me; però després, cedint a un sentiment pietós d'humanitat, va preferir lligar-me una pedra al coll i llançar-me al fons del mar. Aquest sentiment de delicadesa l'honora moltíssim, i jo li'n guardaré etern agraïment. Però, estimat amo, aquesta vegada no ha comptat amb la Fada...»",
-    "ric": "«No», va respondre el titella, «encara hi ha un parell de mots, i ja hem acabat. Un cop m'havia comprat, em va dur en aquest indret per matar-me; però, cedint després a un sentiment pietós d'humanitat, va preferir lligar-me una pedra al coll i llançar-me al fons del mar. Aquest sentiment de delicadesa l'honora moltíssim, i jo li'n conservaré un agraïment etern. Això sí, estimat amo, aquesta vegada no ha comptat amb la Fada...»"
+    "facil": "«No», va respondre el titella, «encara en queden dues paraules, i s'ha acabat. Quan em va comprar, em va portar aquí per matar-me. Però després va sentir pietat i va preferir lligar-me una pedra al coll i llançar-me al fons del mar. Aquesta bondat l'honora molt, i jo li estaré sempre agraït. Però, estimat amo, aquesta vegada no ha comptat amb la Fada…»",
+    "normal": "«No», va respondre el titella, «encara hi ha dues paraules més, i s'ha acabat. Després de comprar-me, em va portar en aquest lloc per matar-me; però després, cedint a un sentiment pietós d'humanitat, va preferir lligar-me una pedra al coll i llançar-me al fons del mar. Aquest sentiment de delicadesa l'honora moltíssim, i jo li'n guardaré etern agraïment. Però, estimat amo, aquesta vegada no ha comptat amb la Fada…»",
+    "ric": "«No», va respondre el titella, «encara hi ha un parell de mots, i ja hem acabat. Un cop m'havia comprat, em va dur en aquest indret per matar-me; però, cedint després a un sentiment pietós d'humanitat, va preferir lligar-me una pedra al coll i llançar-me al fons del mar. Aquest sentiment de delicadesa l'honora moltíssim, i jo li'n conservaré un agraïment etern. Això sí, estimat amo, aquesta vegada no ha comptat amb la Fada…»"
    }
   },
   {
@@ -285,9 +285,9 @@
    "to": "pensatiu",
    "en": "— È la mia mamma, la quale somiglia a tutte quelle buone mamme, che vogliono un gran bene ai loro ragazzi e non li perdono mai d'occhio, e li assistono amorosamente in ogni disgrazia, anche quando questi ragazzi, per le loro scapataggini e per i loro cattivi portamenti, meriterebbero di essere abbandonati e lasciati in balia a sè stessi. Dicevo, dunque, che la buona Fata, appena mi vide in pericolo di affogare, mandò subito intorno a me un branco infinito di pesci, i quali credendomi davvero un ciuchino bell'e morto, cominciarono a mangiarmi! E che bocconi che facevano! Non avrei mai creduto che i pesci fossero più ghiotti anche dei ragazzi! Chi mi mangiò gli orecchi, chi mi mangiò il muso, chi il collo e la criniera, chi la pelle delle zampe, chi la pelliccia della schiena.... e fra gli altri, vi fu un pesciolino così garbato, che si degnò perfino di mangiarmi la coda.",
    "ca": {
-    "facil": "«És la meva mare. Es pareix a totes les bones mares, que estimen molt els seus fills, els vigilen sempre i els ajuden en totes les desgràcies. Els ajuden fins i tot quan els fills, per les seves entremaliadures i pel seu mal comportament, mereixerien que els abandonessin. Li deia, doncs, que la bona Fada, així que em va veure a punt d'ofegar-me, va enviar de seguida al meu voltant un munt de peixos. Creien que jo era un ruc mort de debò i van començar a menjar-me! I quines mossegades que feien! Mai no hauria cregut que els peixos fossin més llaminers que els nens! Un em va menjar les orelles, un altre el morro, un altre el coll i la crinera, un altre la pell de les potes, un altre la pell de l'esquena... I n'hi va haver un, de peixet, tan educat, que es va dignar a menjar-me fins i tot la cua.»",
-    "normal": "«És la meva mare, que s'assembla a totes aquelles bones mares que volen molt de bé als seus fills, vetllen per ells i els ajuden amorosament en qualsevol desgràcia. Els ajuden fins i tot quan aquests nois, per les seves entremaliadures i pel seu mal comportament, mereixerien ser abandonats i deixats a la seva sort. Li deia, doncs, que la bona Fada, així que em va veure en perill d'ofegar-me, va enviar de seguida al meu voltant un banc infinit de peixos, que, creient-me de debò un ruc ben mort, van començar a menjar-me! I quines mossegades que feien! No hauria cregut mai que els peixos fossin més llépols que els nens! Un em va menjar les orelles, un altre el morro, un el coll i la crinera, un la pell de les potes, un el pelatge de l'esquena... i entre els altres n'hi va haver un, de peixet, tan educat, que es va dignar a menjar-me fins i tot la cua.»",
-    "ric": "«És la meva mare, que s'assembla a totes aquelles bones mares que adoren els seus fills, vetllen per ells sense treva i els assisteixen amorosament en tota desgràcia. Ho fan fins i tot quan aquests nois, per les seves malifetes i pels seus mals costums, mereixerien ser abandonats {a la mercè|a_la_merce_de} d'ells mateixos. Li deia, doncs, que la bona Fada, tan bon punt em va veure a punt d'ofegar-me, va enviar de seguida al meu entorn un banc infinit de peixos, que, creient-me de debò un ruc ben mort, van començar a menjar-me! I quines queixalades que feien! No hauria cregut mai que els peixos fossin més golafres que els mateixos nens! Qui em va menjar les orelles, qui el morro, qui el coll i la crinera, qui la pell de les potes, qui el pelatge de l'esquena... i entre els altres hi va haver un peixet tan ben educat que es va dignar a menjar-me fins i tot la cua.»"
+    "facil": "«És la meva mare. Es pareix a totes les bones mares, que estimen molt els seus fills, els vigilen sempre i els ajuden en totes les desgràcies. Els ajuden fins i tot quan els fills, per les seves entremaliadures i pel seu mal comportament, mereixerien que els abandonessin. Li deia, doncs, que la bona Fada, així que em va veure a punt d'ofegar-me, va enviar de seguida al meu voltant un munt de peixos. Creien que jo era un ruc mort de debò i van començar a menjar-me! I quines mossegades que feien! Mai no hauria cregut que els peixos fossin més llaminers que els nens! Un em va menjar les orelles, un altre el morro, un altre el coll i la crinera, un altre la pell de les potes, un altre la pell de l'esquena… I n'hi va haver un, de peixet, tan educat, que es va dignar a menjar-me fins i tot la cua.»",
+    "normal": "«És la meva mare, que s'assembla a totes aquelles bones mares que volen molt de bé als seus fills, vetllen per ells i els ajuden amorosament en qualsevol desgràcia. Els ajuden fins i tot quan aquests nois, per les seves entremaliadures i pel seu mal comportament, mereixerien ser abandonats i deixats a la seva sort. Li deia, doncs, que la bona Fada, així que em va veure en perill d'ofegar-me, va enviar de seguida al meu voltant un banc infinit de peixos, que, creient-me de debò un ruc ben mort, van començar a menjar-me! I quines mossegades que feien! No hauria cregut mai que els peixos fossin més llépols que els nens! Un em va menjar les orelles, un altre el morro, un el coll i la crinera, un la pell de les potes, un el pelatge de l'esquena… i entre els altres n'hi va haver un, de peixet, tan educat, que es va dignar a menjar-me fins i tot la cua.»",
+    "ric": "«És la meva mare, que s'assembla a totes aquelles bones mares que adoren els seus fills, vetllen per ells sense treva i els assisteixen amorosament en tota desgràcia. Ho fan fins i tot quan aquests nois, per les seves malifetes i pels seus mals costums, mereixerien ser abandonats {a la mercè|a_la_merce_de} d'ells mateixos. Li deia, doncs, que la bona Fada, tan bon punt em va veure a punt d'ofegar-me, va enviar de seguida al meu entorn un banc infinit de peixos, que, creient-me de debò un ruc ben mort, van començar a menjar-me! I quines queixalades que feien! No hauria cregut mai que els peixos fossin més golafres que els mateixos nens! Qui em va menjar les orelles, qui el morro, qui el coll i la crinera, qui la pell de les potes, qui el pelatge de l'esquena… i entre els altres hi va haver un peixet tan ben educat que es va dignar a menjar-me fins i tot la cua.»"
    }
   },
   {
@@ -307,9 +307,9 @@
    "to": "humor",
    "en": "— Io la penso come voi — replicò il burattino, ridendo. — Del resto, dovete sapere che quando i pesci ebbero finito di mangiarmi tutta quella buccia asinina, che mi copriva dalla testa ai piedi, arrivarono, com'è naturale, all'osso.... o per dir meglio, arrivarono al legno, perchè, come vedete, io son fatto di legno durissimo. Ma dopo dato i primi morsi, quei pesci ghiottoni si accòrsero subito che il legno non era ciccia per i loro denti, e nauseati da questo cibo indigesto se ne andarono chi in qua chi in là, senza voltarsi nemmeno a dirmi grazie.... Ed eccovi raccontato come qualmente voi, tirando su la fune, avete trovato un burattino vivo, invece d'un ciuchino morto.",
    "ca": {
-    "facil": "«Jo penso com vostè», va replicar el titella, rient. «A més, ha de saber que, quan els peixos es van acabar tota aquella pell de ruc que em cobria de cap a peus, van arribar, és natural, a l'os... o millor dit, a la fusta, perquè, com veu, estic fet de fusta ben dura. Però en les primeres mossegades es van adonar que la fusta no era carn per a les seves dents. Els va fer fàstic aquell menjar tan indigest i se'n van anar cadascú cap a un cantó, sense ni girar-se a dir-me gràcies... I ja li he explicat per què vostè, estirant la corda, ha trobat un titella viu en lloc d'un ruc mort.»",
-    "normal": "«Jo penso com vostè», va replicar el titella, rient. «D'altra banda, ha de saber que quan els peixos van acabar de menjar-se tota aquella pell de ruc que em cobria de cap a peus, van arribar, com és natural, a l'os... o per dir-ho millor, van arribar a la fusta, perquè, com veu, jo estic fet d'una fusta duríssima. Però després de les primeres mossegades, aquells peixos golafres es van adonar de seguida que la fusta no era carn per a les seves dents, i, fastiguejats d'aquell menjar indigest, se'n van anar cadascú cap a un cantó, sense ni girar-se a dir-me gràcies... I ja li he explicat com és que vostè, estirant la corda, ha trobat un titella viu en lloc d'un ruc mort.»",
-    "ric": "«Jo penso com vostè», va replicar el titella, rient. «Per cert, ha de saber que quan els peixos van acabar de menjar-se tota aquella pell de ruc que em cobria de cap a peus, van arribar, com és natural, a l'os... o, per dir-ho millor, a la fusta, perquè, com veu, estic fet d'una fusta duríssima. Però després de les primeres queixalades, aquells peixos golafres van advertir de seguida que la fusta no era carn per a les seves dents, i, amb ganes de vomitar d'aquell menjar indigest, se'n van anar cadascú pel seu cantó, sense ni girar-se a dir-me gràcies... I ja li he contat com és que vostè, estirant la corda, ha trobat un titella viu en comptes d'un ruc mort.»"
+    "facil": "«Jo penso com vostè», va replicar el titella, rient. «A més, ha de saber que, quan els peixos es van acabar tota aquella pell de ruc que em cobria de cap a peus, van arribar, és natural, a l'os… o millor dit, a la fusta, perquè, com veu, estic fet de fusta ben dura. Però en les primeres mossegades es van adonar que la fusta no era carn per a les seves dents. Els va fer fàstic aquell menjar tan indigest i se'n van anar cadascú cap a un cantó, sense ni girar-se a dir-me gràcies… I ja li he explicat per què vostè, estirant la corda, ha trobat un titella viu en lloc d'un ruc mort.»",
+    "normal": "«Jo penso com vostè», va replicar el titella, rient. «D'altra banda, ha de saber que quan els peixos van acabar de menjar-se tota aquella pell de ruc que em cobria de cap a peus, van arribar, com és natural, a l'os… o per dir-ho millor, van arribar a la fusta, perquè, com veu, jo estic fet d'una fusta duríssima. Però després de les primeres mossegades, aquells peixos golafres es van adonar de seguida que la fusta no era carn per a les seves dents, i, fastiguejats d'aquell menjar indigest, se'n van anar cadascú cap a un cantó, sense ni girar-se a dir-me gràcies… I ja li he explicat com és que vostè, estirant la corda, ha trobat un titella viu en lloc d'un ruc mort.»",
+    "ric": "«Jo penso com vostè», va replicar el titella, rient. «Per cert, ha de saber que quan els peixos van acabar de menjar-se tota aquella pell de ruc que em cobria de cap a peus, van arribar, com és natural, a l'os… o, per dir-ho millor, a la fusta, perquè, com veu, estic fet d'una fusta duríssima. Però després de les primeres queixalades, aquells peixos golafres van advertir de seguida que la fusta no era carn per a les seves dents, i, amb ganes de vomitar d'aquell menjar indigest, se'n van anar cadascú pel seu cantó, sense ni girar-se a dir-me gràcies… I ja li he contat com és que vostè, estirant la corda, ha trobat un titella viu en comptes d'un ruc mort.»"
    }
   },
   {
@@ -362,9 +362,9 @@
    "to": "humor",
    "en": "— Addio, padrone;... se avete bisogno di un po' di legno stagionato per accendere il camminetto, ricordatevi di me. —",
    "ca": {
-    "facil": "«Adeu, amo;... si necessita una mica de fusta seca per encendre la llar de foc, recordi's de mi.»",
-    "normal": "«Adeu, amo;... si necessita una mica de fusta seca per encendre la llar de foc, recordi's de mi.»",
-    "ric": "«Adeu-siau, amo;... si necessita una mica de fusta eixuta per encendre la llar de foc, recordi's de mi.»"
+    "facil": "«Adeu, amo;… si necessita una mica de fusta seca per encendre la llar de foc, recordi's de mi.»",
+    "normal": "«Adeu, amo;… si necessita una mica de fusta seca per encendre la llar de foc, recordi's de mi.»",
+    "ric": "«Adeu-siau, amo;… si necessita una mica de fusta eixuta per encendre la llar de foc, recordi's de mi.»"
    }
   },
   {
@@ -472,9 +472,9 @@
    "to": "tensio",
    "en": "— Corri, Pinocchio, perchè il mostro si avvicina!... —",
    "ca": {
-    "facil": "«Corre, Pinotxo, que el monstre s'acosta!...»",
-    "normal": "«Corre, Pinotxo, que el monstre s'acosta!...»",
-    "ric": "«Corre, Pinotxo, que el monstre s'apropa!...»"
+    "facil": "«Corre, Pinotxo, que el monstre s'acosta!…»",
+    "normal": "«Corre, Pinotxo, que el monstre s'acosta!…»",
+    "ric": "«Corre, Pinotxo, que el monstre s'apropa!…»"
    }
   },
   {
@@ -494,9 +494,9 @@
    "to": "tensio",
    "en": "— Bada, Pinocchio!... il mostro ti raggiunge! Eccolo!... Eccolo!... Affrettati, per carità, o sei perduto!... —",
    "ca": {
-    "facil": "«Compte, Pinotxo!... El monstre t'atrapa! Aquí el tens!... Aquí el tens!... Afanya't, {per l'amor de Déu|per_l_amor_de_deu}, o estàs perdut!...»",
-    "normal": "«Compte, Pinotxo!... el monstre t'atrapa! Aquí el tens!... Aquí el tens!... Afanya't, {per l'amor de Déu|per_l_amor_de_deu}, o ets perdut!...»",
-    "ric": "«Compte, Pinotxo!... el monstre t'abasta! Aquí el tens!... Aquí el tens!... Afanya't, {per l'amor de Déu|per_l_amor_de_deu}, o ets perdut!...»"
+    "facil": "«Compte, Pinotxo!… El monstre t'atrapa! Aquí el tens!… Aquí el tens!… Afanya't, {per l'amor de Déu|per_l_amor_de_deu}, o estàs perdut!…»",
+    "normal": "«Compte, Pinotxo!… el monstre t'atrapa! Aquí el tens!… Aquí el tens!… Afanya't, {per l'amor de Déu|per_l_amor_de_deu}, o ets perdut!…»",
+    "ric": "«Compte, Pinotxo!… el monstre t'abasta! Aquí el tens!… Aquí el tens!… Afanya't, {per l'amor de Déu|per_l_amor_de_deu}, o ets perdut!…»"
    }
   },
   {
@@ -505,9 +505,9 @@
    "to": "tensio",
    "en": "E Pinocchio a nuotare più lesto che mai, e via, via, e via, come anderebbe una palla di fucile. E già si accostava allo scoglio, e già la caprettina spenzolandosi tutta sul mare, gli porgeva le sue zampine davanti per aiutarlo a uscir fuori dell'acqua.... Ma!...",
    "ca": {
-    "facil": "I en Pinotxo, a nedar més de pressa que mai, i endavant, endavant, com una bala de fusell. Ja s'acostava a l'escull, i ja la cabreta, inclinant-se sobre el mar, li allargava les potes del davant per ajudar-lo a sortir de l'aigua... Però!...",
-    "normal": "I en Pinotxo, a nedar més lleuger que mai, i endavant, endavant, i endavant, com una bala de fusell. I ja s'acostava a l'escull, i ja la cabreta, penjant-se tota sobre el mar, li allargava les potetes del davant per ajudar-lo a sortir de l'aigua... Però!...",
-    "ric": "I en Pinotxo, a nedar més àgil que mai, i endavant, endavant, i endavant, com una bala de fusell. I ja s'atansava a l'escull, i ja la cabreta, inclinada del tot sobre el mar, li oferia les seves potetes del davant per ajudar-lo a sortir de l'aigua... Però!..."
+    "facil": "I en Pinotxo, a nedar més de pressa que mai, i endavant, endavant, com una bala de fusell. Ja s'acostava a l'escull, i ja la cabreta, inclinant-se sobre el mar, li allargava les potes del davant per ajudar-lo a sortir de l'aigua… Però!…",
+    "normal": "I en Pinotxo, a nedar més lleuger que mai, i endavant, endavant, i endavant, com una bala de fusell. I ja s'acostava a l'escull, i ja la cabreta, penjant-se tota sobre el mar, li allargava les potetes del davant per ajudar-lo a sortir de l'aigua… Però!…",
+    "ric": "I en Pinotxo, a nedar més àgil que mai, i endavant, endavant, i endavant, com una bala de fusell. I ja s'atansava a l'escull, i ja la cabreta, inclinada del tot sobre el mar, li oferia les seves potetes del davant per ajudar-lo a sortir de l'aigua… Però!…"
    }
   },
   {
@@ -615,9 +615,9 @@
    "to": "tensio",
    "en": "— Non son io, che mi son fatto inghiottire: gli è lui che mi ha inghiottito! Ed ora, che cosa dobbiamo fare qui al buio?...",
    "ca": {
-    "facil": "«No és que m'hagi deixat empassar: és ell qui m'ha empassat! I ara, què hem de fer, aquí a les fosques?...»",
-    "normal": "«No és que m'hagi deixat empassar: és ell qui m'ha empassat! I ara, què hem de fer, aquí a les fosques?...»",
-    "ric": "«No m'he deixat pas empassar: m'ha empassat ell! I ara, què hem de fer, aquí a les fosques?...»"
+    "facil": "«No és que m'hagi deixat empassar: és ell qui m'ha empassat! I ara, què hem de fer, aquí a les fosques?…»",
+    "normal": "«No és que m'hagi deixat empassar: és ell qui m'ha empassat! I ara, què hem de fer, aquí a les fosques?…»",
+    "ric": "«No m'he deixat pas empassar: m'ha empassat ell! I ara, què hem de fer, aquí a les fosques?…»"
    }
   },
   {
@@ -626,9 +626,9 @@
    "to": "pensatiu",
    "en": "— Rassegnarsi e aspettare che il Pesce-cane ci abbia digeriti tutt'e due!...",
    "ca": {
-    "facil": "«Conformar-nos i esperar que el Tauró ens hagi {digerit|digerir} tots dos!...»",
-    "normal": "«Resignar-nos i esperar que el Tauró ens hagi {digerit|digerir} tots dos!...»",
-    "ric": "«Resignar-nos i aguardar que el Tauró ens hagi {digerit|digerir} a tots dos!...»"
+    "facil": "«Conformar-nos i esperar que el Tauró ens hagi {digerit|digerir} tots dos!…»",
+    "normal": "«Resignar-nos i esperar que el Tauró ens hagi {digerit|digerir} tots dos!…»",
+    "ric": "«Resignar-nos i aguardar que el Tauró ens hagi {digerit|digerir} a tots dos!…»"
    }
   },
   {
@@ -648,9 +648,9 @@
    "to": "humor",
    "en": "— Neppure io vorrei esser digerito — soggiunse il Tonno — ma io sono abbastanza filosofo e mi consolo pensando che, quando si nasce Tonni, c'è più dignità a morir sott'acqua che sott'olio!...",
    "ca": {
-    "facil": "«Jo tampoc no voldria ser digerida», va dir la Tonyina, «però soc una mica {filòsofa|filosof} i em consolo pensant que, quan es neix Tonyina, hi ha més dignitat a morir {sota l'aigua que sota l'oli|sota_l_oli}!...»",
-    "normal": "«Jo tampoc no voldria ser digerida», va afegir la Tonyina, «però soc prou {filòsofa|filosof} i em consolo pensant que, quan es neix Tonyina, hi ha més dignitat a morir {sota l'aigua que sota l'oli|sota_l_oli}!...»",
-    "ric": "«Tampoc jo no voldria ser digerida», va afegir la Tonyina, «però tinc prou de {filòsofa|filosof} per consolar-me pensant que, quan hom neix Tonyina, hi ha més dignitat a morir {sota l'aigua que sota l'oli|sota_l_oli}!...»"
+    "facil": "«Jo tampoc no voldria ser digerida», va dir la Tonyina, «però soc una mica {filòsofa|filosof} i em consolo pensant que, quan es neix Tonyina, hi ha més dignitat a morir {sota l'aigua que sota l'oli|sota_l_oli}!…»",
+    "normal": "«Jo tampoc no voldria ser digerida», va afegir la Tonyina, «però soc prou {filòsofa|filosof} i em consolo pensant que, quan es neix Tonyina, hi ha més dignitat a morir {sota l'aigua que sota l'oli|sota_l_oli}!…»",
+    "ric": "«Tampoc jo no voldria ser digerida», va afegir la Tonyina, «però tinc prou de {filòsofa|filosof} per consolar-me pensant que, quan hom neix Tonyina, hi ha més dignitat a morir {sota l'aigua que sota l'oli|sota_l_oli}!…»"
    }
   },
   {
@@ -681,9 +681,9 @@
    "to": "tensio",
    "en": "— Insomma.... io voglio andarmene di qui.... io voglio fuggire....",
    "ca": {
-    "facil": "«En fi... jo me'n vull anar d'aquí... vull fugir...»",
-    "normal": "«En resum... jo me'n vull anar d'aquí... jo vull fugir...»",
-    "ric": "«En definitiva... jo vull sortir d'aquí... vull escapar-me...»"
+    "facil": "«En fi… jo me'n vull anar d'aquí… vull fugir…»",
+    "normal": "«En resum… jo me'n vull anar d'aquí… jo vull fugir…»",
+    "ric": "«En definitiva… jo vull sortir d'aquí… vull escapar-me…»"
    }
   },
   {
@@ -692,9 +692,9 @@
    "to": "ironic",
    "en": "— Fuggi, se ti riesce!...",
    "ca": {
-    "facil": "«Fuig, si pots!...»",
-    "normal": "«Fuig, si pots!...»",
-    "ric": "«Escapa, si te'n surts!...»"
+    "facil": "«Fuig, si pots!…»",
+    "normal": "«Fuig, si pots!…»",
+    "ric": "«Escapa, si te'n surts!…»"
    }
   },
   {
@@ -747,9 +747,9 @@
    "to": "pensatiu",
    "en": "— Sarà qualche nostro compagno di sventura, che aspetterà, come noi, il momento di esser digerito!...",
    "ca": {
-    "facil": "«Deu ser algun company de desgràcia, que espera, com nosaltres, el moment de ser digerit!...»",
-    "normal": "«Deu ser algun {company d'infortuni|infortuni} nostre, que espera, com nosaltres, el moment de ser digerit!...»",
-    "ric": "«Deu ser algun altre {company d'infortuni|infortuni} que aguarda, com nosaltres, l'hora de ser digerit!...»"
+    "facil": "«Deu ser algun company de desgràcia, que espera, com nosaltres, el moment de ser digerit!…»",
+    "normal": "«Deu ser algun {company d'infortuni|infortuni} nostre, que espera, com nosaltres, el moment de ser digerit!…»",
+    "ric": "«Deu ser algun altre {company d'infortuni|infortuni} que aguarda, com nosaltres, l'hora de ser digerit!…»"
    }
   },
   {
@@ -802,9 +802,9 @@
    "to": "inquiet",
    "en": "— Dove ci rivedremo?...",
    "ca": {
-    "facil": "«On ens tornarem a veure?...»",
-    "normal": "«On ens tornarem a veure?...»",
-    "ric": "«On ens tornarem a trobar?...»"
+    "facil": "«On ens tornarem a veure?…»",
+    "normal": "«On ens tornarem a veure?…»",
+    "ric": "«On ens tornarem a trobar?…»"
    }
   },
   {
@@ -813,9 +813,9 @@
    "to": "misteri",
    "en": "— Chi lo sa?... È meglio non pensarci neppure! —",
    "ca": {
-    "facil": "«Qui ho sap?... És millor ni pensar-hi!»",
-    "normal": "«Qui ho sap?... És millor ni pensar-hi!»",
-    "ric": "«Qui ho sap?... Més val no pensar-hi ni de lluny!»"
+    "facil": "«Qui ho sap?… És millor ni pensar-hi!»",
+    "normal": "«Qui ho sap?… És millor ni pensar-hi!»",
+    "ric": "«Qui ho sap?… Més val no pensar-hi ni de lluny!»"
    }
   }
  ],

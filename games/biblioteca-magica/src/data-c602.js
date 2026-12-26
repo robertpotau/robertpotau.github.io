@@ -901,9 +901,9 @@
    "to": "tensio",
    "en": "\"What do you mean by 'O father'?\" Mr. Darling demanded. \"Stop that row, Michael. I meant to take mine, but I--I missed it.\"",
    "ca": {
-    "facil": "«Què vols dir amb “Oh, pare”?», va preguntar el senyor Darling. «Calla d'una vegada, Michael. Jo pensava prendre'm la meva, però... no l'he encertada.»",
-    "normal": "«Què vols dir amb “Oh, pare”?», va preguntar el senyor Darling. «Calla d'una vegada, Michael. Jo pensava prendre'm la meva, però... no l'he encertada.»",
-    "ric": "«Què vols dir amb “Oh, pare”?», va preguntar el senyor Darling. «Calla d'una vegada, Michael. Jo pensava prendre'm la meva, però... no l'he encertada.»"
+    "facil": "«Què vols dir amb “Oh, pare”?», va preguntar el senyor Darling. «Calla d'una vegada, Michael. Jo pensava prendre'm la meva, però… no l'he encertada.»",
+    "normal": "«Què vols dir amb “Oh, pare”?», va preguntar el senyor Darling. «Calla d'una vegada, Michael. Jo pensava prendre'm la meva, però… no l'he encertada.»",
+    "ric": "«Què vols dir amb “Oh, pare”?», va preguntar el senyor Darling. «Calla d'una vegada, Michael. Jo pensava prendre'm la meva, però… no l'he encertada.»"
    }
   },
   {
@@ -1915,7 +1915,7 @@
     "indici": "És qui es penedeix de la broma que va fer.",
     "pistes": [
      "És qui es penedeix de la broma que va fer.",
-     "Diu «si no hagués...» mentre recorda aquell divendres."
+     "Diu «si no hagués…» mentre recorda aquell divendres."
     ]
    }
   ],

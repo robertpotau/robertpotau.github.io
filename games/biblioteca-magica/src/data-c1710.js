@@ -439,9 +439,9 @@
    "to": "emotiu",
    "en": "\"I have known him walk with--I have known him walk with Tiny Tim upon his shoulder, very fast indeed.\"",
    "ca": {
-    "facil": "«L'he vist caminar amb... l'he vist caminar amb el petit Tim a l'espatlla, molt de pressa de debò.»",
-    "normal": "«L'he vist caminar amb... l'he vist caminar amb el petit Tim a l'espatlla, molt de pressa de debò.»",
-    "ric": "«L'he vist caminar amb... l'he vist caminar amb el petit Tim a l'espatlla, molt de pressa de debò.»"
+    "facil": "«L'he vist caminar amb… l'he vist caminar amb el petit Tim a l'espatlla, molt de pressa de debò.»",
+    "normal": "«L'he vist caminar amb… l'he vist caminar amb el petit Tim a l'espatlla, molt de pressa de debò.»",
+    "ric": "«L'he vist caminar amb… l'he vist caminar amb el petit Tim a l'espatlla, molt de pressa de debò.»"
    }
   },
   {

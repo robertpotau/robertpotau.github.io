@@ -869,7 +869,7 @@
   },
   "gt_ca": {
    "tipus": "vocabulari",
-   "categoria": "interjecció",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "ca!",
    "en": "Nenni!",

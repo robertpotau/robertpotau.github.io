@@ -1504,7 +1504,7 @@
  "glossari": {
   "tut_tut": {
    "tipus": "paraula_autor",
-   "categoria": "expressio",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "ts, ts, ts",
    "en": "Tut, tut, tut",
@@ -1517,7 +1517,7 @@
   },
   "fer_veure": {
    "tipus": "paraula_autor",
-   "categoria": "joc",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "fer veure",
    "en": "make-believe",
@@ -1543,7 +1543,7 @@
   },
   "ruc_mes_que_ruc": {
    "tipus": "paraula_autor",
-   "categoria": "expressio",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "ruc, més que ruc",
    "en": "Silly ass",

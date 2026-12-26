@@ -21,9 +21,9 @@
    "to": "tensio",
    "en": "MATTHEW--Matthew--what is the matter? Matthew, are you sick?\"",
    "ca": {
-    "facil": "«Matthew... Matthew... què et passa? Matthew, estàs malalt?»",
-    "normal": "«Matthew... Matthew... què et passa? Matthew, estàs malalt?»",
-    "ric": "«Matthew... Matthew... què tens? Matthew, et trobes malament?»"
+    "facil": "«Matthew… Matthew… què et passa? Matthew, estàs malalt?»",
+    "normal": "«Matthew… Matthew… què et passa? Matthew, estàs malalt?»",
+    "ric": "«Matthew… Matthew… què tens? Matthew, et trobes malament?»"
    }
   },
   {
@@ -76,9 +76,9 @@
    "to": "serio",
    "en": "\"Oh, Marilla,\" she said gravely. \"I don't think--we can do anything for him.\"",
    "ca": {
-    "facil": "«Ai, Marilla», va dir amb veu greu. «Em sembla que... no podem fer res per ell.»",
-    "normal": "«Ai, Marilla», va dir amb veu greu. «Em sembla que... no podem fer res per ell.»",
-    "ric": "«Ai, Marilla», va murmurar amb veu greu. «No crec... no crec que hi puguem fer res per ell.»"
+    "facil": "«Ai, Marilla», va dir amb veu greu. «Em sembla que… no podem fer res per ell.»",
+    "normal": "«Ai, Marilla», va dir amb veu greu. «Em sembla que… no podem fer res per ell.»",
+    "ric": "«Ai, Marilla», va murmurar amb veu greu. «No crec… no crec que hi puguem fer res per ell.»"
    }
   },
   {
@@ -87,9 +87,9 @@
    "to": "emotiu",
    "en": "\"Mrs. Lynde, you don't think--you can't think Matthew is--is--\" Anne could not say the dreadful word; she turned sick and pallid.",
    "ca": {
-    "facil": "«Senyora Lynde, no pensa... no pot pensar que en Matthew és... és...» L'Anna no va poder dir la paraula terrible; es va marejar i es va posar blanca com la cera.",
-    "normal": "«Senyora Lynde, no pensa... no pot pensar que en Matthew és... és...» L'Anna no va poder dir la paraula terrible; es va marejar i es va tornar {pàl·lida|pal_lid}.",
-    "ric": "«Senyora Lynde, no pensa... no pot pensar que en Matthew és... és...» L'Anna no va ser capaç de dir la paraula terrible; se li va regirar l'estómac i es va tornar {pàl·lida|pal_lid} com la cera."
+    "facil": "«Senyora Lynde, no pensa… no pot pensar que en Matthew és… és…» L'Anna no va poder dir la paraula terrible; es va marejar i es va posar blanca com la cera.",
+    "normal": "«Senyora Lynde, no pensa… no pot pensar que en Matthew és… és…» L'Anna no va poder dir la paraula terrible; es va marejar i es va tornar {pàl·lida|pal_lid}.",
+    "ric": "«Senyora Lynde, no pensa… no pot pensar que en Matthew és… és…» L'Anna no va ser capaç de dir la paraula terrible; se li va regirar l'estómac i es va tornar {pàl·lida|pal_lid} com la cera."
    }
   },
   {
@@ -176,7 +176,7 @@
    "en": "\"Thank you, Diana.\" Anne looked earnestly into her friend's face. \"I think you won't misunderstand me when I say I want to be alone. I'm not afraid. I haven't been alone one minute since it happened--and I want to be. I want to be quite silent and quiet and try to realize it. I can't realize it. Half the time it seems to me that Matthew can't be dead; and the other half it seems as if he must have been dead for a long time and I've had this horrible dull ache ever since.\"",
    "ca": {
     "facil": "«Gràcies, Diana.» L'Anna va mirar la seva amiga als ulls. «Crec que no m'entendràs malament si et dic que vull estar sola. No tinc por. No he estat sola ni un minut des que ha passat, i ho vull. Vull estar callada i tranquil·la i provar d'entendre-ho. No m'ho puc creure. La meitat del temps em sembla que en Matthew no pot ser mort. L'altra meitat, que fa molt de temps que és mort i que tinc aquest dolor tan fosc des d'aleshores.»",
-    "normal": "«Gràcies, Diana.» L'Anna va mirar la seva amiga als ulls amb seriositat. «Crec que no m'entendràs malament si et dic que vull estar sola. No tinc por. No he estat sola ni un minut des que ha passat... i en vull estar. Vull estar ben callada i tranquil·la i provar de {fer-me'n càrrec|fer_se_carrec}. No me'n puc fer càrrec. La meitat del temps em sembla que en Matthew no pot ser mort; i l'altra meitat em sembla que ha de fer molt de temps que és mort i que jo porto aquest dolor horrible i sord des d'aleshores.»",
+    "normal": "«Gràcies, Diana.» L'Anna va mirar la seva amiga als ulls amb seriositat. «Crec que no m'entendràs malament si et dic que vull estar sola. No tinc por. No he estat sola ni un minut des que ha passat… i en vull estar. Vull estar ben callada i tranquil·la i provar de {fer-me'n càrrec|fer_se_carrec}. No me'n puc fer càrrec. La meitat del temps em sembla que en Matthew no pot ser mort; i l'altra meitat em sembla que ha de fer molt de temps que és mort i que jo porto aquest dolor horrible i sord des d'aleshores.»",
     "ric": "«Gràcies, Diana.» L'Anna va mirar la seva amiga als ulls, greu. «Crec que no m'entendràs malament si et dic que vull estar sola. No tinc por. No he estat sola ni un sol minut des que va passar, i en tinc ganes. Vull restar callada i tranquil·la i provar d'entendre-ho; però no hi ha manera de {fer-me'n càrrec|fer_se_carrec}. Una meitat del temps em sembla que en Matthew no pot ser mort, i l'altra meitat em sembla que deu fer molt que és mort i que jo arrossego aquest dolor horrible i sord des d'aleshores.»"
    }
   },
@@ -208,9 +208,9 @@
    "to": "emotiu",
    "en": "In the night she awakened, with the stillness and the darkness about her, and the recollection of the day came over her like a wave of sorrow. She could see Matthew's face smiling at her as he had smiled when they parted at the gate that last evening--she could hear his voice saying, \"My girl--my girl that I'm proud of.\" Then the tears came and Anne wept her heart out. Marilla heard her and crept in to comfort her.",
    "ca": {
-    "facil": "A la nit es va despertar, envoltada de silenci i de foscor, i el record del dia li va caure al damunt {de cop i volta|de_cop_i_volta}, com una onada de dolor. Veia la cara d'en Matthew, que li somreia com quan es van acomiadar a la porta del jardí aquell darrer vespre. Sentia la seva veu: «La meva nena... la meva nena, de qui estic tan orgullós.» Aleshores van venir les llàgrimes, i l'Anna va {esclatar a plorar|esclatar_plorar}. La Marilla la va sentir i va entrar sense fer soroll per consolar-la.",
-    "normal": "A la nit es va despertar, amb la quietud i la foscor al voltant, i el record del dia li va caure al damunt {de cop i volta|de_cop_i_volta} com una onada de dolor. Veia en Matthew somrient-li com havia somrigut quan es van acomiadar a la porta del jardí aquell darrer vespre; sentia la seva veu que deia: «La meva nena... la meva nena de qui estic tan orgullós.» Aleshores van venir les llàgrimes, i l'Anna va {esclatar a plorar|esclatar_plorar}. La Marilla la va sentir i va entrar sense fer soroll a consolar-la.",
-    "ric": "A la nit es va desvetllar, amb la quietud i la tenebra al voltant, i el record del dia es va abatre damunt seu {de cop i volta|de_cop_i_volta} com una onada de pena. Veia el rostre d'en Matthew somrient-li com havia somrigut quan es van separar a la porta del jardí aquell darrer vespre; sentia la seva veu que deia: «La meva nena... la meva nena de qui estic tan orgullós.» Aleshores van brollar les llàgrimes, i l'Anna va {esclatar a plorar|esclatar_plorar}. La Marilla la va sentir i es va esmunyir a l'habitació per consolar-la."
+    "facil": "A la nit es va despertar, envoltada de silenci i de foscor, i el record del dia li va caure al damunt {de cop i volta|de_cop_i_volta}, com una onada de dolor. Veia la cara d'en Matthew, que li somreia com quan es van acomiadar a la porta del jardí aquell darrer vespre. Sentia la seva veu: «La meva nena… la meva nena, de qui estic tan orgullós.» Aleshores van venir les llàgrimes, i l'Anna va {esclatar a plorar|esclatar_plorar}. La Marilla la va sentir i va entrar sense fer soroll per consolar-la.",
+    "normal": "A la nit es va despertar, amb la quietud i la foscor al voltant, i el record del dia li va caure al damunt {de cop i volta|de_cop_i_volta} com una onada de dolor. Veia en Matthew somrient-li com havia somrigut quan es van acomiadar a la porta del jardí aquell darrer vespre; sentia la seva veu que deia: «La meva nena… la meva nena de qui estic tan orgullós.» Aleshores van venir les llàgrimes, i l'Anna va {esclatar a plorar|esclatar_plorar}. La Marilla la va sentir i va entrar sense fer soroll a consolar-la.",
+    "ric": "A la nit es va desvetllar, amb la quietud i la tenebra al voltant, i el record del dia es va abatre damunt seu {de cop i volta|de_cop_i_volta} com una onada de pena. Veia el rostre d'en Matthew somrient-li com havia somrigut quan es van separar a la porta del jardí aquell darrer vespre; sentia la seva veu que deia: «La meva nena… la meva nena de qui estic tan orgullós.» Aleshores van brollar les llàgrimes, i l'Anna va {esclatar a plorar|esclatar_plorar}. La Marilla la va sentir i es va esmunyir a l'habitació per consolar-la."
    }
   },
   {
@@ -219,9 +219,9 @@
    "to": "tendre",
    "en": "\"There--there--don't cry so, dearie. It can't bring him back. It--it--isn't right to cry so. I knew that today, but I couldn't help it then. He'd always been such a good, kind brother to me--but God knows best.\"",
    "ca": {
-    "facil": "«Au, au... no ploris tant, maca. Això no el farà tornar. Ja ho sabia, avui, però no ho vaig poder evitar. Sempre havia estat un germà tan bo amb mi... però Déu sap què és millor.»",
-    "normal": "«Au, au... no ploris tant, maca. Això no el farà tornar. No... no està bé plorar així. Ja ho sabia, avui, però no ho vaig poder evitar. Sempre havia estat un germà tan bo i tan amable amb mi... però Déu sap què és millor.»",
-    "ric": "«Au, au... no ploris així, maca. Això no el farà tornar. No... no està bé plorar d'aquesta manera. Ja ho sabia, avui, però no ho vaig poder evitar. Sempre havia estat un germà tan bo i tan afectuós amb mi... però Déu sap què és millor.»"
+    "facil": "«Au, au… no ploris tant, maca. Això no el farà tornar. Ja ho sabia, avui, però no ho vaig poder evitar. Sempre havia estat un germà tan bo amb mi… però Déu sap què és millor.»",
+    "normal": "«Au, au… no ploris tant, maca. Això no el farà tornar. No… no està bé plorar així. Ja ho sabia, avui, però no ho vaig poder evitar. Sempre havia estat un germà tan bo i tan amable amb mi… però Déu sap què és millor.»",
+    "ric": "«Au, au… no ploris així, maca. Això no el farà tornar. No… no està bé plorar d'aquesta manera. Ja ho sabia, avui, però no ho vaig poder evitar. Sempre havia estat un germà tan bo i tan afectuós amb mi… però Déu sap què és millor.»"
    }
   },
   {
@@ -230,9 +230,9 @@
    "to": "emotiu",
    "en": "\"Oh, just let me cry, Marilla,\" sobbed Anne. \"The tears don't hurt me like that ache did. Stay here for a little while with me and keep your arm round me--so. I couldn't have Diana stay, she's good and kind and sweet--but it's not her sorrow--she's outside of it and she couldn't come close enough to my heart to help me. It's our sorrow--yours and mine. Oh, Marilla, what will we do without him?\"",
    "ca": {
-    "facil": "«Ai, deixi'm plorar, Marilla», va sanglotar l'Anna. «Les llàgrimes no em fan mal com aquell dolor. Quedi's amb mi i posi'm el braç al voltant... així. No volia que es quedés la Diana. És bona i dolça, però aquest no és el seu dolor. Ella és fora del dolor i no podia arribar al meu cor. És el nostre dolor, el seu i el meu. Ai, Marilla, què farem sense ell?»",
-    "normal": "«Ai, deixi'm plorar, Marilla», va sanglotar l'Anna. «Les llàgrimes no em fan mal com aquell dolor. Quedi's una estona aquí amb mi i posi'm el braç al voltant... així. No podia deixar que es quedés la Diana; és bona i amable i dolça... però aquest no és el seu dolor... ella és fora del dolor i no podia arribar prou a prop del meu cor per ajudar-me. És el nostre dolor, el seu i el meu. Ai, Marilla, què farem sense ell?»",
-    "ric": "«Ai, deixi'm plorar, Marilla», va sanglotar l'Anna. «Les llàgrimes no em fan mal com aquell dolor. Quedi's una estona aquí amb mi i posi'm el braç al voltant... així. No podia deixar que es quedés la Diana; és bona i amable i dolça... però aquest no és el seu dolor... ella és fora del dolor i no podia arribar prou a prop del meu cor per ajudar-me. És el nostre dolor, el seu i el meu. Ai, Marilla, què farem sense ell?»"
+    "facil": "«Ai, deixi'm plorar, Marilla», va sanglotar l'Anna. «Les llàgrimes no em fan mal com aquell dolor. Quedi's amb mi i posi'm el braç al voltant… així. No volia que es quedés la Diana. És bona i dolça, però aquest no és el seu dolor. Ella és fora del dolor i no podia arribar al meu cor. És el nostre dolor, el seu i el meu. Ai, Marilla, què farem sense ell?»",
+    "normal": "«Ai, deixi'm plorar, Marilla», va sanglotar l'Anna. «Les llàgrimes no em fan mal com aquell dolor. Quedi's una estona aquí amb mi i posi'm el braç al voltant… així. No podia deixar que es quedés la Diana; és bona i amable i dolça… però aquest no és el seu dolor… ella és fora del dolor i no podia arribar prou a prop del meu cor per ajudar-me. És el nostre dolor, el seu i el meu. Ai, Marilla, què farem sense ell?»",
+    "ric": "«Ai, deixi'm plorar, Marilla», va sanglotar l'Anna. «Les llàgrimes no em fan mal com aquell dolor. Quedi's una estona aquí amb mi i posi'm el braç al voltant… així. No podia deixar que es quedés la Diana; és bona i amable i dolça… però aquest no és el seu dolor… ella és fora del dolor i no podia arribar prou a prop del meu cor per ajudar-me. És el nostre dolor, el seu i el meu. Ai, Marilla, què farem sense ell?»"
    }
   },
   {
@@ -241,9 +241,9 @@
    "to": "tendre",
    "en": "\"We've got each other, Anne. I don't know what I'd do if you weren't here--if you'd never come. Oh, Anne, I know I've been kind of strict and harsh with you maybe--but you mustn't think I didn't love you as well as Matthew did, for all that. I want to tell you now when I can. It's never been easy for me to say things out of my heart, but at times like this it's easier. I love you as dear as if you were my own flesh and blood and you've been my joy and comfort ever since you came to Green Gables.\"",
    "ca": {
-    "facil": "«Ens tenim l'una a l'altra, Anna. No sé què faria si no haguessis vingut mai. Ai, Anna, sé que potser he estat massa dura amb tu... però no pensis que no t'estimava tant com en Matthew. Vull dir-t'ho ara, mentre puc. Mai no m'ha estat fàcil {obrir el cor|obrir_cor}, però en moments com aquest costa menys. T'estimo com si fossis de la meva sang, i has estat la meva alegria des que vas arribar a Teules Verdes.»",
-    "normal": "«Ens tenim l'una a l'altra, Anna. No sé què faria si tu no fossis aquí... si no haguessis vingut mai. Ai, Anna, ja sé que potser he estat una mica estricta i dura amb tu... però no pensis per això que no t'estimava tant com en Matthew. Vull dir-t'ho ara, mentre puc. Mai no m'ha estat fàcil {obrir el cor|obrir_cor}, però en moments com aquest és més fàcil. T'estimo tant com si fossis de la meva pròpia carn i sang, i has estat la meva alegria i el meu consol des que vas arribar a Teules Verdes.»",
-    "ric": "«Ens tenim l'una a l'altra, Anna. No sé què faria si tu no fossis aquí... si no haguessis arribat mai. Ai, Anna, ja sé que potser he estat massa severa i dura amb tu... però no pensis per això que no t'estimava tant com en Matthew. Vull dir-t'ho ara, mentre en tinc ocasió. Mai no m'ha estat fàcil {obrir el cor|obrir_cor}, però en moments com aquest costa menys. T'estimo tant com si fossis de la meva pròpia carn i sang, i has estat la meva alegria i el meu consol des que vas arribar a Teules Verdes.»"
+    "facil": "«Ens tenim l'una a l'altra, Anna. No sé què faria si no haguessis vingut mai. Ai, Anna, sé que potser he estat massa dura amb tu… però no pensis que no t'estimava tant com en Matthew. Vull dir-t'ho ara, mentre puc. Mai no m'ha estat fàcil {obrir el cor|obrir_cor}, però en moments com aquest costa menys. T'estimo com si fossis de la meva sang, i has estat la meva alegria des que vas arribar a Teules Verdes.»",
+    "normal": "«Ens tenim l'una a l'altra, Anna. No sé què faria si tu no fossis aquí… si no haguessis vingut mai. Ai, Anna, ja sé que potser he estat una mica estricta i dura amb tu… però no pensis per això que no t'estimava tant com en Matthew. Vull dir-t'ho ara, mentre puc. Mai no m'ha estat fàcil {obrir el cor|obrir_cor}, però en moments com aquest és més fàcil. T'estimo tant com si fossis de la meva pròpia carn i sang, i has estat la meva alegria i el meu consol des que vas arribar a Teules Verdes.»",
+    "ric": "«Ens tenim l'una a l'altra, Anna. No sé què faria si tu no fossis aquí… si no haguessis arribat mai. Ai, Anna, ja sé que potser he estat massa severa i dura amb tu… però no pensis per això que no t'estimava tant com en Matthew. Vull dir-t'ho ara, mentre en tinc ocasió. Mai no m'ha estat fàcil {obrir el cor|obrir_cor}, però en moments com aquest costa menys. T'estimo tant com si fossis de la meva pròpia carn i sang, i has estat la meva alegria i el meu consol des que vas arribar a Teules Verdes.»"
    }
   },
   {
@@ -263,9 +263,9 @@
    "to": "emotiu",
    "en": "\"It seems like disloyalty to Matthew, somehow, to find pleasure in these things now that he has gone,\" she said wistfully to Mrs. Allan one evening when they were together in the manse garden. \"I miss him so much--all the time--and yet, Mrs. Allan, the world and life seem very beautiful and interesting to me for all. Today Diana said something funny and I found myself laughing. I thought when it happened I could never laugh again. And it somehow seems as if I oughtn't to.\"",
    "ca": {
-    "facil": "«Em sembla que no soc lleial amb en Matthew, d'alguna manera, per trobar plaer en aquestes coses ara que se n'ha anat», va dir amb malenconia a la senyora Allan un vespre que eren juntes al jardí de la rectoria. «Se'm fa molt dur sense ell, tot el temps... i tanmateix, senyora Allan, el món i la vida em semblen molt bells. Avui la Diana ha dit una cosa divertida i m'he trobat rient. Quan va passar, vaig pensar que no tornaria a riure mai més. I d'alguna manera em sembla que no hauria de fer-ho.»",
-    "normal": "«Em sembla que traeixo en Matthew, d'alguna manera, per trobar plaer en aquestes coses ara que se n'ha anat», va dir amb malenconia a la senyora Allan un vespre que eren juntes al jardí de la rectoria. «L'{anyoro|anyorar} tant... tot el temps... i, tanmateix, senyora Allan, el món i la vida em semblen molt bells i interessants. Avui la Diana ha dit una cosa divertida i m'he trobat rient. Quan va passar, vaig pensar que no tornaria a riure mai més. I d'alguna manera em sembla que no hauria de fer-ho.»",
-    "ric": "«Em sembla una {deslleialtat|deslleialtat} envers en Matthew, d'alguna manera, trobar plaer en aquestes coses ara que se n'ha anat», va dir amb malenconia a la senyora Allan un vespre que eren juntes al jardí de la rectoria. «L'{anyoro|anyorar} tant... tot el temps... i, tanmateix, senyora Allan, el món i la vida em semblen molt bells i interessants. Avui la Diana ha dit una cosa divertida i m'he sorprès rient. Quan va passar, vaig pensar que no tornaria a riure mai més. I d'alguna manera em sembla que no hauria de fer-ho.»"
+    "facil": "«Em sembla que no soc lleial amb en Matthew, d'alguna manera, per trobar plaer en aquestes coses ara que se n'ha anat», va dir amb malenconia a la senyora Allan un vespre que eren juntes al jardí de la rectoria. «Se'm fa molt dur sense ell, tot el temps… i tanmateix, senyora Allan, el món i la vida em semblen molt bells. Avui la Diana ha dit una cosa divertida i m'he trobat rient. Quan va passar, vaig pensar que no tornaria a riure mai més. I d'alguna manera em sembla que no hauria de fer-ho.»",
+    "normal": "«Em sembla que traeixo en Matthew, d'alguna manera, per trobar plaer en aquestes coses ara que se n'ha anat», va dir amb malenconia a la senyora Allan un vespre que eren juntes al jardí de la rectoria. «L'{anyoro|anyorar} tant… tot el temps… i, tanmateix, senyora Allan, el món i la vida em semblen molt bells i interessants. Avui la Diana ha dit una cosa divertida i m'he trobat rient. Quan va passar, vaig pensar que no tornaria a riure mai més. I d'alguna manera em sembla que no hauria de fer-ho.»",
+    "ric": "«Em sembla una {deslleialtat|deslleialtat} envers en Matthew, d'alguna manera, trobar plaer en aquestes coses ara que se n'ha anat», va dir amb malenconia a la senyora Allan un vespre que eren juntes al jardí de la rectoria. «L'{anyoro|anyorar} tant… tot el temps… i, tanmateix, senyora Allan, el món i la vida em semblen molt bells i interessants. Avui la Diana ha dit una cosa divertida i m'he sorprès rient. Quan va passar, vaig pensar que no tornaria a riure mai més. I d'alguna manera em sembla que no hauria de fer-ho.»"
    }
   },
   {
@@ -373,9 +373,9 @@
    "to": "humor",
    "en": "\"Yes, indeed. I shall never forget it,\" smiled Anne, touching the heavy braid of hair that was wound about her shapely head. \"I laugh a little now sometimes when I think what a worry my hair used to be to me--but I don't laugh much, because it was a very real trouble then. I did suffer terribly over my hair and my freckles. My freckles are really gone; and people are nice enough to tell me my hair is auburn now--all but Josie Pye. She informed me yesterday that she really thought it was redder than ever, or at least my black dress made it look redder, and she asked me if people who had red hair ever got used to having it. Marilla, I've almost decided to give up trying to like Josie Pye. I've made what I would once have called a heroic effort to like her, but Josie Pye won't be liked.\"",
    "ca": {
-    "facil": "«I tant. No ho oblidaré mai», va somriure l'Anna, tocant la trena gruixuda que duia enrotllada al cap. «Ara a vegades ric una mica quan penso en la preocupació que em donaven els cabells. Però no ric gaire, perquè llavors era un problema molt real. Vaig patir molt pels cabells i per les pigues. Les pigues se me n'han anat de debò. Ara la gent diu que els cabells són castany rogenc... tothom menys la Josie Pye. Ahir em va dir que els veu més vermells que mai. I va preguntar si la gent de cabells vermells s'hi acostuma mai. Marilla, he decidit deixar de provar d'estimar la Josie Pye. He fet un esforç heroic per estimar-la, però no vol que l'estimin.»",
-    "normal": "«I tant. No ho oblidaré mai», va somriure l'Anna, tocant la trena gruixuda que duia enrotllada al voltant del cap. «Ara a vegades ric una mica quan penso en la preocupació que em donaven els cabells... però no ric gaire, perquè llavors era un problema molt real. Vaig patir molt pels cabells i per les pigues. Les pigues se me n'han anat de debò, i la gent és prou amable per dir-me que ara els cabells són castany rogenc... tothom menys la Josie Pye. Ahir em va dir que de debò pensava que eren més vermells que mai, o almenys que el meu vestit negre els feia semblar més vermells, i em va preguntar si la gent que té els cabells vermells s'hi acostuma mai. Marilla, gairebé he decidit deixar de provar d'estimar la Josie Pye. He fet un esforç que abans hauria dit heroic per estimar-la, però la Josie Pye no vol que l'estimin.»",
-    "ric": "«I tant. No ho oblidaré mai», va somriure l'Anna, tocant la trena gruixuda que duia enrotllada al voltant del seu cap ben format. «Ara a vegades ric una mica quan penso en la preocupació que em donaven els cabells... però no ric gaire, perquè llavors era un problema molt real. Vaig patir terriblement pels cabells i per les pigues. Les pigues se me n'han anat de debò, i la gent és prou amable per dir-me que ara els cabells són castany rogenc... tothom menys la Josie Pye. Ahir em va dir que de debò pensava que eren més vermells que mai, o almenys que el meu vestit negre els feia semblar més vermells, i em va preguntar si la gent que té els cabells vermells s'hi acostuma mai. Marilla, gairebé he decidit renunciar a estimar la Josie Pye. He fet un esforç que abans hauria anomenat heroic per apreciar-la, però la Josie Pye no es deixa estimar.»"
+    "facil": "«I tant. No ho oblidaré mai», va somriure l'Anna, tocant la trena gruixuda que duia enrotllada al cap. «Ara a vegades ric una mica quan penso en la preocupació que em donaven els cabells. Però no ric gaire, perquè llavors era un problema molt real. Vaig patir molt pels cabells i per les pigues. Les pigues se me n'han anat de debò. Ara la gent diu que els cabells són castany rogenc… tothom menys la Josie Pye. Ahir em va dir que els veu més vermells que mai. I va preguntar si la gent de cabells vermells s'hi acostuma mai. Marilla, he decidit deixar de provar d'estimar la Josie Pye. He fet un esforç heroic per estimar-la, però no vol que l'estimin.»",
+    "normal": "«I tant. No ho oblidaré mai», va somriure l'Anna, tocant la trena gruixuda que duia enrotllada al voltant del cap. «Ara a vegades ric una mica quan penso en la preocupació que em donaven els cabells… però no ric gaire, perquè llavors era un problema molt real. Vaig patir molt pels cabells i per les pigues. Les pigues se me n'han anat de debò, i la gent és prou amable per dir-me que ara els cabells són castany rogenc… tothom menys la Josie Pye. Ahir em va dir que de debò pensava que eren més vermells que mai, o almenys que el meu vestit negre els feia semblar més vermells, i em va preguntar si la gent que té els cabells vermells s'hi acostuma mai. Marilla, gairebé he decidit deixar de provar d'estimar la Josie Pye. He fet un esforç que abans hauria dit heroic per estimar-la, però la Josie Pye no vol que l'estimin.»",
+    "ric": "«I tant. No ho oblidaré mai», va somriure l'Anna, tocant la trena gruixuda que duia enrotllada al voltant del seu cap ben format. «Ara a vegades ric una mica quan penso en la preocupació que em donaven els cabells… però no ric gaire, perquè llavors era un problema molt real. Vaig patir terriblement pels cabells i per les pigues. Les pigues se me n'han anat de debò, i la gent és prou amable per dir-me que ara els cabells són castany rogenc… tothom menys la Josie Pye. Ahir em va dir que de debò pensava que eren més vermells que mai, o almenys que el meu vestit negre els feia semblar més vermells, i em va preguntar si la gent que té els cabells vermells s'hi acostuma mai. Marilla, gairebé he decidit renunciar a estimar la Josie Pye. He fet un esforç que abans hauria anomenat heroic per apreciar-la, però la Josie Pye no es deixa estimar.»"
    }
   },
   {
@@ -450,9 +450,9 @@
    "to": "curiositat",
    "en": "\"Oh, Marilla--and what happened?--why didn't you--\"",
    "ca": {
-    "facil": "«Ai, Marilla... i què va passar? Per què no...»",
-    "normal": "«Ai, Marilla... i què va passar? Per què no...»",
-    "ric": "«Ai, Marilla... i què va passar? Per què no...»"
+    "facil": "«Ai, Marilla… i què va passar? Per què no…»",
+    "normal": "«Ai, Marilla… i què va passar? Per què no…»",
+    "ric": "«Ai, Marilla… i què va passar? Per què no…»"
    }
   },
   {
@@ -462,8 +462,8 @@
    "en": "\"We had a quarrel. I wouldn't forgive him when he asked me to. I meant to, after awhile--but I was sulky and angry and I wanted to punish him first. He never came back--the Blythes were all mighty independent. But I always felt--rather sorry. I've always kind of wished I'd forgiven him when I had the chance.\"",
    "ca": {
     "facil": "«Ens vam barallar. No el vaig voler perdonar quan m'ho va demanar. Pensava fer-ho, però estava {emmurriada|emmurriat} i enfadada i volia castigar-lo primer. No va tornar mai més: els Blythe eren molt orgullosos. Però sempre he sentit una mica de pena. Sempre he volgut haver-lo perdonat quan vaig poder.»",
-    "normal": "«Ens vam barallar. No el vaig voler perdonar quan em va demanar que ho fes. Pensava fer-ho passat un temps, però estava {emmurriada|emmurriat} i enfadada i volia castigar-lo primer. Ell no va tornar mai més: els Blythe eren tots molt orgullosos. Però sempre he sentit... una mica de pena. Sempre he desitjat una mica haver-lo perdonat quan en vaig tenir ocasió.»",
-    "ric": "«Ens vam barallar. No el vaig voler perdonar quan em va demanar que ho fes. Pensava fer-ho amb el temps, però estava {emmurriada|emmurriat} i enfadada i primer volia castigar-lo. Ell no va tornar mai més: els Blythe eren tots molt orgullosos. Però sempre he sentit... una mica de recança. Sempre he desitjat haver-lo perdonat quan en vaig tenir ocasió.»"
+    "normal": "«Ens vam barallar. No el vaig voler perdonar quan em va demanar que ho fes. Pensava fer-ho passat un temps, però estava {emmurriada|emmurriat} i enfadada i volia castigar-lo primer. Ell no va tornar mai més: els Blythe eren tots molt orgullosos. Però sempre he sentit… una mica de pena. Sempre he desitjat una mica haver-lo perdonat quan en vaig tenir ocasió.»",
+    "ric": "«Ens vam barallar. No el vaig voler perdonar quan em va demanar que ho fes. Pensava fer-ho amb el temps, però estava {emmurriada|emmurriat} i enfadada i primer volia castigar-lo. Ell no va tornar mai més: els Blythe eren tots molt orgullosos. Però sempre he sentit… una mica de recança. Sempre he desitjat haver-lo perdonat quan en vaig tenir ocasió.»"
    }
   },
   {

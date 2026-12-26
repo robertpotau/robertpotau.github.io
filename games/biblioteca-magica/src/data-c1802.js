@@ -791,7 +791,7 @@
   },
   "pigues": {
    "tipus": "vocabulari",
-   "categoria": "cos",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "piga",
    "en": "freckles",
@@ -804,7 +804,7 @@
   },
   "pegat": {
    "tipus": "vocabulari",
-   "categoria": "roba",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "pegat",
    "en": "patches",
@@ -817,7 +817,7 @@
   },
   "sargit": {
    "tipus": "vocabulari",
-   "categoria": "roba",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "sargit",
    "en": "darns",
@@ -830,7 +830,7 @@
   },
   "forrellat": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "forrellat",
    "en": "bolt",
@@ -843,7 +843,7 @@
   },
   "trangol": {
    "tipus": "vocabulari",
-   "categoria": "situació",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "tràngol",
    "en": "affliction",
@@ -856,7 +856,7 @@
   },
   "pardal": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "pardal",
    "en": "sparrow",
@@ -869,7 +869,7 @@
   },
   "escataineig": {
    "tipus": "vocabulari",
-   "categoria": "so",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "escataineig",
    "en": "cackling",
@@ -882,7 +882,7 @@
   },
   "cresta": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "cresta",
    "en": "comb",
@@ -895,7 +895,7 @@
   },
   "aviram": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "aviram",
    "en": "henyard",
@@ -908,7 +908,7 @@
   },
   "amagatall": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "amagatall",
    "en": "hiding places",
@@ -921,7 +921,7 @@
   },
   "inofensiu": {
    "tipus": "vocabulari",
-   "categoria": "caràcter",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "inofensiu",
    "en": "inoffensive",
@@ -947,7 +947,7 @@
   },
   "malicia": {
    "tipus": "vocabulari",
-   "categoria": "sentiment",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "malícia",
    "en": "wickedness",
@@ -960,7 +960,7 @@
   },
   "ullals": {
    "tipus": "vocabulari",
-   "categoria": "cos",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "ullal",
    "en": "eye-teeth",
@@ -973,7 +973,7 @@
   },
   "mestressa": {
    "tipus": "vocabulari",
-   "categoria": "persona",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "mestressa",
    "en": "mistress",
@@ -986,7 +986,7 @@
   },
   "capcot": {
    "tipus": "vocabulari",
-   "categoria": "estat",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "capcot",
    "en": "crestfallen",
@@ -999,7 +999,7 @@
   },
   "bramular": {
    "tipus": "verb",
-   "categoria": "so",
+   "categoria": "verb",
    "dificultat": 3,
    "lema": "bramular",
    "en": "bellowing",
@@ -1012,7 +1012,7 @@
   },
   "banyes": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "banya",
    "en": "horns",
@@ -1025,7 +1025,7 @@
   },
   "guitza": {
    "tipus": "vocabulari",
-   "categoria": "acció",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "guitza",
    "en": "a kick",
@@ -1038,7 +1038,7 @@
   },
   "vespa": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "vespa",
    "en": "wasp",
@@ -1051,7 +1051,7 @@
   },
   "galleda": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "galleda",
    "en": "milk pail",
@@ -1064,7 +1064,7 @@
   },
   "parany": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "parany",
    "en": "snares",
@@ -1077,7 +1077,7 @@
   },
   "aldarull": {
    "tipus": "vocabulari",
-   "categoria": "so",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "aldarull",
    "en": "racket",
@@ -1090,7 +1090,7 @@
   },
   "bardissa": {
    "tipus": "vocabulari",
-   "categoria": "paisatge",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "bardissa",
    "en": "broad hedge",
@@ -1116,7 +1116,7 @@
   },
   "cobert": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "cobert",
    "en": "outhouses",
@@ -1129,7 +1129,7 @@
   },
   "refilar": {
    "tipus": "verb",
-   "categoria": "so",
+   "categoria": "verb",
    "dificultat": 3,
    "lema": "refilar",
    "en": "twittered",
@@ -1142,7 +1142,7 @@
   },
   "ocell_pas": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "ocell de pas",
    "en": "birds of passage",
@@ -1155,7 +1155,7 @@
   },
   "estol": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "estol",
    "en": "flocks",
@@ -1168,7 +1168,7 @@
   },
   "tonificant": {
    "tipus": "vocabulari",
-   "categoria": "sensació",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "tonificant",
    "en": "bracing",
@@ -1181,7 +1181,7 @@
   },
   "esvalotar": {
    "tipus": "verb",
-   "categoria": "estat",
+   "categoria": "verb",
    "dificultat": 3,
    "lema": "esvalotar-se",
    "en": "unruly",
@@ -1207,7 +1207,7 @@
   },
   "relliscos": {
    "tipus": "vocabulari",
-   "categoria": "qualitat",
+   "categoria": "adjectiu",
    "dificultat": 1,
    "lema": "relliscós",
    "en": "slippery",
@@ -1220,7 +1220,7 @@
   },
   "plomissol": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "plomissol",
    "en": "down",

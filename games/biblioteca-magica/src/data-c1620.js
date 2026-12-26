@@ -33,8 +33,8 @@
    "en": "Tremava di freddo o di paura? Chi lo sa?... Forse un po' dell'uno e un po' dell'altra. Ma Pinocchio, credendo che quel tremito fosse di paura, gli disse per confortarlo:",
    "ca": {
     "facil": "Tremolava de fred o de por? Qui ho sap. Potser una mica de cada cosa. Però en Pinotxo va pensar que era de por, i per animar-lo li va dir:",
-    "normal": "Tremolava de fred o de por? Qui ho sap?... Potser una mica d'una cosa i una mica de l'altra. Però en Pinotxo, que creia que aquell tremolor era de por, li va dir per consolar-lo:",
-    "ric": "Tremolava de fred o d'{esglai|esglai}? Qui ho sap?... Potser una mica de l'un i una mica de l'altre. Però en Pinotxo, convençut que aquell tremolor era de por, li va dir per reconfortar-lo:"
+    "normal": "Tremolava de fred o de por? Qui ho sap?… Potser una mica d'una cosa i una mica de l'altra. Però en Pinotxo, que creia que aquell tremolor era de por, li va dir per consolar-lo:",
+    "ric": "Tremolava de fred o d'{esglai|esglai}? Qui ho sap?… Potser una mica de l'un i una mica de l'altre. Però en Pinotxo, convençut que aquell tremolor era de por, li va dir per reconfortar-lo:"
    }
   },
   {
@@ -77,8 +77,8 @@
    "en": "Il povero Pinocchio faceva finta di esser di buon umore: ma invece.... invece cominciava a scoraggirsi: le forze gli scemavano, il suo respiro diventava grosso e affannoso.... insomma non ne poteva più, e la spiaggia era sempre lontana.",
    "ca": {
     "facil": "El pobre Pinotxo feia veure que estava de bon humor. Però en realitat començava a perdre l'ànim. Les forces li {minvaven|minvar} i respirava amb dificultat. Ja no podia més, i la platja era sempre lluny.",
-    "normal": "El pobre Pinotxo feia veure que estava de bon humor, però en realitat... en realitat començava a desanimar-se: les forces li {minvaven|minvar} i la respiració se li feia {feixuga|feixuc}... en fi, que ja no podia més, i la platja continuava lluny.",
-    "ric": "El pobre Pinotxo es mostrava de bon humor, però en realitat... en realitat ja se sentia {defallir|defallir}: les forces li {minvaven|minvar}, l'alè se li feia {feixuc|feixuc}... vaja, que ja no donava més de si, i la platja encara quedava lluny."
+    "normal": "El pobre Pinotxo feia veure que estava de bon humor, però en realitat… en realitat començava a desanimar-se: les forces li {minvaven|minvar} i la respiració se li feia {feixuga|feixuc}… en fi, que ja no podia més, i la platja continuava lluny.",
+    "ric": "El pobre Pinotxo es mostrava de bon humor, però en realitat… en realitat ja se sentia {defallir|defallir}: les forces li {minvaven|minvar}, l'alè se li feia {feixuc|feixuc}… vaja, que ja no donava més de si, i la platja encara quedava lluny."
    }
   },
   {
@@ -98,9 +98,9 @@
    "to": "tensio",
    "en": "— Babbo mio, aiutatemi.... perchè io muoio.... —",
    "ca": {
-    "facil": "«Pare meu, ajuda'm... perquè em moro...»",
-    "normal": "«Pare meu, ajuda'm... perquè em moro...»",
-    "ric": "«Pare meu, ajuda'm... que em moro...»"
+    "facil": "«Pare meu, ajuda'm… perquè em moro…»",
+    "normal": "«Pare meu, ajuda'm… perquè em moro…»",
+    "ric": "«Pare meu, ajuda'm… que em moro…»"
    }
   },
   {
@@ -142,9 +142,9 @@
    "to": "curiositat",
    "en": "— Questa voce la riconosco! Tu sei Pinocchio!...",
    "ca": {
-    "facil": "«Conec aquesta veu! Tu ets en Pinotxo!...»",
-    "normal": "«Aquesta veu la conec! Tu ets en Pinotxo!...»",
-    "ric": "«Aquesta veu em sona! Tu ets en Pinotxo!...»"
+    "facil": "«Conec aquesta veu! Tu ets en Pinotxo!…»",
+    "normal": "«Aquesta veu la conec! Tu ets en Pinotxo!…»",
+    "ric": "«Aquesta veu em sona! Tu ets en Pinotxo!…»"
    }
   },
   {
@@ -263,9 +263,9 @@
    "to": "trist",
    "en": "— Amico mio, tu hai salvato il mio babbo! Dunque non ho parole per ringraziarti abbastanza! Permetti almeno che ti dia un bacio, in segno di riconoscenza eterna!... —",
    "ca": {
-    "facil": "«Amiga meva, has salvat el meu pare! No tinc paraules per donar-te les gràcies! Deixa que almenys et faci un petó, per mostrar-te el meu agraïment per sempre!...»",
-    "normal": "«Amiga meva, has salvat el meu pare! Per tant, no tinc paraules per agrair-t'ho prou! Permet almenys que et doni un petó, en senyal d'un agraïment etern!...»",
-    "ric": "«Amiga meva, has salvat el meu pare! No trobo paraules per donar-te les gràcies com cal! Deixa'm almenys fer-te un petó, en prova d'un agraïment etern!...»"
+    "facil": "«Amiga meva, has salvat el meu pare! No tinc paraules per donar-te les gràcies! Deixa que almenys et faci un petó, per mostrar-te el meu agraïment per sempre!…»",
+    "normal": "«Amiga meva, has salvat el meu pare! Per tant, no tinc paraules per agrair-t'ho prou! Permet almenys que et doni un petó, en senyal d'un agraïment etern!…»",
+    "ric": "«Amiga meva, has salvat el meu pare! No trobo paraules per donar-te les gràcies com cal! Deixa'm almenys fer-te un petó, en prova d'un agraïment etern!…»"
    }
   },
   {
@@ -428,9 +428,9 @@
    "to": "trist",
    "en": "— Abbi compassione di noi!...",
    "ca": {
-    "facil": "«Tingues compassió de nosaltres!...»",
-    "normal": "«Tingues compassió de nosaltres!...»",
-    "ric": "«Apiada't de nosaltres!...»"
+    "facil": "«Tingues compassió de nosaltres!…»",
+    "normal": "«Tingues compassió de nosaltres!…»",
+    "ric": "«Apiada't de nosaltres!…»"
    }
   },
   {
@@ -461,9 +461,9 @@
    "to": "trist",
    "en": "— Non ci abbandonare!...",
    "ca": {
-    "facil": "«No ens abandonis!...»",
-    "normal": "«No ens abandonis!...»",
-    "ric": "«No ens abandonis!...»"
+    "facil": "«No ens abandonis!…»",
+    "normal": "«No ens abandonis!…»",
+    "ric": "«No ens abandonis!…»"
    }
   },
   {
@@ -472,9 +472,9 @@
    "to": "trist",
    "en": "— are...! — ripetè il Gatto.",
    "ca": {
-    "facil": "«...donis...!», va repetir el Gat.",
-    "normal": "«...donis...!», va repetir el Gat.",
-    "ric": "«...donis...!», va repetir el Gat."
+    "facil": "«…donis…!», va repetir el Gat.",
+    "normal": "«…donis…!», va repetir el Gat.",
+    "ric": "«…donis…!», va repetir el Gat."
    }
   },
   {
@@ -626,9 +626,9 @@
    "to": "trist",
    "en": "— Hai ragione, Grillino! Scaccia anche me.... tira anche a me un manico di martello: ma abbi pietà del mio povero babbo...",
    "ca": {
-    "facil": "«Tens raó, Grillet! Fes-me fora també a mi... tira'm també a mi un mànec de martell. Però tingues pietat del meu pobre pare...»",
-    "normal": "«Tens raó, Grillet! Fes-me fora també a mi... tira'm també a mi un mànec de martell; però tingues pietat del meu pobre pare...»",
-    "ric": "«Tens raó, Grillet! Foragita'm a mi també... tira'm també a mi un mànec de martell; però compadeix-te del meu pobre pare...»"
+    "facil": "«Tens raó, Grillet! Fes-me fora també a mi… tira'm també a mi un mànec de martell. Però tingues pietat del meu pobre pare…»",
+    "normal": "«Tens raó, Grillet! Fes-me fora també a mi… tira'm també a mi un mànec de martell; però tingues pietat del meu pobre pare…»",
+    "ric": "«Tens raó, Grillet! Foragita'm a mi també… tira'm també a mi un mànec de martell; però compadeix-te del meu pobre pare…»"
    }
   },
   {
@@ -692,9 +692,9 @@
    "to": "curiositat",
    "en": "— E quando ritornerà?...",
    "ca": {
-    "facil": "«I quan tornarà?...»",
-    "normal": "«I quan tornarà?...»",
-    "ric": "«I quan tornarà?...»"
+    "facil": "«I quan tornarà?…»",
+    "normal": "«I quan tornarà?…»",
+    "ric": "«I quan tornarà?…»"
    }
   },
   {
@@ -703,9 +703,9 @@
    "to": "trist",
    "en": "— Non ritornerà mai. Ieri è partita tutta afflitta, e, belando, pareva che dicesse: «Povero Pinocchio!... oramai non lo rivedrò più!... Il Pesce-cane a quest'ora l'avrà bell'e divorato!...»",
    "ca": {
-    "facil": "«No tornarà mai. Ahir va marxar molt trista i, entre bels, semblava que digués: “Pobre Pinotxo!... Ja no el tornaré a veure mai més!... A aquesta hora el Tauró ja se l'haurà empassat!...”»",
-    "normal": "«No tornarà mai. Ahir va marxar tota {afligida|afligit} i, {belant|belar}, semblava que digués: “Pobre Pinotxo!... Ja no el tornaré a veure mai més!... A aquesta hora el Tauró ja se l'haurà empassat!...”»",
-    "ric": "«No tornarà mai. Ahir va partir tota {afligida|afligit} i, {belant|belar}, semblava que digués: “Pobre Pinotxo!... Ja no el tornaré a veure mai més!... A aquesta hora el Tauró ja se l'haurà empassat!...”»"
+    "facil": "«No tornarà mai. Ahir va marxar molt trista i, entre bels, semblava que digués: “Pobre Pinotxo!… Ja no el tornaré a veure mai més!… A aquesta hora el Tauró ja se l'haurà empassat!…”»",
+    "normal": "«No tornarà mai. Ahir va marxar tota {afligida|afligit} i, {belant|belar}, semblava que digués: “Pobre Pinotxo!… Ja no el tornaré a veure mai més!… A aquesta hora el Tauró ja se l'haurà empassat!…”»",
+    "ric": "«No tornarà mai. Ahir va partir tota {afligida|afligit} i, {belant|belar}, semblava que digués: “Pobre Pinotxo!… Ja no el tornaré a veure mai més!… A aquesta hora el Tauró ja se l'haurà empassat!…”»"
    }
   },
   {
@@ -714,9 +714,9 @@
    "to": "trist",
    "en": "— Ha detto proprio così?... Dunque era lei!... era lei!... era la mia cara Fatina!... — cominciò a urlare Pinocchio, singhiozzando e piangendo dirottamente.",
    "ca": {
-    "facil": "«Ha dit això de debò?... Doncs era ella!... Era ella!... Era la meva estimada Fada!...», va començar a cridar en Pinotxo, plorant molt fort.",
-    "normal": "«Ha dit això de debò?... Doncs era ella!... Era ella!... Era la meva estimada Fada!...», va començar a cridar en Pinotxo, sanglotant i {plorant a bots i barrals|bots_i_barrals}.",
-    "ric": "«Ha dit això de debò?... Llavors era ella!... Era ella!... Era la meva estimada Fada!...», va començar a udolar en Pinotxo, sanglotant i {plorant a bots i barrals|bots_i_barrals}."
+    "facil": "«Ha dit això de debò?… Doncs era ella!… Era ella!… Era la meva estimada Fada!…», va començar a cridar en Pinotxo, plorant molt fort.",
+    "normal": "«Ha dit això de debò?… Doncs era ella!… Era ella!… Era la meva estimada Fada!…», va començar a cridar en Pinotxo, sanglotant i {plorant a bots i barrals|bots_i_barrals}.",
+    "ric": "«Ha dit això de debò?… Llavors era ella!… Era ella!… Era la meva estimada Fada!…», va començar a udolar en Pinotxo, sanglotant i {plorant a bots i barrals|bots_i_barrals}."
    }
   },
   {
@@ -868,9 +868,9 @@
    "to": "calm",
    "en": "— Mi proverò....",
    "ca": {
-    "facil": "«Ho provaré...»",
-    "normal": "«Ho provaré...»",
-    "ric": "«Ho provaré...»"
+    "facil": "«Ho provaré…»",
+    "normal": "«Ho provaré…»",
+    "ric": "«Ho provaré…»"
    }
   },
   {

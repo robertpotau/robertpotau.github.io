@@ -153,9 +153,9 @@
    "to": "alegre",
    "en": "Alice couldn't help laughing, as she said, \"I don't want you to hire me—and I don't care for jam.\"",
    "ca": {
-    "facil": "L'Alícia no va poder estar-se de riure i va dir: «No vull que em contracti... i la melmelada no m'agrada.»",
-    "normal": "L'Alícia no va poder evitar de riure mentre deia: «No vull que em contracti... i tampoc no m'agrada, la melmelada.»",
-    "ric": "L'Alícia no va poder reprimir un riure i va dir: «No vull que em contracti... i, a més, no m'agrada gens, la melmelada.»"
+    "facil": "L'Alícia no va poder estar-se de riure i va dir: «No vull que em contracti… i la melmelada no m'agrada.»",
+    "normal": "L'Alícia no va poder evitar de riure mentre deia: «No vull que em contracti… i tampoc no m'agrada, la melmelada.»",
+    "ric": "L'Alícia no va poder reprimir un riure i va dir: «No vull que em contracti… i, a més, no m'agrada gens, la melmelada.»"
    }
   },
   {
@@ -230,9 +230,9 @@
    "to": "calm",
    "en": "\"That's the effect of living backwards,\" the Queen said kindly: \"it always makes one a little giddy at first—\"",
    "ca": {
-    "facil": "«És l'efecte de {viure cap enrere|viure_cap_enrere}», va dir la Reina amablement. «Al principi sempre fa venir una mica de mareig...»",
-    "normal": "«És l'efecte de {viure cap enrere|viure_cap_enrere}», va dir la Reina amablement: «al principi sempre fa venir una mica de mareig...»",
-    "ric": "«És l'efecte de {viure cap enrere|viure_cap_enrere}», va dir la Reina amb dolçor: «al principi sempre fa venir un petit mareig...»"
+    "facil": "«És l'efecte de {viure cap enrere|viure_cap_enrere}», va dir la Reina amablement. «Al principi sempre fa venir una mica de mareig…»",
+    "normal": "«És l'efecte de {viure cap enrere|viure_cap_enrere}», va dir la Reina amablement: «al principi sempre fa venir una mica de mareig…»",
+    "ric": "«És l'efecte de {viure cap enrere|viure_cap_enrere}», va dir la Reina amb dolçor: «al principi sempre fa venir un petit mareig…»"
    }
   },
   {
@@ -252,9 +252,9 @@
    "to": "pensatiu",
    "en": "\"—but there's one great advantage in it, that one's memory works both ways.\"",
    "ca": {
-    "facil": "«...però té un gran avantatge: la memòria funciona en els dos sentits.»",
-    "normal": "«...però té un gran avantatge, i és que la memòria funciona en les dues direccions.»",
-    "ric": "«...però té un gran avantatge, i és que la memòria funciona tant cap endavant com cap enrere.»"
+    "facil": "«…però té un gran avantatge: la memòria funciona en els dos sentits.»",
+    "normal": "«…però té un gran avantatge, i és que la memòria funciona en les dues direccions.»",
+    "ric": "«…però té un gran avantatge, i és que la memòria funciona tant cap endavant com cap enrere.»"
    }
   },
   {
@@ -395,9 +395,9 @@
    "to": "tensio",
    "en": "Alice was just beginning to say \"There's a mistake somewhere—,\" when the Queen began screaming so loud that she had to leave the sentence unfinished. \"Oh, oh, oh!\" shouted the Queen, shaking her hand about as if she wanted to shake it off. \"My finger's bleeding! Oh, oh, oh, oh!\"",
    "ca": {
-    "facil": "L'Alícia just començava a dir «Hi ha una errada en alguna banda...», quan la Reina va començar a cridar tan fort que va haver de deixar la frase a mitges. «Oh, oh, oh!», va cridar la Reina, sacsejant la mà com si la volgués llençar lluny. «Em surt sang del dit! Oh, oh, oh, oh!»",
-    "normal": "L'Alícia just començava a dir «Hi ha una errada en alguna banda...», quan la Reina va començar a cridar tan fort que ella va haver de deixar la frase a mitges. «Oh, oh, oh!», va cridar la Reina, sacsejant la mà com si se la volgués treure. «Em sagna el dit! Oh, oh, oh, oh!»",
-    "ric": "L'Alícia començava just a dir «Aquí hi ha una errada, en algun lloc...», quan la Reina va esclatar en uns crits tan forts que ella va haver de deixar la frase a mitges. «Oh, oh, oh!», va udolar la Reina, sacsejant la mà com si se la volgués desprendre del braç. «Em sagna el dit! Oh, oh, oh, oh!»"
+    "facil": "L'Alícia just començava a dir «Hi ha una errada en alguna banda…», quan la Reina va començar a cridar tan fort que va haver de deixar la frase a mitges. «Oh, oh, oh!», va cridar la Reina, sacsejant la mà com si la volgués llençar lluny. «Em surt sang del dit! Oh, oh, oh, oh!»",
+    "normal": "L'Alícia just començava a dir «Hi ha una errada en alguna banda…», quan la Reina va començar a cridar tan fort que ella va haver de deixar la frase a mitges. «Oh, oh, oh!», va cridar la Reina, sacsejant la mà com si se la volgués treure. «Em sagna el dit! Oh, oh, oh, oh!»",
+    "ric": "L'Alícia començava just a dir «Aquí hi ha una errada, en algun lloc…», quan la Reina va esclatar en uns crits tan forts que ella va haver de deixar la frase a mitges. «Oh, oh, oh!», va udolar la Reina, sacsejant la mà com si se la volgués desprendre del braç. «Em sagna el dit! Oh, oh, oh, oh!»"
    }
   },
   {
@@ -428,9 +428,9 @@
    "to": "tensio",
    "en": "\"I haven't pricked it yet,\" the Queen said, \"but I soon shall—oh, oh, oh!\"",
    "ca": {
-    "facil": "«Encara no me l'he punxat», va dir la Reina, «però aviat ho faré... oh, oh, oh!»",
-    "normal": "«Encara no me l'he punxat», va dir la Reina, «però aviat ho faré... oh, oh, oh!»",
-    "ric": "«Encara no me l'he {punxat|punxar}», va dir la Reina, «però aviat ho faré... oh, oh, oh!»"
+    "facil": "«Encara no me l'he punxat», va dir la Reina, «però aviat ho faré… oh, oh, oh!»",
+    "normal": "«Encara no me l'he punxat», va dir la Reina, «però aviat ho faré… oh, oh, oh!»",
+    "ric": "«Encara no me l'he {punxat|punxar}», va dir la Reina, «però aviat ho faré… oh, oh, oh!»"
    }
   },
   {
@@ -770,8 +770,8 @@
    "en": "\"Things flow about so here!\" she said at last in a plaintive tone, after she had spent a minute or so in vainly pursuing a large bright thing, that looked sometimes like a doll and sometimes like a work-box, and was always in the shelf next above the one she was looking at. \"And this one is the most provoking of all—but I'll tell you what—\" she added, as a sudden thought struck her, \"I'll follow it up to the very top shelf of all. It'll puzzle it to go through the ceiling, I expect!\"",
    "ca": {
     "facil": "«Aquí les coses no paren quietes!», va dir finalment amb veu {planyívola|planyivol}. Feia un minut que perseguia en va una cosa gran i brillant, que a vegades semblava una nina i a vegades un {costurer|costurer}, i que sempre era a la prestatgeria de damunt de la que mirava. «I aquesta és la més {exasperant|exasperant} de totes. Però saps què? La seguiré fins a l'última prestatgeria de dalt de tot. Li costarà travessar el sostre, em sembla!»",
-    "normal": "«Aquí les coses no paren quietes!», va dir finalment amb to {planyívol|planyivol}, després d'estar-se un minut perseguint inútilment una cosa gran i brillant, que a vegades semblava una nina i a vegades un {costurer|costurer}, i que sempre era a la prestatgeria immediatament de damunt de la que mirava. «I aquesta és la més {exasperant|exasperant} de totes... però saps què...», va afegir, mentre li venia una idea de sobte, «la seguiré fins a la prestatgeria de dalt de tot. Li costarà travessar el sostre, em sembla!»",
-    "ric": "«Aquí les coses es mouen com l'aigua!», va dir finalment amb to {planyívol|planyivol}, després d'estar-se un minut empaitant en va una cosa gran i lluent, que unes vegades semblava una nina i unes altres un {costurer|costurer}, i que sempre era a la prestatgeria de just damunt de la que mirava. «I aquesta és la més {exasperant|exasperant} de totes... però saps què...», va afegir, mentre li venia una idea al cap, «la perseguiré fins a la prestatgeria més alta de totes. Li costarà travessar el sostre, em sembla!»"
+    "normal": "«Aquí les coses no paren quietes!», va dir finalment amb to {planyívol|planyivol}, després d'estar-se un minut perseguint inútilment una cosa gran i brillant, que a vegades semblava una nina i a vegades un {costurer|costurer}, i que sempre era a la prestatgeria immediatament de damunt de la que mirava. «I aquesta és la més {exasperant|exasperant} de totes… però saps què…», va afegir, mentre li venia una idea de sobte, «la seguiré fins a la prestatgeria de dalt de tot. Li costarà travessar el sostre, em sembla!»",
+    "ric": "«Aquí les coses es mouen com l'aigua!», va dir finalment amb to {planyívol|planyivol}, després d'estar-se un minut empaitant en va una cosa gran i lluent, que unes vegades semblava una nina i unes altres un {costurer|costurer}, i que sempre era a la prestatgeria de just damunt de la que mirava. «I aquesta és la més {exasperant|exasperant} de totes… però saps què…», va afegir, mentre li venia una idea al cap, «la perseguiré fins a la prestatgeria més alta de totes. Li costarà travessar el sostre, em sembla!»"
    }
   },
   {
@@ -824,9 +824,9 @@
    "to": "sorpresa",
    "en": "\"Yes, a little—but not on land—and not with needles—\" Alice was beginning to say, when suddenly the needles turned into oars in her hands, and she found they were in a little boat, gliding along between banks: so there was nothing for it but to do her best.",
    "ca": {
-    "facil": "«Sí, una mica... però no a terra... i no amb agulles...», començava a dir l'Alícia, quan de cop les agulles es van convertir en {rems|rem} a les seves mans. Es van trobar en una barqueta, lliscant entre dues {ribes|riba}. No hi havia més remei que fer-ho tan bé com pogués.",
-    "normal": "«Sí, una mica... però no a terra... i no amb agulles...», començava a dir l'Alícia, quan de sobte les agulles es van convertir en {rems|rem} a les seves mans, i es va trobar que eren en una barqueta, lliscant entre dues {ribes|riba}: així que no hi havia altra cosa a fer que posar-hi tot el seu esforç.",
-    "ric": "«Sí, una mica... però no a terra... i no amb agulles...», començava a dir l'Alícia, quan de sobte les agulles es van transformar en {rems|rem} a les seves mans, i es va veure dins d'una barqueta, lliscant entre dues {ribes|riba}: així que no hi havia altra cosa a fer que posar-hi tota la bona voluntat."
+    "facil": "«Sí, una mica… però no a terra… i no amb agulles…», començava a dir l'Alícia, quan de cop les agulles es van convertir en {rems|rem} a les seves mans. Es van trobar en una barqueta, lliscant entre dues {ribes|riba}. No hi havia més remei que fer-ho tan bé com pogués.",
+    "normal": "«Sí, una mica… però no a terra… i no amb agulles…», començava a dir l'Alícia, quan de sobte les agulles es van convertir en {rems|rem} a les seves mans, i es va trobar que eren en una barqueta, lliscant entre dues {ribes|riba}: així que no hi havia altra cosa a fer que posar-hi tot el seu esforç.",
+    "ric": "«Sí, una mica… però no a terra… i no amb agulles…», començava a dir l'Alícia, quan de sobte les agulles es van transformar en {rems|rem} a les seves mans, i es va veure dins d'una barqueta, lliscant entre dues {ribes|riba}: així que no hi havia altra cosa a fer que posar-hi tota la bona voluntat."
    }
   },
   {
@@ -946,8 +946,8 @@
    "en": "\"Oh, please! There are some scented rushes!\" Alice cried in a sudden transport of delight. \"There really are—and such beauties!\"",
    "ca": {
     "facil": "«Oh, si us plau! Hi ha uns {joncs|jonc} {olorosos|oloros}!», va cridar l'Alícia, tota contenta. «De veritat! I que bonics!»",
-    "normal": "«Oh, si us plau! Hi ha uns {joncs|jonc} {olorosos|oloros}!», va cridar l'Alícia, en un rampell d'alegria. «De debò que sí... i que bonics que són!»",
-    "ric": "«Oh, si us plau! Hi ha uns {joncs|jonc} {olorosos|oloros}!», va exclamar l'Alícia, transportada d'alegria. «De debò que sí... i que preciosos que són!»"
+    "normal": "«Oh, si us plau! Hi ha uns {joncs|jonc} {olorosos|oloros}!», va cridar l'Alícia, en un rampell d'alegria. «De debò que sí… i que bonics que són!»",
+    "ric": "«Oh, si us plau! Hi ha uns {joncs|jonc} {olorosos|oloros}!», va exclamar l'Alícia, transportada d'alegria. «De debò que sí… i que preciosos que són!»"
    }
   },
   {
@@ -967,9 +967,9 @@
    "to": "curiositat",
    "en": "\"No, but I meant—please, may we wait and pick some?\" Alice pleaded. \"If you don't mind stopping the boat for a minute.\"",
    "ca": {
-    "facil": "«No, jo volia dir... podem esperar i collir-ne uns quants?», va suplicar l'Alícia. «Si no li fa res aturar la barca un moment.»",
-    "normal": "«No, però volia dir... si us plau, podem esperar i collir-ne uns quants?», va suplicar l'Alícia. «Si no li fa res aturar la barca un moment.»",
-    "ric": "«No, però volia dir... si us plau, podem esperar i collir-ne uns quants?», va suplicar l'Alícia. «Si no li fa res aturar la barca un moment.»"
+    "facil": "«No, jo volia dir… podem esperar i collir-ne uns quants?», va suplicar l'Alícia. «Si no li fa res aturar la barca un moment.»",
+    "normal": "«No, però volia dir… si us plau, podem esperar i collir-ne uns quants?», va suplicar l'Alícia. «Si no li fa res aturar la barca un moment.»",
+    "ric": "«No, però volia dir… si us plau, podem esperar i collir-ne uns quants?», va suplicar l'Alícia. «Si no li fa res aturar la barca un moment.»"
    }
   },
   {
@@ -1055,9 +1055,9 @@
    "to": "curiositat",
    "en": "\"Was it? I didn't see it,\" Said Alice, peeping cautiously over the side of the boat into the dark water. \"I wish it hadn't let go—I should so like to see a little crab to take home with me!\" But the Sheep only laughed scornfully, and went on with her knitting.",
    "ca": {
-    "facil": "«Sí? No l'he vist», va dir l'Alícia, mirant amb precaució per la vora de la barca cap a l'aigua fosca. «M'agradaria que no s'hagués deixat anar... M'agradaria tant veure un cranc petit per endur-me'l a casa!» Però l'Ovella només va riure amb {menyspreu|menyspreu} i va continuar fent mitja.",
-    "normal": "«Sí? No l'he vist», va dir l'Alícia, mirant amb precaució per la vora de la barca cap a l'aigua fosca. «Voldria que no s'hagués deixat anar... M'agradaria tant veure un cranc petit per endur-me'l a casa!» Però l'Ovella només va riure amb {menyspreu|menyspreu} i va continuar amb la mitja.",
-    "ric": "«Sí? No l'he vist», va dir l'Alícia, atalaiant amb precaució per la vora de la barca cap a l'aigua fosca. «Voldria que no s'hagués deixat anar... M'agradaria tant veure un cranc petit per endur-me'l a casa!» Però l'Ovella només va riure amb {menyspreu|menyspreu} i va seguir amb la mitja."
+    "facil": "«Sí? No l'he vist», va dir l'Alícia, mirant amb precaució per la vora de la barca cap a l'aigua fosca. «M'agradaria que no s'hagués deixat anar… M'agradaria tant veure un cranc petit per endur-me'l a casa!» Però l'Ovella només va riure amb {menyspreu|menyspreu} i va continuar fent mitja.",
+    "normal": "«Sí? No l'he vist», va dir l'Alícia, mirant amb precaució per la vora de la barca cap a l'aigua fosca. «Voldria que no s'hagués deixat anar… M'agradaria tant veure un cranc petit per endur-me'l a casa!» Però l'Ovella només va riure amb {menyspreu|menyspreu} i va continuar amb la mitja.",
+    "ric": "«Sí? No l'he vist», va dir l'Alícia, atalaiant amb precaució per la vora de la barca cap a l'aigua fosca. «Voldria que no s'hagués deixat anar… M'agradaria tant veure un cranc petit per endur-me'l a casa!» Però l'Ovella només va riure amb {menyspreu|menyspreu} i va seguir amb la mitja."
    }
   },
   {

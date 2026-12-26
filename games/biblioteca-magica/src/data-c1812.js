@@ -768,7 +768,7 @@
   },
   "fatiga": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "fatiga",
    "en": "fatigue",
@@ -781,7 +781,7 @@
   },
   "bedoll": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "bedoll",
    "en": "birch",
@@ -794,7 +794,7 @@
   },
   "ufanos": {
    "tipus": "vocabulari",
-   "categoria": "descripcio",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "ufanós",
    "en": "fat (fields)",
@@ -807,7 +807,7 @@
   },
   "congost": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "congost",
    "en": "ravine",
@@ -820,7 +820,7 @@
   },
   "ferestec": {
    "tipus": "vocabulari",
-   "categoria": "descripcio",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "feréstec",
    "en": "wild",
@@ -833,7 +833,7 @@
   },
   "horitzo": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "horitzó",
    "en": "horizon",
@@ -846,7 +846,7 @@
   },
   "aletada": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "aletada",
    "en": "wing stroke",
@@ -859,7 +859,7 @@
   },
   "penya_segat": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "penya-segat",
    "en": "coast cliffs",
@@ -872,7 +872,7 @@
   },
   "volta_cel": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "volta",
    "en": "great dome",
@@ -885,7 +885,7 @@
   },
   "serenor": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "serenor",
    "en": "calm",
@@ -898,7 +898,7 @@
   },
   "escull": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "escull",
    "en": "rock islet",
@@ -911,7 +911,7 @@
   },
   "arxipelag": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "arxipèlag",
    "en": "cluster of islands",
@@ -924,7 +924,7 @@
   },
   "escletxa": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "escletxa",
    "en": "cleft",
@@ -937,7 +937,7 @@
   },
   "petxina": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "petxina",
    "en": "shell",
@@ -950,7 +950,7 @@
   },
   "temporal": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "temporal",
    "en": "storms",
@@ -963,7 +963,7 @@
   },
   "temeritat": {
    "tipus": "vocabulari",
-   "categoria": "descripcio",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "temeritat",
    "en": "recklessly",
@@ -989,7 +989,7 @@
   },
   "troballa": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "troballa",
    "en": "the find",
@@ -1028,7 +1028,7 @@
   },
   "solemnitat": {
    "tipus": "vocabulari",
-   "categoria": "descripcio",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "solemnitat",
    "en": "great solemnity",
@@ -1041,7 +1041,7 @@
   },
   "astorat": {
    "tipus": "vocabulari",
-   "categoria": "descripcio",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "astorat",
    "en": "astonished",
@@ -1054,7 +1054,7 @@
   },
   "recompensa": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "recompensa",
    "en": "rewarding",
@@ -1093,7 +1093,7 @@
   },
   "pacte": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "pacte",
    "en": "agreement",
@@ -1132,7 +1132,7 @@
   },
   "fiador": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "fiador",
    "en": "forfeit a bond",
@@ -1145,7 +1145,7 @@
   },
   "fianca": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "fiança",
    "en": "bond",
@@ -1171,7 +1171,7 @@
   },
   "integre": {
    "tipus": "vocabulari",
-   "categoria": "descripcio",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "íntegre",
    "en": "square and upright",

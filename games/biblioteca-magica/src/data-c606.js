@@ -318,9 +318,9 @@
    "to": "sorpresa",
    "en": "At once the lost boys--but where are they? They are no longer there. Rabbits could not have disappeared more quickly.",
    "ca": {
-    "facil": "A l'instant els Nois Perduts... però on són? Ja no hi són. Ni uns conills no haurien desaparegut més de pressa.",
-    "normal": "A l'instant els Nois Perduts... però on són? Ja no hi són. Ni uns conills no haurien desaparegut més de pressa.",
-    "ric": "A l'instant els Nois Perduts... però on són? Ja no hi són. Ni uns conills no s'haurien {esvaït|esvair_se} més de pressa."
+    "facil": "A l'instant els Nois Perduts… però on són? Ja no hi són. Ni uns conills no haurien desaparegut més de pressa.",
+    "normal": "A l'instant els Nois Perduts… però on són? Ja no hi són. Ni uns conills no haurien desaparegut més de pressa.",
+    "ric": "A l'instant els Nois Perduts… però on són? Ja no hi són. Ni uns conills no s'haurien {esvaït|esvair_se} més de pressa."
    }
   },
   {

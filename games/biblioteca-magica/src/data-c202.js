@@ -437,7 +437,7 @@
  "glossari": {
   "gep": {
    "tipus": "paraula_autor",
-   "categoria": "interjecció",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Gep!",
    "en": "Humph!",
@@ -463,7 +463,7 @@
   },
   "nou_i_tot": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "nou-i-tot",
    "en": "so new-and-all",

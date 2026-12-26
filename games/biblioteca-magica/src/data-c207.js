@@ -494,9 +494,9 @@
    "to": "humor",
    "en": "'Er-um-Pr'aps I'd better 'splain that I gave him that picture,' said Taffy, but she did not feel quite comfy.",
    "ca": {
-    "facil": "«Eh... mm... Pot-sé és millor que us {esplico|pc_esplicar} que aquest dibuix li l'he donat jo», va dir la Taffy, però no s'hi sentia gaire a gust.",
-    "normal": "«Eh... mm... Pot-sé és millor que us {esplico|pc_esplicar} que aquest dibuix li l'he donat jo», va dir la Taffy, però no s'hi sentia gaire còmoda.",
-    "ric": "«Eh... mm... Pot-sé és millor que us {esplico|pc_esplicar} que aquest dibuix li l'he donat jo», va dir la Taffy, però no s'hi sentia gens còmoda."
+    "facil": "«Eh… mm… Pot-sé és millor que us {esplico|pc_esplicar} que aquest dibuix li l'he donat jo», va dir la Taffy, però no s'hi sentia gaire a gust.",
+    "normal": "«Eh… mm… Pot-sé és millor que us {esplico|pc_esplicar} que aquest dibuix li l'he donat jo», va dir la Taffy, però no s'hi sentia gaire còmoda.",
+    "ric": "«Eh… mm… Pot-sé és millor que us {esplico|pc_esplicar} que aquest dibuix li l'he donat jo», va dir la Taffy, però no s'hi sentia gens còmoda."
    }
   },
   {
@@ -703,7 +703,7 @@
   },
   "pc_tewara": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "(i era un tewara)",
    "en": "(and he was a Tewara)",

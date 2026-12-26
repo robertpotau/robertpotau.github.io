@@ -329,9 +329,9 @@
    "to": "indignat",
    "en": "\"What!\" she said. \"What! You thought I was a native. You--you daughter of a pig!\"",
    "ca": {
-    "facil": "«Què!», va dir. «Què! Et pensaves que era índia? Tu... tu, filla de porc!»",
-    "normal": "«Què!», va dir. «Què! Et pensaves que era índia? Tu... tu, filla de porc!»",
-    "ric": "«Què!», va dir. «Què! Et pensaves que era índia? Tu... tu, filla de porc!»"
+    "facil": "«Què!», va dir. «Què! Et pensaves que era índia? Tu… tu, filla de porc!»",
+    "normal": "«Què!», va dir. «Què! Et pensaves que era índia? Tu… tu, filla de porc!»",
+    "ric": "«Què!», va dir. «Què! Et pensaves que era índia? Tu… tu, filla de porc!»"
    }
   },
   {

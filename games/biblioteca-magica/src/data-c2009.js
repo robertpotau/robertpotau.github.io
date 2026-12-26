@@ -76,9 +76,9 @@
    "to": "calma",
    "en": "'You must remember, my spouse,' interposed His Majesty, as if making excuse for his son, 'he has got the same blood in him. His mother--'",
    "ca": {
-    "facil": "«Recorda, esposa meva», va dir sa majestat, per excusar el fill, «que porta la mateixa sang. La seva mare...»",
-    "normal": "«Recorda, esposa meva», va dir sa majestat, per excusar el fill, «que porta la mateixa sang. La seva mare...»",
-    "ric": "«Has de tenir present, esposa meva», va intervenir sa majestat, com si excusés el fill, «que porta la mateixa sang. La seva mare...»"
+    "facil": "«Recorda, esposa meva», va dir sa majestat, per excusar el fill, «que porta la mateixa sang. La seva mare…»",
+    "normal": "«Recorda, esposa meva», va dir sa majestat, per excusar el fill, «que porta la mateixa sang. La seva mare…»",
+    "ric": "«Has de tenir present, esposa meva», va intervenir sa majestat, com si excusés el fill, «que porta la mateixa sang. La seva mare…»"
    }
   },
   {

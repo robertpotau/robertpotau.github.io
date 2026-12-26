@@ -989,9 +989,9 @@
    "to": "tensio",
    "en": "'Why, where can you have been, princess?' asked the nurse, taking her in her arms. 'It's very unkind of you to hide away so long. I began to be afraid--' Here she checked herself.",
    "ca": {
-    "facil": "«On heu estat, princesa?», va preguntar la dida, i la va agafar en braços. «Heu fet mal fet d'amagar-vos tanta estona. Jo començava a tenir por...» I aquí es va aturar.",
-    "normal": "«Però on us havíeu ficat, princesa?», va preguntar la dida, i la va agafar en braços. «Ha estat molt lleig per part vostra amagar-vos tanta estona. Començava a tenir por que...» I aquí es va aturar en sec.",
-    "ric": "«Però on dimoni us havíeu entaforat, princesa?», va fer la dida, agafant-la a coll. «És molt lleig per part vostra estar-vos amagada tanta estona. Ja em començava a agafar por que...» I aquí es va aturar en sec."
+    "facil": "«On heu estat, princesa?», va preguntar la dida, i la va agafar en braços. «Heu fet mal fet d'amagar-vos tanta estona. Jo començava a tenir por…» I aquí es va aturar.",
+    "normal": "«Però on us havíeu ficat, princesa?», va preguntar la dida, i la va agafar en braços. «Ha estat molt lleig per part vostra amagar-vos tanta estona. Començava a tenir por que…» I aquí es va aturar en sec.",
+    "ric": "«Però on dimoni us havíeu entaforat, princesa?», va fer la dida, agafant-la a coll. «És molt lleig per part vostra estar-vos amagada tanta estona. Ja em començava a agafar por que…» I aquí es va aturar en sec."
    }
   },
   {
@@ -1440,9 +1440,9 @@
    "to": "enuig",
    "en": "'You said I wasn't so pretty as that--'",
    "ca": {
-    "facil": "«Vau dir que no era tan bonica com aquella...»",
-    "normal": "«Vau dir que no era tan bonica com aquella...»",
-    "ric": "«Vau dir que no era tan bonica com aquella...»"
+    "facil": "«Vau dir que no era tan bonica com aquella…»",
+    "normal": "«Vau dir que no era tan bonica com aquella…»",
+    "ric": "«Vau dir que no era tan bonica com aquella…»"
    }
   },
   {
@@ -1473,9 +1473,9 @@
    "to": "calm",
    "en": "'Nursie, dear, everybody can't be as beautiful as every other body, you know. You are very nice-looking, but if you had been as beautiful as my grandmother--'",
    "ca": {
-    "facil": "«Dideta, maca, no pot ser que tothom sigui tan bonic com els altres, saps? Tu fas molt goig. Però si haguessis estat tan bonica com la meva àvia...»",
-    "normal": "«Dideta, maca, no pot ser que tothom sigui tan bonic com qualsevol altre, saps? Tu fas molt goig, però, si haguessis estat tan bonica com la meva àvia...»",
-    "ric": "«Dideta, bonica, no pot pas ser que tothom sigui tan preciós com qualsevol altre, saps? Tu fas molt de goig, però, si haguessis sortit tan formosa com la meva àvia...»"
+    "facil": "«Dideta, maca, no pot ser que tothom sigui tan bonic com els altres, saps? Tu fas molt goig. Però si haguessis estat tan bonica com la meva àvia…»",
+    "normal": "«Dideta, maca, no pot ser que tothom sigui tan bonic com qualsevol altre, saps? Tu fas molt goig, però, si haguessis estat tan bonica com la meva àvia…»",
+    "ric": "«Dideta, bonica, no pot pas ser que tothom sigui tan preciós com qualsevol altre, saps? Tu fas molt de goig, però, si haguessis sortit tan formosa com la meva àvia…»"
    }
   },
   {

@@ -241,9 +241,9 @@
    "to": "divertit",
    "en": "\"Neither. He's a—a—a meat dog,\" said the girl.",
    "ca": {
-    "facil": "«De cap de les dues coses. És un... un... un {gos de carn|gos_de_carn}», va dir la nena.",
-    "normal": "«Cap de les dues coses. És un... un... un {gos de carn|gos_de_carn}», va dir la nena.",
-    "ric": "«Cap de les dues coses. És un... un... un {gos de carn|gos_de_carn}», va dir la nena."
+    "facil": "«De cap de les dues coses. És un… un… un {gos de carn|gos_de_carn}», va dir la nena.",
+    "normal": "«Cap de les dues coses. És un… un… un {gos de carn|gos_de_carn}», va dir la nena.",
+    "ric": "«Cap de les dues coses. És un… un… un {gos de carn|gos_de_carn}», va dir la nena."
    }
   },
   {
@@ -527,7 +527,7 @@
    "to": "pensatiu",
    "en": "\"You people with hearts,\" he said, \"have something to guide you, and need never do wrong; but I have no heart, and so I must be very careful. When Oz gives me a heart of course I needn't mind so much.\"",
    "ca": {
-    "facil": "«Els que teniu cor», va dir, «teniu alguna cosa que us guia, i no heu de fer mai res de dolent. Però jo no tinc cor, i per això he d'anar amb molta cura. Quan Oz em doni un cor, és clar que no haig de mirar-m'hi tant.»",
+    "facil": "«Els que teniu cor», va dir, «teniu alguna cosa que us guia, i no heu de fer mai res de dolent. Però jo no tinc cor, i per això he d'anar amb molta cura. Quan Oz em doni un cor, és clar que no he de mirar-m'hi tant.»",
     "normal": "«Els que teniu cor», va dir, «teniu alguna cosa que us guia, i no heu de fer mai cap mal; però jo no tinc cor, i per això he d'anar amb molta cura. Quan Oz em doni un cor, és clar que no m'hi hauré de mirar tant.»",
     "ric": "«Els qui teniu cor», va dir, «teniu alguna cosa que us guia i no cal que feu mai cap mal; jo, en canvi, no en tinc, i per això he de tenir molt de seny. Quan Oz em doni un cor, és clar que no m'hi haurà de fixar tant.»"
    }

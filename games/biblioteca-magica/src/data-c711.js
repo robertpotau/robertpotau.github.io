@@ -360,7 +360,7 @@
  "glossari": {
   "racio_del_dia": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "la ració d'aquell dia",
    "en": "rations for that day",

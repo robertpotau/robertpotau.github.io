@@ -851,7 +851,7 @@
   },
   "arraulit": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "arraulit",
    "en": "huddled",
@@ -864,7 +864,7 @@
   },
   "temptacio": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "temptació",
    "en": "temptation",
@@ -877,7 +877,7 @@
   },
   "fangar": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "fangar",
    "en": "morasses",
@@ -903,7 +903,7 @@
   },
   "menjadora": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "menjadora",
    "en": "trough",
@@ -916,7 +916,7 @@
   },
   "farratge": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "farratge",
    "en": "fodder",
@@ -929,7 +929,7 @@
   },
   "balda": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "balda",
    "en": "bolted",
@@ -942,7 +942,7 @@
   },
   "peulla": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "peülla",
    "en": "hoof",
@@ -955,7 +955,7 @@
   },
   "captura": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "captura",
    "en": "capture",
@@ -968,7 +968,7 @@
   },
   "barbaritat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "barbaritat",
    "en": "outrageous",
@@ -994,7 +994,7 @@
   },
   "empostissat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "empostissat",
    "en": "board-walk",
@@ -1007,7 +1007,7 @@
   },
   "rebedor": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "rebedor",
    "en": "hallway",
@@ -1020,7 +1020,7 @@
   },
   "gratitud": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "gratitud",
    "en": "gratitude",
@@ -1033,7 +1033,7 @@
   },
   "brancal": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "brancal",
    "en": "doorstep",
@@ -1046,7 +1046,7 @@
   },
   "llogaret": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "llogaret",
    "en": "hamlet",
@@ -1059,7 +1059,7 @@
   },
   "atabalat": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "atabalat",
    "en": "a kind of daze",
@@ -1072,7 +1072,7 @@
   },
   "rapinya": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "au de rapinya",
    "en": "vulture",
@@ -1085,7 +1085,7 @@
   },
   "migrador": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "migrador",
    "en": "birds of passage",
@@ -1111,7 +1111,7 @@
   },
   "encanteri": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "encanteri",
    "en": "enchantment",
@@ -1124,7 +1124,7 @@
   },
   "fregadis": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "fregadís",
    "en": "rustle of wings",
@@ -1163,7 +1163,7 @@
   },
   "falca": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "punta de fletxa",
    "en": "wedge",
@@ -1176,7 +1176,7 @@
   },
   "nostalgia": {
    "tipus": "vocabulari",
-   "categoria": "vocabulari",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "nostàlgia",
    "en": "yearning",

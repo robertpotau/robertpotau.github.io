@@ -44,8 +44,8 @@
    "en": "— E se invece di mille monete ne trovassi su i rami dell'albero duemila?... E se invece di duemila, ne trovassi cinquemila? e se invece di cinquemila, ne trovassi centomila? O che bel signore, allora, che diventerei!... Vorrei avere un bel palazzo, mille cavallini di legno e mille scuderie, per potermi baloccare, una cantina di rosolii e di alchermes, e una libreria tutta piena di canditi, di torte, di panettoni, di mandorlati e di cialdoni colla panna. —",
    "ca": {
     "facil": "«I si, en lloc de mil monedes, a les branques de l'arbre n'hi trobés dues mil? I si n'hi trobés cinc mil? I si en trobés cent mil? Oh, quin gran senyor que seria! Voldria un palau, mil cavallets de fusta i mil estables per jugar-hi, un celler ple de {ratafia|ratafia} i una biblioteca plena de fruita confitada, pastissos, panettones, {torrons|torro} i {neules|neula} amb nata.»",
-    "normal": "«I si, en lloc de mil monedes, a les branques de l'arbre en trobés dues mil?... I si, en lloc de dues mil, n'hi trobés cinc mil? I si, en lloc de cinc mil, n'hi trobés cent mil? Oh, quin gran senyor que arribaria a ser!... Voldria un bell palau, mil cavallets de fusta i mil estables per poder-hi jugar, un celler de licors i {ratafies|ratafia}, i una biblioteca tota plena de fruita confitada, de pastissos, de panettones, de {torrons|torro} i de {neules|neula} amb nata.»",
-    "ric": "«I si, en comptes de mil monedes, a les branques de l'arbre en trobés dues mil?... I si, en comptes de dues mil, n'hi trobés cinc mil? I si, en comptes de cinc mil, n'hi trobés cent mil? Oh, quin gran senyor que arribaria a ser, aleshores!... Voldria tenir un palau esplèndid, mil cavallets de fusta amb les seves mil estables per distreure'm, un celler de licors i {ratafies|ratafia}, i una biblioteca tota plena de fruita confitada, pastissos, panettones, {torrons|torro} i {neules|neula} amb nata.»"
+    "normal": "«I si, en lloc de mil monedes, a les branques de l'arbre en trobés dues mil?… I si, en lloc de dues mil, n'hi trobés cinc mil? I si, en lloc de cinc mil, n'hi trobés cent mil? Oh, quin gran senyor que arribaria a ser!… Voldria un bell palau, mil cavallets de fusta i mil estables per poder-hi jugar, un celler de licors i {ratafies|ratafia}, i una biblioteca tota plena de fruita confitada, de pastissos, de panettones, de {torrons|torro} i de {neules|neula} amb nata.»",
+    "ric": "«I si, en comptes de mil monedes, a les branques de l'arbre en trobés dues mil?… I si, en comptes de dues mil, n'hi trobés cinc mil? I si, en comptes de cinc mil, n'hi trobés cent mil? Oh, quin gran senyor que arribaria a ser, aleshores!… Voldria tenir un palau esplèndid, mil cavallets de fusta amb les seves mil estables per distreure'm, un celler de licors i {ratafies|ratafia}, i una biblioteca tota plena de fruita confitada, pastissos, panettones, {torrons|torro} i {neules|neula} amb nata.»"
    }
   },
   {
@@ -307,9 +307,9 @@
    "to": "divertit",
    "en": "— Voi no, — rispose il carceriere — perchè voi non siete del bel numero....",
    "ca": {
-    "facil": "«Tu no», va respondre el carceller, «perquè tu no ets del grup...»",
-    "normal": "«Tu no», va respondre el carceller, «perquè no ets del bon nombre...»",
-    "ric": "«Tu no», va replicar el carceller, «perquè no ets del bon nombre...»"
+    "facil": "«Tu no», va respondre el carceller, «perquè tu no ets del grup…»",
+    "normal": "«Tu no», va respondre el carceller, «perquè no ets del bon nombre…»",
+    "ric": "«Tu no», va replicar el carceller, «perquè no ets del bon nombre…»"
    }
   },
   {
@@ -385,8 +385,8 @@
    "en": "— Quante disgrazie mi sono accadute... E me le merito! perchè io sono un burattino testardo e piccoso..., voglio far sempre tutte le cose a modo mio, senza dar retta a quelli che mi voglion bene e che hanno mille volte più giudizio di me!... Ma da questa volta in là, faccio proponimento di cambiar vita e di diventare un ragazzo ammodo e ubbidiente!... Tanto ormai ho bell'e visto che i ragazzi, a essere disubbidienti, ci scapitano sempre e non ne infilano mai una per il su' verso. E il mio babbo mi avrà aspettato?... Ce lo troverò a casa della Fata? È tanto tempo, pover'uomo, che non lo vedo più, e che mi struggo di fargli mille carezze e di finirlo dai baci! E la Fata mi perdonerà la brutta azione che le ho fatta?... E pensare che ho ricevuto da lei tante attenzioni e tante cure amorose.... e pensare che se oggi son sempre vivo, lo debbo a lei! Ma si può dare un ragazzo più ingrato e più senza cuore di me?... —",
    "ca": {
     "facil": "«Quantes desgràcies m'han passat! I me les mereixo, perquè soc un titella tossut i orgullós. Sempre vull fer les coses a la meva manera, sense escoltar els qui m'estimen i tenen mil vegades més seny que jo! Però d'ara endavant faig el propòsit de canviar de vida i de ser un noi {de profit|de_profit} i obedient. Ja he vist que els nois desobedients hi surten perdent sempre i no n'encerten mai ni una. I el meu pare, m'haurà esperat? El trobaré a casa de la Fada? Fa tant de temps, pobre home, que no el veig, i tinc tantes ganes de fer-li mil carícies i de {menjar-me'l a petons|menjar_se_a_petons}! I la Fada em perdonarà la mala acció que li he fet? I pensar que he rebut d'ella tantes atencions i tantes cures amoroses! Si encara soc viu, és gràcies a ella! Es pot ser un noi més ingrat i més sense cor que jo?»",
-    "normal": "«Quantes desgràcies m'han passat!... I me les mereixo! Perquè soc un titella tossut i orgullós..., vull fer sempre totes les coses a la meva manera, sense escoltar els qui m'estimen i tenen mil vegades més seny que jo!... Però d'ara endavant faig el propòsit de canviar de vida i de ser un noi {de profit|de_profit} i obedient!... Ja he vist que els nois, essent desobedients, hi surten perdent sempre i no n'encerten mai ni una. I el meu pare, m'haurà esperat?... El trobaré a casa de la Fada? Fa tant de temps, pobre home, que no el veig, i em consumeixo de ganes de fer-li mil carícies i de {menjar-me'l a petons|menjar_se_a_petons}! I la Fada em perdonarà la mala acció que li he fet?... I pensar que he rebut d'ella tantes atencions i tantes cures amoroses..., i pensar que, si avui encara soc viu, li ho dec a ella! Es pot donar un noi més ingrat i més sense cor que jo?...»",
-    "ric": "«Quantes desgràcies m'han caigut al damunt!... I me les mereixo! Perquè soc un titella tossut i orgullós..., vull fer sempre totes les coses a la meva manera, sense fer cas dels qui m'estimen i tenen mil vegades més seny que jo!... Però d'ara endavant faig el ferm propòsit de {posar seny|posar_seny} i de ser un noi {de profit|de_profit} i obedient!... Ja he vist que els nois desobedients hi surten perdent sempre i no n'encerten mai ni una. I el meu pare, m'haurà esperat?... El trobaré a casa de la Fada? Fa tant de temps, pobre home, que no el veig, i em consumeixo de ganes de fer-li mil carícies i de {menjar-me'l a petons|menjar_se_a_petons}! I la Fada em perdonarà la mala acció que li he fet?... I pensar que he rebut d'ella tantes atencions i tantes cures amoroses..., i pensar que, si avui encara soc viu, li ho dec a ella! Es pot donar un noi més {desagraït|desagrait} i més sense cor que jo?...»"
+    "normal": "«Quantes desgràcies m'han passat!… I me les mereixo! Perquè soc un titella tossut i orgullós…, vull fer sempre totes les coses a la meva manera, sense escoltar els qui m'estimen i tenen mil vegades més seny que jo!… Però d'ara endavant faig el propòsit de canviar de vida i de ser un noi {de profit|de_profit} i obedient!… Ja he vist que els nois, essent desobedients, hi surten perdent sempre i no n'encerten mai ni una. I el meu pare, m'haurà esperat?… El trobaré a casa de la Fada? Fa tant de temps, pobre home, que no el veig, i em consumeixo de ganes de fer-li mil carícies i de {menjar-me'l a petons|menjar_se_a_petons}! I la Fada em perdonarà la mala acció que li he fet?… I pensar que he rebut d'ella tantes atencions i tantes cures amoroses…, i pensar que, si avui encara soc viu, li ho dec a ella! Es pot donar un noi més ingrat i més sense cor que jo?…»",
+    "ric": "«Quantes desgràcies m'han caigut al damunt!… I me les mereixo! Perquè soc un titella tossut i orgullós…, vull fer sempre totes les coses a la meva manera, sense fer cas dels qui m'estimen i tenen mil vegades més seny que jo!… Però d'ara endavant faig el ferm propòsit de {posar seny|posar_seny} i de ser un noi {de profit|de_profit} i obedient!… Ja he vist que els nois desobedients hi surten perdent sempre i no n'encerten mai ni una. I el meu pare, m'haurà esperat?… El trobaré a casa de la Fada? Fa tant de temps, pobre home, que no el veig, i em consumeixo de ganes de fer-li mil carícies i de {menjar-me'l a petons|menjar_se_a_petons}! I la Fada em perdonarà la mala acció que li he fet?… I pensar que he rebut d'ella tantes atencions i tantes cures amoroses…, i pensar que, si avui encara soc viu, li ho dec a ella! Es pot donar un noi més {desagraït|desagrait} i més sense cor que jo?…»"
    }
   },
   {
@@ -495,8 +495,8 @@
    "en": "— Deve sapere, signor Serpente, che io vado a casa, dove c'è il mio babbo che mi aspetta e che è tanto tempo che non lo vedo più!... Si contenta dunque, che io seguiti per la mia strada? —",
    "ca": {
     "facil": "«Ha de saber, senyor Serp, que vaig a casa, on m'espera el meu pare, i fa tant de temps que no el veig! Em permet, doncs, continuar el meu camí?»",
-    "normal": "«Ha de saber, senyor Serp, que vaig cap a casa, on hi ha el meu pare que m'espera i fa tant de temps que no el veig!... Li sembla bé, doncs, que continuï el meu camí?»",
-    "ric": "«Tingui entès, senyor Serp, que vaig a casa, on hi ha el meu pare, que m'espera i que fa tant de temps que no veig!... Li sembla bé, doncs, que continuï el meu camí?»"
+    "normal": "«Ha de saber, senyor Serp, que vaig cap a casa, on hi ha el meu pare que m'espera i fa tant de temps que no el veig!… Li sembla bé, doncs, que continuï el meu camí?»",
+    "ric": "«Tingui entès, senyor Serp, que vaig a casa, on hi ha el meu pare, que m'espera i que fa tant de temps que no veig!… Li sembla bé, doncs, que continuï el meu camí?»"
    }
   },
   {
@@ -561,8 +561,8 @@
    "en": "Appena giunto sotto la vite, crac.... sentì stringersi le gambe da due ferri taglienti, che gli fecero vedere quante stelle c'erano in cielo.",
    "ca": {
     "facil": "Quan va arribar sota la vinya, clac! Va sentir que dos ferros afilats li estrenyien les cames, i va {veure les estrelles|veure_les_estrelles}.",
-    "normal": "Tot just arribat sota la vinya, clac..., va sentir que dos ferros tallants li estrenyien les cames i li feien {veure les estrelles|veure_les_estrelles}.",
-    "ric": "En arribar sota la parra, clac..., va sentir com dos ferros tallants li estrenyien les cames i li feien {veure les estrelles|veure_les_estrelles}."
+    "normal": "Tot just arribat sota la vinya, clac…, va sentir que dos ferros tallants li estrenyien les cames i li feien {veure les estrelles|veure_les_estrelles}.",
+    "ric": "En arribar sota la parra, clac…, va sentir com dos ferros tallants li estrenyien les cames i li feien {veure les estrelles|veure_les_estrelles}."
    }
   },
   {

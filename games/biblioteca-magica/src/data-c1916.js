@@ -120,9 +120,9 @@
    "to": "alegria",
    "en": "\"Mein lieber Öhi! Mein lieber Öhi! Was haben wir Ihnen zu danken! Es ist Ihr Werk! Es ist Ihre Sorge und Pflege...\"",
    "ca": {
-    "facil": "«Estimat Oncle! Estimat Oncle! Com us ho podem agrair! Tot és obra vostra! Les vostres cures...»",
-    "normal": "«Estimat Oncle! Estimat Oncle! Com us ho podem agrair! És obra vostra! Són les vostres cures, la vostra atenció...»",
-    "ric": "«Estimat Oncle! Estimat Oncle! Com us ho podem agrair! És obra vostra! Són les vostres cures, la vostra atenció...»"
+    "facil": "«Estimat Oncle! Estimat Oncle! Com us ho podem agrair! Tot és obra vostra! Les vostres cures…»",
+    "normal": "«Estimat Oncle! Estimat Oncle! Com us ho podem agrair! És obra vostra! Són les vostres cures, la vostra atenció…»",
+    "ric": "«Estimat Oncle! Estimat Oncle! Com us ho podem agrair! És obra vostra! Són les vostres cures, la vostra atenció…»"
    }
   },
   {
@@ -373,9 +373,9 @@
    "to": "tensio",
    "en": "\"Daß er... daß er... daß er auseinander ist und man ihn nicht mehr ganz machen kann\", brachte mühsam der Peter heraus, und nun schlotterten seine Knie so, daß er fast nicht mehr stehen konnte. Die Großmama ging nach der Hüttenecke hinüber.",
    "ca": {
-    "facil": "«Que... que... que s'ha fet a trossos i ja no es pot arreglar», va dir en Peter amb molt d'esforç. Els genolls li tremolaven tant que gairebé no s'aguantava dret. La iaia va anar a la cantonada de la cabana.",
-    "normal": "«Que... que... que s'ha fet miques i ja no es pot tornar a fer sencera», va treure amb penes i treballs en Peter, i els genolls li tremolaven tant que gairebé no s'aguantava dret. La iaia se'n va anar cap a la cantonada de la cabana.",
-    "ric": "«Que... que... que s'ha fet miques i ja no hi ha qui la torni a fer sencera», va deixar anar en Peter amb un esforç terrible, i els genolls li feien figa de tal manera que amb prou feines es tenia dret. La iaia se'n va anar cap a la cantonada."
+    "facil": "«Que… que… que s'ha fet a trossos i ja no es pot arreglar», va dir en Peter amb molt d'esforç. Els genolls li tremolaven tant que gairebé no s'aguantava dret. La iaia va anar a la cantonada de la cabana.",
+    "normal": "«Que… que… que s'ha fet miques i ja no es pot tornar a fer sencera», va treure amb penes i treballs en Peter, i els genolls li tremolaven tant que gairebé no s'aguantava dret. La iaia se'n va anar cap a la cantonada de la cabana.",
+    "ric": "«Que… que… que s'ha fet miques i ja no hi ha qui la torni a fer sencera», va deixar anar en Peter amb un esforç terrible, i els genolls li feien figa de tal manera que amb prou feines es tenia dret. La iaia se'n va anar cap a la cantonada."
    }
   },
   {

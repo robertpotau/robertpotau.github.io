@@ -32,9 +32,9 @@
    "to": "tensio",
    "en": "\"I will go to the west wall,\" Kaa whispered, \"and come down swiftly with the slope of the ground in my favor. They will not throw themselves upon my back in their hundreds, but--\"",
    "ca": {
-    "facil": "«Aniré a la muralla de l'oest», va dir en Kaa en veu baixa. «Baixaré de pressa, amb el pendent a favor meu. No se'm tiraran a l'esquena a centenars, però...»",
-    "normal": "«Aniré a la muralla de l'oest», va {mussitar|mussitar} en Kaa, «i baixaré de pressa, amb el pendent del terreny a favor meu. No se'm llançaran a l'esquena a centenars, però...»",
-    "ric": "«Aniré a la muralla de l'oest», va {mussitar|mussitar} en Kaa, «i baixaré de pressa, amb el pendent del terreny a favor meu. No se'm llançaran a l'esquena a centenars, però...»"
+    "facil": "«Aniré a la muralla de l'oest», va dir en Kaa en veu baixa. «Baixaré de pressa, amb el pendent a favor meu. No se'm tiraran a l'esquena a centenars, però…»",
+    "normal": "«Aniré a la muralla de l'oest», va {mussitar|mussitar} en Kaa, «i baixaré de pressa, amb el pendent del terreny a favor meu. No se'm llançaran a l'esquena a centenars, però…»",
+    "ric": "«Aniré a la muralla de l'oest», va {mussitar|mussitar} en Kaa, «i baixaré de pressa, amb el pendent del terreny a favor meu. No se'm llançaran a l'esquena a centenars, però…»"
    }
   },
   {
@@ -65,9 +65,9 @@
    "to": "tensio",
    "en": "\"Stay there,\" shouted the monkeys, \"till we have killed thy friends, and later we will play with thee--if the Poison-People leave thee alive.\"",
    "ca": {
-    "facil": "«Queda't aquí», van cridar els micos, «fins que hàgim matat els teus amics. Després jugarem amb tu... si el {Poble Verinós|poble_verinos} et deixa viu.»",
-    "normal": "«Queda't aquí», van cridar els micos, «fins que hàgim matat els teus amics, i més tard jugarem amb tu... si el {Poble Verinós|poble_verinos} et deixa viu.»",
-    "ric": "«Queda't allà», van bramar els micos, «fins que hàgim acabat amb els teus amics, i més tard jugarem amb tu... si el {Poble Verinós|poble_verinos} et deixa amb vida.»"
+    "facil": "«Queda't aquí», van cridar els micos, «fins que hàgim matat els teus amics. Després jugarem amb tu… si el {Poble Verinós|poble_verinos} et deixa viu.»",
+    "normal": "«Queda't aquí», van cridar els micos, «fins que hàgim matat els teus amics, i més tard jugarem amb tu… si el {Poble Verinós|poble_verinos} et deixa viu.»",
+    "ric": "«Queda't allà», van bramar els micos, «fins que hàgim acabat amb els teus amics, i més tard jugarem amb tu… si el {Poble Verinós|poble_verinos} et deixa amb vida.»"
    }
   },
   {
@@ -175,9 +175,9 @@
    "to": "calm",
    "en": "\"I--I may have cried out in the battle,\" Bagheera answered. \"Baloo, art thou hurt?",
    "ca": {
-    "facil": "«Jo... potser sí que vaig cridar durant la batalla», va respondre en Bagheera. «Baloo, estàs ferit?»",
-    "normal": "«Jo... és possible que cridés durant la batalla», va respondre en Bagheera. «Baloo, estàs ferit?»",
-    "ric": "«Jo... és possible que cridés durant la batalla», va respondre en Bagheera. «Baloo, estàs ferit?»"
+    "facil": "«Jo… potser sí que vaig cridar durant la batalla», va respondre en Bagheera. «Baloo, estàs ferit?»",
+    "normal": "«Jo… és possible que cridés durant la batalla», va respondre en Bagheera. «Baloo, estàs ferit?»",
+    "ric": "«Jo… és possible que cridés durant la batalla», va respondre en Bagheera. «Baloo, estàs ferit?»"
    }
   },
   {
@@ -505,9 +505,9 @@
    "to": "tensio",
    "en": "\"Keep thy hand on my shoulder,\" Bagheera whispered. \"Keep it there, or I must go back--must go back to Kaa. Aah!\"",
    "ca": {
-    "facil": "«Tingues la mà sobre la meva espatlla», va xiuxiuejar en Bagheera. «Deixa-la-hi, o hauré de tornar... hauré de tornar cap a en Kaa. Aah!»",
-    "normal": "«Tingues la mà sobre la meva espatlla», va xiuxiuejar en Bagheera. «Deixa-la-hi, o hauré de tornar... hauré de tornar cap a en Kaa. Aah!»",
-    "ric": "«Tingues la mà sobre la meva espatlla», va xiuxiuejar en Bagheera. «Deixa-la-hi, o hauré de tornar... hauré de tornar cap a en Kaa. Aah!»"
+    "facil": "«Tingues la mà sobre la meva espatlla», va xiuxiuejar en Bagheera. «Deixa-la-hi, o hauré de tornar… hauré de tornar cap a en Kaa. Aah!»",
+    "normal": "«Tingues la mà sobre la meva espatlla», va xiuxiuejar en Bagheera. «Deixa-la-hi, o hauré de tornar… hauré de tornar cap a en Kaa. Aah!»",
+    "ric": "«Tingues la mà sobre la meva espatlla», va xiuxiuejar en Bagheera. «Deixa-la-hi, o hauré de tornar… hauré de tornar cap a en Kaa. Aah!»"
    }
   },
   {
@@ -549,9 +549,9 @@
    "to": "tensio",
    "en": "\"Many will walk by that road before the moon rises again,\" said Baloo. \"He will have good hunting--after his own fashion.\"",
    "ca": {
-    "facil": "«Molts passaran per aquest camí abans que la lluna torni a sortir», va dir en Baloo. «Tindrà bona caça... a la seva manera.»",
-    "normal": "«Molts passaran per aquest camí abans que la lluna torni a sortir», va dir en Baloo. «Tindrà bona caça... a la seva manera.»",
-    "ric": "«Molts passaran per aquest camí abans que la lluna torni a sortir», va dir en Baloo. «Tindrà bona caça... a la seva manera.»"
+    "facil": "«Molts passaran per aquest camí abans que la lluna torni a sortir», va dir en Baloo. «Tindrà bona caça… a la seva manera.»",
+    "normal": "«Molts passaran per aquest camí abans que la lluna torni a sortir», va dir en Baloo. «Tindrà bona caça… a la seva manera.»",
+    "ric": "«Molts passaran per aquest camí abans que la lluna torni a sortir», va dir en Baloo. «Tindrà bona caça… a la seva manera.»"
    }
   },
   {
@@ -1130,7 +1130,7 @@
   },
   "ahuwora": {
    "tipus": "paraula_autor",
-   "categoria": "paraula inventada",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Ahuwora",
    "en": "Ahuwora",
@@ -1143,7 +1143,7 @@
   },
   "capells_avall": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Capells avall!",
    "en": "Down hoods all!",
@@ -1156,7 +1156,7 @@
   },
   "crida_de_les_serps": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Crida de les Serps",
    "en": "Snake's Call",
@@ -1169,7 +1169,7 @@
   },
   "dansa_fam_kaa": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Dansa de la Fam d'en Kaa",
    "en": "Dance of the Hunger of Kaa",
@@ -1182,7 +1182,7 @@
   },
   "homenet": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "homenet",
    "en": "manling",
@@ -1195,7 +1195,7 @@
   },
   "mao_el_pao": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Mao, el Paó",
    "en": "Mao the Peacock",
@@ -1208,7 +1208,7 @@
   },
   "castig_salda_comptes": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "el càstig salda tots els comptes",
    "en": "punishment settles all scores",
@@ -1221,7 +1221,7 @@
   },
   "orgull_de_les_granotes": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "orgull de totes les granotetes",
    "en": "pride of all little frogs",
@@ -1234,7 +1234,7 @@
   },
   "poble_verinos": {
    "tipus": "paraula_autor",
-   "categoria": "expressió de l'autor",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Poble Verinós",
    "en": "Poison-People",

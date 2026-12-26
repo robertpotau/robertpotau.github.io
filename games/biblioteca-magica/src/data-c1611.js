@@ -88,8 +88,8 @@
    "en": "«O Fatina mia, perchè sei morta?... perchè, invece di te, non sono morto io, che sono tanto cattivo, mentre tu eri tanto buona?... E il mio babbo dove sarà? O Fatina mia, dimmi dove posso trovarlo, chè voglio stare sempre con lui, e non lasciarlo più! più! più!... O Fatina mia, dimmi che non è vero che sei morta!... Se davvero mi vuoi bene.... se vuoi bene al tuo fratellino, rivivisci.... ritorna viva come prima! Non ti dispiace a vedermi solo, abbandonato da tutti?... Se arrivano gli assassini, mi attaccheranno daccapo al ramo dell'albero.... e allora morirò per sempre. Che vuoi che io faccia qui solo in questo mondo? Ora che ho perduto te e il mio babbo, chi mi darà da mangiare? Dove anderò a dormire la notte? Chi mi farà la giacchettina nuova? Oh! sarebbe meglio, cento volte meglio, che morissi anch'io! Sì, voglio morire! ih! ih! ih!»",
    "ca": {
     "facil": "«Ai, Fadeta meva, per què t'has mort? Per què no m'he mort jo, que soc tan dolent, i tu eres tan bona? On deu ser el meu pare? Fadeta meva, digues-me on el puc trobar. Vull estar sempre amb ell i no deixar-lo mai més! Digues-me que no és veritat que t'has mort! Si de debò m'estimes, torna a viure com abans! No et sap greu de veure'm sol, abandonat de tothom? Si arriben els assassins, em penjaran una altra vegada a la branca d'un arbre, i llavors em moriré per sempre. Què vols que faci jo sol en aquest món? Ara que us he perdut, a tu i al meu pare, qui em donarà menjar? On aniré a dormir de nit? Qui em farà una jaqueta nova? Seria millor, cent vegades millor, que em morís jo també! Sí, vull morir! Buà! Buà! Buà!»",
-    "normal": "«Ai, Fadeta meva, per què t'has mort?... Per què no m'he mort jo en lloc teu, que soc tan dolent, mentre que tu eres tan bona?... I el meu pare, on deu ser? Ai, Fadeta meva, digues-me on puc trobar-lo, que vull estar sempre amb ell i no deixar-lo mai més! Mai més!... Ai, Fadeta meva, digues-me que no és veritat que t'has mort!... Si de debò m'estimes... si estimes el teu germanet, ressuscita!... Torna a viure com abans! No et sap greu de veure'm sol, abandonat de tothom?... Si arriben els assassins, em penjaran una altra vegada a la branca de l'arbre... i llavors em moriré per sempre. Què vols que faci jo sol en aquest món? Ara que us he perdut, a tu i al meu pare, qui em donarà menjar? On aniré a dormir de nit? Qui em farà la jaqueta nova? Ai! Seria millor, cent vegades millor, que em morís jo també! Sí, vull morir! Buà! Buà! Buà!»",
-    "ric": "«Ai, Fadeta meva, per què t'has mort?... Per què, en lloc teu, no m'he mort jo, que soc tan dolent, quan tu eres tan bona?... I el meu pare, on deu ser? Ai, Fadeta meva, digues-me on el puc trobar, que no em vull separar mai més d'ell! Mai més!... Ai, Fadeta meva, digues-me que no és veritat que t'has mort!... Si de debò m'estimes... si estimes el teu germanet, ressuscita!... Torna a la vida com abans! No et fa pena de veure'm sol, abandonat de tothom?... Si arriben els assassins, em penjaran una altra vegada a la branca de l'arbre... i llavors em moriré per sempre. Què vols que faci jo sol en aquest món? Ara que us he perdut, a tu i al meu pare, qui em donarà de menjar? On aniré a dormir de nit? Qui em farà la jaqueta nova? Ai! Seria millor, cent vegades millor, que em morís jo també! Sí, vull morir! Buà! Buà! Buà!»"
+    "normal": "«Ai, Fadeta meva, per què t'has mort?… Per què no m'he mort jo en lloc teu, que soc tan dolent, mentre que tu eres tan bona?… I el meu pare, on deu ser? Ai, Fadeta meva, digues-me on puc trobar-lo, que vull estar sempre amb ell i no deixar-lo mai més! Mai més!… Ai, Fadeta meva, digues-me que no és veritat que t'has mort!… Si de debò m'estimes… si estimes el teu germanet, ressuscita!… Torna a viure com abans! No et sap greu de veure'm sol, abandonat de tothom?… Si arriben els assassins, em penjaran una altra vegada a la branca de l'arbre… i llavors em moriré per sempre. Què vols que faci jo sol en aquest món? Ara que us he perdut, a tu i al meu pare, qui em donarà menjar? On aniré a dormir de nit? Qui em farà la jaqueta nova? Ai! Seria millor, cent vegades millor, que em morís jo també! Sí, vull morir! Buà! Buà! Buà!»",
+    "ric": "«Ai, Fadeta meva, per què t'has mort?… Per què, en lloc teu, no m'he mort jo, que soc tan dolent, quan tu eres tan bona?… I el meu pare, on deu ser? Ai, Fadeta meva, digues-me on el puc trobar, que no em vull separar mai més d'ell! Mai més!… Ai, Fadeta meva, digues-me que no és veritat que t'has mort!… Si de debò m'estimes… si estimes el teu germanet, ressuscita!… Torna a la vida com abans! No et fa pena de veure'm sol, abandonat de tothom?… Si arriben els assassins, em penjaran una altra vegada a la branca de l'arbre… i llavors em moriré per sempre. Què vols que faci jo sol en aquest món? Ara que us he perdut, a tu i al meu pare, qui em donarà de menjar? On aniré a dormir de nit? Qui em farà la jaqueta nova? Ai! Seria millor, cent vegades millor, que em morís jo també! Sí, vull morir! Buà! Buà! Buà!»"
    }
   },
   {
@@ -252,9 +252,9 @@
    "to": "sorpresa",
    "en": "— Mille chilometri? O Colombo mio, che bella cosa potessi avere le tue ali!...",
    "ca": {
-    "facil": "«Mil quilòmetres? Ai, Colom meu, quina sort si tingués les teves ales!...»",
-    "normal": "«Mil quilòmetres? Oh, Colom meu, quina cosa tan bonica si pogués tenir les teves ales!...»",
-    "ric": "«Mil quilòmetres? Ai, Colom meu, que bonic seria poder tenir les teves ales!...»"
+    "facil": "«Mil quilòmetres? Ai, Colom meu, quina sort si tingués les teves ales!…»",
+    "normal": "«Mil quilòmetres? Oh, Colom meu, quina cosa tan bonica si pogués tenir les teves ales!…»",
+    "ric": "«Mil quilòmetres? Ai, Colom meu, que bonic seria poder tenir les teves ales!…»"
    }
   },
   {
@@ -307,9 +307,9 @@
    "to": "alegre",
    "en": "E lì, senza stare a dir altro, Pinocchio saltò sulla groppa al Colombo; e messa una gamba di qui e l'altra di là, come fanno i cavallerizzi, gridò tutto contento: «Galoppa, galoppa, cavallino, chè mi preme di arrivar presto!...» Il Colombo prese l'aìre e in pochi minuti arrivò col volo tanto in alto, che toccava quasi le nuvole. Giunto a quell'altezza straordinaria, il burattino ebbe la curiosità di voltarsi in giù a guardare: e fu preso da tanta paura e da tali giracapi, che per evitare il pericolo di venir di sotto, si avviticchiò colle braccia, stretto stretto, al collo della sua piumata cavalcatura.",
    "ca": {
-    "facil": "I, sense dir res més, en Pinotxo va saltar a l'esquena del Colom. Va posar una cama a cada banda, com fan els {genets|genet}, i va cridar, molt content: «Galopa, galopa, cavallet, que tinc pressa d'arribar!...» El Colom va alçar el vol i, en pocs minuts, va pujar tan amunt que gairebé tocava els núvols. Quan van ser a aquella alçada, el titella va tenir la curiositat de mirar cap avall. Va tenir tanta por i tant de {vertigen|vertigen} que, per no caure, es va {arrapar|arrapar_se} amb els braços, ben fort, al coll del seu cavall de plomes.",
-    "normal": "I allà mateix, sense dir res més, en Pinotxo va saltar a l'esquena del Colom. I, posant una cama a cada banda, com fan els {genets|genet}, va cridar, ben content: «Galopa, galopa, cavallet, que tinc pressa d'arribar!...» El Colom va prendre l'aire i, en pocs minuts, va pujar tan amunt que gairebé tocava els núvols. Un cop a aquella alçada extraordinària, el titella va tenir la curiositat de girar-se a mirar avall. Li va venir tanta por i uns {vertígens|vertigen} tals que, per evitar el perill de caure, es va {arrapar|arrapar_se} amb els braços, ben fort, al coll de la seva {cavalcadura|cavalcadura} de plomes.",
-    "ric": "I allà mateix, sense dir res més, en Pinotxo va saltar a l'esquena del Colom. I, posant una cama d'aquí i l'altra d'allà, com fan els {genets|genet}, va cridar, ple d'alegria: «Galopa, galopa, cavallet, que tinc pressa d'arribar!...» El Colom va prendre l'aire i, en pocs minuts, va pujar tan amunt que gairebé acaronava els núvols. Un cop a aquella alçada extraordinària, el titella va sentir la curiositat de girar-se a mirar cap avall. Tanta por i uns {vertígens|vertigen} tals el van assaltar que, per no arriscar-se a caure, es va {arrapar|arrapar_se} amb els braços, ben estret, al coll de la seva {cavalcadura|cavalcadura} de plomes."
+    "facil": "I, sense dir res més, en Pinotxo va saltar a l'esquena del Colom. Va posar una cama a cada banda, com fan els {genets|genet}, i va cridar, molt content: «Galopa, galopa, cavallet, que tinc pressa d'arribar!…» El Colom va alçar el vol i, en pocs minuts, va pujar tan amunt que gairebé tocava els núvols. Quan van ser a aquella alçada, el titella va tenir la curiositat de mirar cap avall. Va tenir tanta por i tant de {vertigen|vertigen} que, per no caure, es va {arrapar|arrapar_se} amb els braços, ben fort, al coll del seu cavall de plomes.",
+    "normal": "I allà mateix, sense dir res més, en Pinotxo va saltar a l'esquena del Colom. I, posant una cama a cada banda, com fan els {genets|genet}, va cridar, ben content: «Galopa, galopa, cavallet, que tinc pressa d'arribar!…» El Colom va prendre l'aire i, en pocs minuts, va pujar tan amunt que gairebé tocava els núvols. Un cop a aquella alçada extraordinària, el titella va tenir la curiositat de girar-se a mirar avall. Li va venir tanta por i uns {vertígens|vertigen} tals que, per evitar el perill de caure, es va {arrapar|arrapar_se} amb els braços, ben fort, al coll de la seva {cavalcadura|cavalcadura} de plomes.",
+    "ric": "I allà mateix, sense dir res més, en Pinotxo va saltar a l'esquena del Colom. I, posant una cama d'aquí i l'altra d'allà, com fan els {genets|genet}, va cridar, ple d'alegria: «Galopa, galopa, cavallet, que tinc pressa d'arribar!…» El Colom va prendre l'aire i, en pocs minuts, va pujar tan amunt que gairebé acaronava els núvols. Un cop a aquella alçada extraordinària, el titella va sentir la curiositat de girar-se a mirar cap avall. Tanta por i uns {vertígens|vertigen} tals el van assaltar que, per no arriscar-se a caure, es va {arrapar|arrapar_se} amb els braços, ben estret, al coll de la seva {cavalcadura|cavalcadura} de plomes."
    }
   },
   {
@@ -450,9 +450,9 @@
    "to": "tensio",
    "en": "— Gli è accaduto che un povero babbo, avendo perduto il figliuolo, gli è voluto entrare in una barchetta per andare a cercarlo di là dal mare; e il mare oggi è molto cattivo e la barchetta sta per andare sott'acqua....",
    "ca": {
-    "facil": "«Ha passat que un pobre pare ha perdut el seu fill i s'ha volgut posar en una barqueta per anar-lo a buscar a l'altra banda del mar. Avui el mar és molt dolent i la barqueta està a punt d'anar-se'n al fons...»",
-    "normal": "«El que ha passat és que un pobre pare, com que havia perdut el fill, s'ha volgut posar en una barqueta per anar a buscar-lo a l'altra banda del mar; i avui el mar és molt dolent, i la barqueta està a punt d'enfonsar-se...»",
-    "ric": "«El que ha passat és que un pobre pare, havent perdut el fill, ha volgut embarcar-se en una barqueta per anar a cercar-lo a l'altra banda del mar; i avui el mar és molt traïdor i la barqueta està a punt d'anar a fons...»"
+    "facil": "«Ha passat que un pobre pare ha perdut el seu fill i s'ha volgut posar en una barqueta per anar-lo a buscar a l'altra banda del mar. Avui el mar és molt dolent i la barqueta està a punt d'anar-se'n al fons…»",
+    "normal": "«El que ha passat és que un pobre pare, com que havia perdut el fill, s'ha volgut posar en una barqueta per anar a buscar-lo a l'altra banda del mar; i avui el mar és molt dolent, i la barqueta està a punt d'enfonsar-se…»",
+    "ric": "«El que ha passat és que un pobre pare, havent perdut el fill, ha volgut embarcar-se en una barqueta per anar a cercar-lo a l'altra banda del mar; i avui el mar és molt traïdor i la barqueta està a punt d'anar a fons…»"
    }
   },
   {
@@ -670,9 +670,9 @@
    "to": "trist",
    "en": "— Sapessi almeno come si chiama quest'isola! — andava dicendo. — Sapessi almeno se quest'isola è abitata da gente di garbo, voglio dire da gente che non abbia il vizio di attaccare i ragazzi ai rami degli alberi! ma a chi mai posso domandarlo? a chi, se non c'è nessuno?... —",
    "ca": {
-    "facil": "«Si almenys sabés com es diu aquesta illa!», anava dient. «Si almenys sabés si hi viu gent de bé, vull dir gent que no tingui el vici de penjar els nens a les branques dels arbres! Però a qui ho puc preguntar? A qui, si no hi ha ningú?...»",
-    "normal": "«Si almenys sabés com es diu aquesta illa!», anava dient. «Si almenys sabés si l'habita gent de bé, vull dir gent que no tingui el vici de penjar els nois a les branques dels arbres! Però a qui ho puc preguntar? A qui, si no hi ha ningú?...»",
-    "ric": "«Si almenys sabés com es diu aquesta illa!», anava dient. «Si almenys sabés si l'habita gent de bé, vull dir gent que no tingui el vici d'enganxar els nois a les branques dels arbres! Però a qui ho puc demanar? A qui, si no hi ha ningú?...»"
+    "facil": "«Si almenys sabés com es diu aquesta illa!», anava dient. «Si almenys sabés si hi viu gent de bé, vull dir gent que no tingui el vici de penjar els nens a les branques dels arbres! Però a qui ho puc preguntar? A qui, si no hi ha ningú?…»",
+    "normal": "«Si almenys sabés com es diu aquesta illa!», anava dient. «Si almenys sabés si l'habita gent de bé, vull dir gent que no tingui el vici de penjar els nois a les branques dels arbres! Però a qui ho puc preguntar? A qui, si no hi ha ningú?…»",
+    "ric": "«Si almenys sabés com es diu aquesta illa!», anava dient. «Si almenys sabés si l'habita gent de bé, vull dir gent que no tingui el vici d'enganxar els nois a les branques dels arbres! Però a qui ho puc demanar? A qui, si no hi ha ningú?…»"
    }
   },
   {
@@ -846,9 +846,9 @@
    "to": "por",
    "en": "— Se gli è grosso!... — replicò il Delfino. — Perchè tu possa fartene un'idea, ti dirò che è più grosso di un casamento di cinque piani, ed ha una boccaccia così larga e profonda, che ci passerebbe comodamente tutto il treno della strada ferrata colla macchina accesa.",
    "ca": {
-    "facil": "«I tant que és gros!...», va respondre el Dofí. «Perquè te'n facis una idea, et diré que és més gros que un edifici de cinc pisos. Té una bocassa tan ampla i fonda que hi passaria tot un tren amb la màquina encesa.»",
-    "normal": "«I tant que és gros!...», va replicar el Dofí. «Perquè te'n puguis fer una idea, et diré que és més gros que un edifici de cinc pisos, i té una bocassa tan ampla i fonda que hi passaria còmodament tot el tren del ferrocarril amb la màquina encesa.»",
-    "ric": "«I tant que és gros!...», va replicar el Dofí. «Perquè te'n puguis fer una idea, et diré que és més gran que una casa de cinc pisos, amb una bocassa tan ampla i tan fonda que hi passaria amb tota comoditat tot un tren de ferrocarril amb la màquina encesa.»"
+    "facil": "«I tant que és gros!…», va respondre el Dofí. «Perquè te'n facis una idea, et diré que és més gros que un edifici de cinc pisos. Té una bocassa tan ampla i fonda que hi passaria tot un tren amb la màquina encesa.»",
+    "normal": "«I tant que és gros!…», va replicar el Dofí. «Perquè te'n puguis fer una idea, et diré que és més gros que un edifici de cinc pisos, i té una bocassa tan ampla i fonda que hi passaria còmodament tot el tren del ferrocarril amb la màquina encesa.»",
+    "ric": "«I tant que és gros!…», va replicar el Dofí. «Perquè te'n puguis fer una idea, et diré que és més gran que una casa de cinc pisos, amb una bocassa tan ampla i tan fonda que hi passaria amb tota comoditat tot un tren de ferrocarril amb la màquina encesa.»"
    }
   },
   {
@@ -1143,9 +1143,9 @@
    "to": "divertit",
    "en": "— La sete me la son levata! Così mi potessi levar la fame!... —",
    "ca": {
-    "facil": "«Ja m'he tret la set! Si pogués treure'm també la gana!...»",
-    "normal": "«La set me l'he treta! Si pogués treure'm així la gana!...»",
-    "ric": "«La set me l'he treta de sobre! Tant de bo em pogués treure així la gana!...»"
+    "facil": "«Ja m'he tret la set! Si pogués treure'm també la gana!…»",
+    "normal": "«La set me l'he treta! Si pogués treure'm així la gana!…»",
+    "ric": "«La set me l'he treta de sobre! Tant de bo em pogués treure així la gana!…»"
    }
   },
   {
@@ -1297,9 +1297,9 @@
    "to": "sorpresa",
    "en": "— Egli è.... — rispose balbettando Pinocchio — egli è.... egli è.... che voi mi somigliate.... voi mi rammentate... sì, sì, sì, la stessa voce.... gli stessi occhi.... gli stessi capelli.... sì sì, sì.... anche voi avete i capelli turchini.... come lei! O Fatina mia!... O Fatina mia!... ditemi che siete voi, proprio voi!... Non mi fate più piangere! Se sapeste! Ho pianto tanto, ho patito tanto!... —",
    "ca": {
-    "facil": "«És que...», va respondre en Pinotxo, amb veu tremolosa, «és que... és que... vostè s'hi assembla... em recorda... sí, sí, sí, la mateixa veu... els mateixos ulls... els mateixos cabells... sí, sí, sí... vostè també té els cabells blaus... com ella! Ai, Fadeta meva!... Ai, Fadeta meva!... Digui'm que és vostè, vostè mateixa!... No em faci plorar més! Si ho sabés! He plorat tant, he patit tant!...»",
-    "normal": "«És que...», va respondre en Pinotxo {tartamudejant|tartamudejar}, «és que... és que... vostè s'hi assembla... em recorda... sí, sí, sí, la mateixa veu... els mateixos ulls... els mateixos cabells... sí, sí, sí... vostè també té els cabells blaus... com ella! Ai, Fadeta meva!... Ai, Fadeta meva!... Digui'm que és vostè, vostè mateixa!... No em faci plorar més! Si ho sabés! He plorat tant, he patit tant!...»",
-    "ric": "«És que...», va respondre en Pinotxo {tartamudejant|tartamudejar}, «és que... és que... vostè s'hi assembla... em recorda... sí, sí, sí, la mateixa veu... els mateixos ulls... els mateixos cabells... sí, sí, sí... vostè també té els cabells blaus... com ella! Ai, Fadeta meva!... Ai, Fadeta meva!... Digui'm que és vostè, vostè mateixa!... No em faci plorar més! Si ho sabés! Ho he passat tan malament, he plorat tant!...»"
+    "facil": "«És que…», va respondre en Pinotxo, amb veu tremolosa, «és que… és que… vostè s'hi assembla… em recorda… sí, sí, sí, la mateixa veu… els mateixos ulls… els mateixos cabells… sí, sí, sí… vostè també té els cabells blaus… com ella! Ai, Fadeta meva!… Ai, Fadeta meva!… Digui'm que és vostè, vostè mateixa!… No em faci plorar més! Si ho sabés! He plorat tant, he patit tant!…»",
+    "normal": "«És que…», va respondre en Pinotxo {tartamudejant|tartamudejar}, «és que… és que… vostè s'hi assembla… em recorda… sí, sí, sí, la mateixa veu… els mateixos ulls… els mateixos cabells… sí, sí, sí… vostè també té els cabells blaus… com ella! Ai, Fadeta meva!… Ai, Fadeta meva!… Digui'm que és vostè, vostè mateixa!… No em faci plorar més! Si ho sabés! He plorat tant, he patit tant!…»",
+    "ric": "«És que…», va respondre en Pinotxo {tartamudejant|tartamudejar}, «és que… és que… vostè s'hi assembla… em recorda… sí, sí, sí, la mateixa veu… els mateixos ulls… els mateixos cabells… sí, sí, sí… vostè també té els cabells blaus… com ella! Ai, Fadeta meva!… Ai, Fadeta meva!… Digui'm que és vostè, vostè mateixa!… No em faci plorar més! Si ho sabés! Ho he passat tan malament, he plorat tant!…»"
    }
   },
   {

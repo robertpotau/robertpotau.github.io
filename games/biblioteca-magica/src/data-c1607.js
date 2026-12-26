@@ -175,9 +175,9 @@
    "to": "tensio",
    "en": "— O bella Bambina dai capelli turchini, — gridava Pinocchio — aprimi per carità! Abbi compassione di un povero ragazzo inseguito dagli assass.... —",
    "ca": {
-    "facil": "«Ai, bonica Nena dels cabells blaus», cridava en Pinotxo, «obre'm, per caritat! Tingues llàstima d'un pobre noi que persegueixen els assass...»",
-    "normal": "«Ai, bonica Nena dels cabells blaus», cridava en Pinotxo, «obre'm, per caritat! Tingues compassió d'un pobre noi perseguit pels assass...»",
-    "ric": "«Ai, bonica Nena dels cabells blaus», cridava en Pinotxo, «obre'm, per caritat! Tingues compassió d'un pobre noi encalçat pels assass...»"
+    "facil": "«Ai, bonica Nena dels cabells blaus», cridava en Pinotxo, «obre'm, per caritat! Tingues llàstima d'un pobre noi que persegueixen els assass…»",
+    "normal": "«Ai, bonica Nena dels cabells blaus», cridava en Pinotxo, «obre'm, per caritat! Tingues compassió d'un pobre noi perseguit pels assass…»",
+    "ric": "«Ai, bonica Nena dels cabells blaus», cridava en Pinotxo, «obre'm, per caritat! Tingues compassió d'un pobre noi encalçat pels assass…»"
    }
   },
   {
@@ -219,9 +219,9 @@
    "to": "tensio",
    "en": "— Dunque? — gli domandarono gli assassini — vuoi aprirla la bocca, sì o no? Ah! non rispondi? Lascia fare: che questa volta te la faremo aprir noi!... —",
    "ca": {
-    "facil": "«Què?», li van preguntar els assassins. «Vols obrir la boca, sí o no? Ah! No contestes? Deixa-ho estar: aquesta vegada te la farem obrir nosaltres!...»",
-    "normal": "«Doncs?», li van preguntar els assassins. «Vols obrir-la, la boca, sí o no? Ah! No respons? Deixa-ho estar: aquesta vegada te la farem obrir nosaltres!...»",
-    "ric": "«Doncs?», li van preguntar els assassins. «Vols obrir-la, la boca, sí o no? Ah! No respons? Deixa-ho estar: aquesta vegada te la farem obrir nosaltres!...»"
+    "facil": "«Què?», li van preguntar els assassins. «Vols obrir la boca, sí o no? Ah! No contestes? Deixa-ho estar: aquesta vegada te la farem obrir nosaltres!…»",
+    "normal": "«Doncs?», li van preguntar els assassins. «Vols obrir-la, la boca, sí o no? Ah! No respons? Deixa-ho estar: aquesta vegada te la farem obrir nosaltres!…»",
+    "ric": "«Doncs?», li van preguntar els assassins. «Vols obrir-la, la boca, sí o no? Ah! No respons? Deixa-ho estar: aquesta vegada te la farem obrir nosaltres!…»"
    }
   },
   {
@@ -230,9 +230,9 @@
    "to": "tensio",
    "en": "E cavati fuori due coltellacci lunghi lunghi e affilati come rasoi, zaff e zaff... gli affibbiarono due colpi nel mezzo alle reni.",
    "ca": {
-    "facil": "Van treure dos ganivets enormes, ben llargs i {esmolats|esmolat} com navalles, i zas! zas!... li'n van clavar un cop a cada banda de l'esquena.",
-    "normal": "I, traient dos ganivets enormes, llargs i {esmolats|esmolat} com navalles, zas! i zas!..., li van clavar dos cops enmig dels ronyons.",
-    "ric": "I, havent tret dos ganivets enormes, llargs i {esmolats|esmolat} com navalles, zas! i zas!..., li'n van fer entrar dos cops enmig dels ronyons."
+    "facil": "Van treure dos ganivets enormes, ben llargs i {esmolats|esmolat} com navalles, i zas! zas!… li'n van clavar un cop a cada banda de l'esquena.",
+    "normal": "I, traient dos ganivets enormes, llargs i {esmolats|esmolat} com navalles, zas! i zas!…, li van clavar dos cops enmig dels ronyons.",
+    "ric": "I, havent tret dos ganivets enormes, llargs i {esmolats|esmolat} com navalles, zas! i zas!…, li'n van fer entrar dos cops enmig dels ronyons."
    }
   },
   {
@@ -351,9 +351,9 @@
    "to": "trist",
    "en": "Ma quando, aspetta aspetta, vide che non compariva nessuno, proprio nessuno, allora gli tornò in mente il suo povero babbo.... e balbettò quasi moribondo:",
    "ca": {
-    "facil": "Va esperar i esperar, però no va venir ningú, ningú de debò. Llavors va pensar en el seu pobre pare... i va dir, gairebé morint-se:",
-    "normal": "Però quan, esperant i esperant, va veure que no es presentava ningú, ningú de debò, llavors li va tornar al cap el seu pobre pare... i va {mussitar|mussitar}, gairebé moribund:",
-    "ric": "Però quan, d'esperar i esperar, va veure que no es presentava ningú, ningú de debò, llavors se li va representar el seu pobre pare... i va {mussitar|mussitar}, ja gairebé moribund:"
+    "facil": "Va esperar i esperar, però no va venir ningú, ningú de debò. Llavors va pensar en el seu pobre pare… i va dir, gairebé morint-se:",
+    "normal": "Però quan, esperant i esperant, va veure que no es presentava ningú, ningú de debò, llavors li va tornar al cap el seu pobre pare… i va {mussitar|mussitar}, gairebé moribund:",
+    "ric": "Però quan, d'esperar i esperar, va veure que no es presentava ningú, ningú de debò, llavors se li va representar el seu pobre pare… i va {mussitar|mussitar}, ja gairebé moribund:"
    }
   },
   {
@@ -362,9 +362,9 @@
    "to": "trist",
    "en": "— Oh babbo mio! se tu fossi qui!... —",
    "ca": {
-    "facil": "«Ai, papà meu! Si fossis aquí!...»",
-    "normal": "«Ai, papà meu! Si fossis aquí!...»",
-    "ric": "«Ai, papà meu! Si fossis aquí!...»"
+    "facil": "«Ai, papà meu! Si fossis aquí!…»",
+    "normal": "«Ai, papà meu! Si fossis aquí!…»",
+    "ric": "«Ai, papà meu! Si fossis aquí!…»"
    }
   },
   {
@@ -483,9 +483,9 @@
    "to": "calm",
    "en": "— A vederlo pareva morto, ma non dev'essere ancora morto perbene, perchè appena gli ho sciolto il nodo scorsoio che lo stringeva intorno alla gola, ha lasciato andare un sospiro, balbettando a mezza voce: «Ora mi sento meglio!...» —",
    "ca": {
-    "facil": "«Semblava mort. Però encara no ho deu ser del tot: quan li he deslligat el nus del coll, ha fet un sospir i ha dit a mitja veu: “Ara em trobo millor!...”»",
-    "normal": "«A primera vista semblava mort, però no deu ser encara ben mort, perquè tot just he desfet el {nus escorredor|nus_escorredor} que li estrenyia el coll, ha deixat anar un sospir i ha murmurat a mitja veu: “Ara em trobo millor!...”»",
-    "ric": "«A primera vista semblava mort, però no deu ser encara mort del tot, perquè, tot just he desfet el {nus escorredor|nus_escorredor} que li estrenyia el coll, ha deixat anar un sospir i ha murmurat a mitja veu: “Ara em trobo millor!...”»"
+    "facil": "«Semblava mort. Però encara no ho deu ser del tot: quan li he deslligat el nus del coll, ha fet un sospir i ha dit a mitja veu: “Ara em trobo millor!…”»",
+    "normal": "«A primera vista semblava mort, però no deu ser encara ben mort, perquè tot just he desfet el {nus escorredor|nus_escorredor} que li estrenyia el coll, ha deixat anar un sospir i ha murmurat a mitja veu: “Ara em trobo millor!…”»",
+    "ric": "«A primera vista semblava mort, però no deu ser encara mort del tot, perquè, tot just he desfet el {nus escorredor|nus_escorredor} que li estrenyia el coll, ha deixat anar un sospir i ha murmurat a mitja veu: “Ara em trobo millor!…”»"
    }
   },
   {
@@ -571,9 +571,9 @@
    "to": "calm",
    "en": "— Vorrei saper da lor signori — disse la Fata, rivolgendosi ai tre medici riuniti intorno al letto di Pinocchio — vorrei sapere da lor signori se questo disgraziato burattino sia vivo o morto!... —",
    "ca": {
-    "facil": "«Voldria saber, vostès», va dir la Fada als tres metges reunits al voltant del llit d'en Pinotxo, «si aquest pobre titella és viu o mort!...»",
-    "normal": "«Voldria saber, vostès», va dir la Fada, adreçant-se als tres metges aplegats al voltant del llit d'en Pinotxo, «voldria saber si aquest desgraciat titella és viu o mort!...»",
-    "ric": "«Voldria saber, vostès», va dir la Fada, adreçant-se als tres metges aplegats al voltant del llit d'en Pinotxo, «voldria saber si aquest infortunat titella és viu o mort!...»"
+    "facil": "«Voldria saber, vostès», va dir la Fada als tres metges reunits al voltant del llit d'en Pinotxo, «si aquest pobre titella és viu o mort!…»",
+    "normal": "«Voldria saber, vostès», va dir la Fada, adreçant-se als tres metges aplegats al voltant del llit d'en Pinotxo, «voldria saber si aquest desgraciat titella és viu o mort!…»",
+    "ric": "«Voldria saber, vostès», va dir la Fada, adreçant-se als tres metges aplegats al voltant del llit d'en Pinotxo, «voldria saber si aquest infortunat titella és viu o mort!…»"
    }
   },
   {
@@ -648,9 +648,9 @@
    "to": "tensio",
    "en": "— Quel burattino lì — seguitò a dire il Grillo-parlante — è una birba matricolata.... —",
    "ca": {
-    "facil": "«Aquest titella», va continuar dient el Grill Parlador, «és un {bandarra|bandarra} de la pitjor mena...»",
-    "normal": "«Aquest titella», va continuar dient el Grill Parlador, «és un {bandarra|bandarra} redomat...»",
-    "ric": "«Aquest titella», va seguir dient el Grill Parlador, «és un {bandarra|bandarra} redomat...»"
+    "facil": "«Aquest titella», va continuar dient el Grill Parlador, «és un {bandarra|bandarra} de la pitjor mena…»",
+    "normal": "«Aquest titella», va continuar dient el Grill Parlador, «és un {bandarra|bandarra} redomat…»",
+    "ric": "«Aquest titella», va seguir dient el Grill Parlador, «és un {bandarra|bandarra} redomat…»"
    }
   },
   {
@@ -670,9 +670,9 @@
    "to": "tensio",
    "en": "— È un monellaccio, uno svogliato, un vagabondo.... —",
    "ca": {
-    "facil": "«És un trapella, un {gandul|gandul}, un vagabund...»",
-    "normal": "«És un trapella, un {gandul|gandul}, un vagabund...»",
-    "ric": "«És un trapella, un {gandul|gandul}, un rodamon...»"
+    "facil": "«És un trapella, un {gandul|gandul}, un vagabund…»",
+    "normal": "«És un trapella, un {gandul|gandul}, un vagabund…»",
+    "ric": "«És un trapella, un {gandul|gandul}, un rodamon…»"
    }
   },
   {
@@ -692,9 +692,9 @@
    "to": "tensio",
    "en": "— Quel burattino lì è un figliuolo disubbidiente, che farà morire di crepacuore il suo povero babbo!... —",
    "ca": {
-    "facil": "«Aquest titella és un fill {desobedient|desobedient}, que farà morir de pena el seu pobre pare!...»",
-    "normal": "«Aquest titella és un fill {desobedient|desobedient}, que farà morir de pena el seu pobre pare!...»",
-    "ric": "«Aquest titella és un fill {desobedient|desobedient}, que acabarà causant la mort de pena al seu pobre pare!...»"
+    "facil": "«Aquest titella és un fill {desobedient|desobedient}, que farà morir de pena el seu pobre pare!…»",
+    "normal": "«Aquest titella és un fill {desobedient|desobedient}, que farà morir de pena el seu pobre pare!…»",
+    "ric": "«Aquest titella és un fill {desobedient|desobedient}, que acabarà causant la mort de pena al seu pobre pare!…»"
    }
   },
   {

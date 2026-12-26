@@ -967,9 +967,9 @@
    "to": "emotiu",
    "en": "What Ben Weatherstaff did Mary thought queer beyond measure. He choked and gulped and suddenly tears ran down his weather-wrinkled cheeks as he struck his old hands together.",
    "ca": {
-    "facil": "El que va fer en Ben Weatherstaff va semblar molt estrany a la Mary. Es va ofegar, va empassar saliva i, de sobte, les llàgrimes li van rodolar per les galtes arrugades pel mal temps mentre picava de mans, les seves velles mans.",
-    "normal": "El que va fer en Ben Weatherstaff a la Mary li va semblar estrany més enllà de tota mesura. Es va ofegar, va empassar saliva i, de sobte, les llàgrimes li van rodolar per les galtes arrugades pel mal temps mentre picava de mans, les seves velles mans.",
-    "ric": "El que va fer en Ben Weatherstaff a la Mary li va semblar estrany més enllà de tota mesura. Es va ofegar, va empassar saliva i, de sobte, les llàgrimes li van lliscar per les galtes cremades pel mal temps mentre picava de mans, les seves velles mans."
+    "facil": "El que va fer en Ben Weatherstaff va semblar molt estrany a la Mary. Es va ofegar, va empassar saliva i, de sobte, les llàgrimes li van rodolar per les galtes arrugades pel mal temps mentre ajuntava les seves velles mans.",
+    "normal": "El que va fer en Ben Weatherstaff a la Mary li va semblar estrany més enllà de tota mesura. Es va ofegar, va empassar saliva i, de sobte, les llàgrimes li van rodolar per les galtes arrugades pel mal temps mentre ajuntava les seves velles mans.",
+    "ric": "El que va fer en Ben Weatherstaff a la Mary li va semblar estrany més enllà de tota mesura. Es va ofegar, va empassar saliva i, de sobte, les llàgrimes li van lliscar per les galtes cremades pel mal temps mentre ajuntava les seves velles mans."
    }
   },
   {

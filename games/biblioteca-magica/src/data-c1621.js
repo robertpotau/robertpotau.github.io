@@ -120,9 +120,9 @@
    "to": "trist",
    "en": "— Sono Lu....ci....gno....lo. —",
    "ca": {
-    "facil": "«Soc... en... Ble....»",
-    "normal": "«Soc... en... Ble....»",
-    "ric": "«Soc.... en.... Bl....e....»"
+    "facil": "«Soc… en… Ble…»",
+    "normal": "«Soc… en… Ble…»",
+    "ric": "«Soc… en… Bl…e…»"
    }
   },
   {
@@ -164,9 +164,9 @@
    "to": "tens",
    "en": "— Vi dirò.... era un mio amico....",
    "ca": {
-    "facil": "«Li explicaré... era un amic meu....»",
-    "normal": "«Li diré.... era un amic meu....»",
-    "ric": "«Li ho diré.... era un amic meu....»"
+    "facil": "«Li explicaré… era un amic meu…»",
+    "normal": "«Li diré… era un amic meu…»",
+    "ric": "«Li ho diré… era un amic meu…»"
    }
   },
   {
@@ -186,9 +186,9 @@
    "to": "tens",
    "en": "— Un mio compagno di scuola!...",
    "ca": {
-    "facil": "«Un company meu d'escola!...»",
-    "normal": "«Un company meu d'escola!...»",
-    "ric": "«Un company d'escola!...»"
+    "facil": "«Un company meu d'escola!…»",
+    "normal": "«Un company meu d'escola!…»",
+    "ric": "«Un company d'escola!…»"
    }
   },
   {
@@ -197,9 +197,9 @@
    "to": "tens",
    "en": "— Come?! — urlò Giangio dando in una gran risata. — Come?! avevi dei somari per compagni di scuola?... Figuriamoci i begli studi che devi aver fatto!... —",
    "ca": {
-    "facil": "«Com?!», va cridar en Giangio, i va esclafir a riure. «Com?! Tenies rucs per companys d'escola?... Quins bons estudis que deus haver fet!...»",
-    "normal": "«Com?!», va cridar en Giangio, {esclafint a riure|esclafir}. «Com?! Tenies rucs per companys d'escola?... Imaginem-nos els {bons estudis|bons_estudis} que deus haver fet!...»",
-    "ric": "«Com?!», va bramar en Giangio, {esclafint a riure|esclafir}. «Com?! Tenies rucs per companys d'escola?... Imaginem-nos els {bons estudis|bons_estudis} que deus haver fet!...»"
+    "facil": "«Com?!», va cridar en Giangio, i va esclafir a riure. «Com?! Tenies rucs per companys d'escola?… Quins bons estudis que deus haver fet!…»",
+    "normal": "«Com?!», va cridar en Giangio, {esclafint a riure|esclafir}. «Com?! Tenies rucs per companys d'escola?… Imaginem-nos els {bons estudis|bons_estudis} que deus haver fet!…»",
+    "ric": "«Com?!», va bramar en Giangio, {esclafint a riure|esclafir}. «Com?! Tenies rucs per companys d'escola?… Imaginem-nos els {bons estudis|bons_estudis} que deus haver fet!…»"
    }
   },
   {
@@ -296,9 +296,9 @@
    "to": "alegre",
    "en": "— Mi pare e non mi pare....",
    "ca": {
-    "facil": "«Em sembla que sí i que no....»",
-    "normal": "«Em sembla que sí i em sembla que no....»",
-    "ric": "«Em sembla que sí i em sembla que no....»"
+    "facil": "«Em sembla que sí i que no…»",
+    "normal": "«Em sembla que sí i em sembla que no…»",
+    "ric": "«Em sembla que sí i em sembla que no…»"
    }
   },
   {
@@ -340,9 +340,9 @@
    "to": "trist",
    "en": "— Pinocchio mio! La povera Fata giace in un fondo di letto allo spedale!....",
    "ca": {
-    "facil": "«Pinotxo meu! La pobra Fada és al llit d'un hospital!....»",
-    "normal": "«Pinotxo meu! La pobra Fada jeu en un llit d'hospital!....»",
-    "ric": "«Pinotxo meu! La pobra Fada jeu en un llit d'hospital!....»"
+    "facil": "«Pinotxo meu! La pobra Fada és al llit d'un hospital!…»",
+    "normal": "«Pinotxo meu! La pobra Fada jeu en un llit d'hospital!…»",
+    "ric": "«Pinotxo meu! La pobra Fada jeu en un llit d'hospital!…»"
    }
   },
   {
@@ -351,9 +351,9 @@
    "to": "trist",
    "en": "— Allo spedale?...",
    "ca": {
-    "facil": "«A l'hospital?...»",
-    "normal": "«A l'hospital?...»",
-    "ric": "«A l'hospital?...»"
+    "facil": "«A l'hospital?…»",
+    "normal": "«A l'hospital?…»",
+    "ric": "«A l'hospital?…»"
    }
   },
   {
@@ -373,9 +373,9 @@
    "to": "trist",
    "en": "— Davvero?... Oh! che gran dolore che mi hai dato! Oh! povera Fatina! povera Fatina! povera Fatina! Se avessi un milione, correrei a portarglielo.... Ma io non ho che quaranta soldi.... eccoli qui! andavo giusto a comprarmi un vestito nuovo. Prendili, Lumaca, e va' a portarli subito alla mia buona Fata.",
    "ca": {
-    "facil": "«De debò?... Oh! Quin gran dolor que m'has donat! Oh! Pobra Fadeta! Pobra Fadeta! Pobra Fadeta! Si tingués un milió, correria a portar-li'l.... Però només tinc quaranta sous.... Aquí els tens! Anava justament a comprar-me un vestit nou. Pren-los, Cargola, i ves a portar-los de seguida a la meva bona Fada.»",
-    "normal": "«De debò?... Oh! Quin gran dolor que m'has donat! Oh! Pobra Fadeta! Pobra Fadeta! Pobra Fadeta! Si tingués un milió, correria a portar-li'l.... Però jo només tinc quaranta sous.... Aquí els tens! Anava justament a comprar-me un vestit nou. Pren-los, Cargola, i ves a portar-los de seguida a la meva bona Fada.»",
-    "ric": "«De debò?... Oh! Quin gran dolor que m'has donat! Oh! Pobra Fadeta! Pobra Fadeta! Pobra Fadeta! Si tingués un milió, correria a portar-li'l.... Però jo només tinc quaranta sous.... Aquí els tens! Anava justament a comprar-me un vestit nou. Pren-los, Cargola, i ves a portar-los de seguida a la meva bona Fada.»"
+    "facil": "«De debò?… Oh! Quin gran dolor que m'has donat! Oh! Pobra Fadeta! Pobra Fadeta! Pobra Fadeta! Si tingués un milió, correria a portar-li'l… Però només tinc quaranta sous… Aquí els tens! Anava justament a comprar-me un vestit nou. Pren-los, Cargola, i ves a portar-los de seguida a la meva bona Fada.»",
+    "normal": "«De debò?… Oh! Quin gran dolor que m'has donat! Oh! Pobra Fadeta! Pobra Fadeta! Pobra Fadeta! Si tingués un milió, correria a portar-li'l… Però jo només tinc quaranta sous… Aquí els tens! Anava justament a comprar-me un vestit nou. Pren-los, Cargola, i ves a portar-los de seguida a la meva bona Fada.»",
+    "ric": "«De debò?… Oh! Quin gran dolor que m'has donat! Oh! Pobra Fadeta! Pobra Fadeta! Pobra Fadeta! Si tingués un milió, correria a portar-li'l… Però jo només tinc quaranta sous… Aquí els tens! Anava justament a comprar-me un vestit nou. Pren-los, Cargola, i ves a portar-los de seguida a la meva bona Fada.»"
    }
   },
   {
@@ -439,9 +439,9 @@
    "to": "calm",
    "en": "— Non mi è stato possibile di trovarne uno che mi tornasse bene. Pazienza!... Lo comprerò un'altra volta. —",
    "ca": {
-    "facil": "«No he trobat res que em vingués bé. Paciència!... El compraré un altre dia.»",
-    "normal": "«No m'ha estat possible de trobar-ne cap que em vingués bé. Paciència!... El compraré un altre cop.»",
-    "ric": "«No m'ha estat possible de trobar-ne cap que em vingués bé. Paciència!... El compraré una altra vegada.»"
+    "facil": "«No he trobat res que em vingués bé. Paciència!… El compraré un altre dia.»",
+    "normal": "«No m'ha estat possible de trobar-ne cap que em vingués bé. Paciència!… El compraré un altre cop.»",
+    "ric": "«No m'ha estat possible de trobar-ne cap que em vingués bé. Paciència!… El compraré una altra vegada.»"
    }
   },
   {
@@ -626,9 +626,9 @@
    "to": "alegre",
    "en": "— Com'ero buffo, quand'ero un burattino! e come ora son contento di esser diventato un ragazzino perbene!... —",
    "ca": {
-    "facil": "«Que ridícul que era, quan era un titella! I que content que estic ara d'haver-me fet un nen de bé!...»",
-    "normal": "«Que ridícul que era, quan era un titella! I que content que estic ara d'haver-me fet un nen de bé!...»",
-    "ric": "«Que ridícul que era, quan era un titella! I que content que estic ara d'haver-me fet un nen de bé!...»"
+    "facil": "«Que ridícul que era, quan era un titella! I que content que estic ara d'haver-me fet un nen de bé!…»",
+    "normal": "«Que ridícul que era, quan era un titella! I que content que estic ara d'haver-me fet un nen de bé!…»",
+    "ric": "«Que ridícul que era, quan era un titella! I que content que estic ara d'haver-me fet un nen de bé!…»"
    }
   }
  ],

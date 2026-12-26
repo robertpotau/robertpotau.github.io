@@ -1449,7 +1449,7 @@
  "glossari": {
   "segueix_el_guia": {
    "tipus": "paraula_autor",
-   "categoria": "joc",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "segueix el guia",
    "en": "Follow my Leader",
@@ -1462,7 +1462,7 @@
   },
   "quina_passada": {
    "tipus": "paraula_autor",
-   "categoria": "expressio",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "quina passada",
    "en": "How ripping",
@@ -1475,7 +1475,7 @@
   },
   "si_senyor": {
    "tipus": "paraula_autor",
-   "categoria": "expressio",
+   "categoria": "paraula_autor",
    "dificultat": 3,
    "lema": "sí, sí, senyor",
    "en": "Ay, ay, sir",

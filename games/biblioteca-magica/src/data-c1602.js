@@ -209,8 +209,8 @@
    "en": "— Pinocchio!... rendimi subito la mia parrucca! —",
    "ca": {
     "facil": "«Pinotxo! Torna'm ara mateix la perruca!»",
-    "normal": "«Pinotxo!... Torna'm ara mateix la meva perruca!»",
-    "ric": "«Pinotxo!... Retorna'm de seguida la meva perruca!»"
+    "normal": "«Pinotxo!… Torna'm ara mateix la meva perruca!»",
+    "ric": "«Pinotxo!… Retorna'm de seguida la meva perruca!»"
    }
   },
   {
@@ -429,8 +429,8 @@
    "en": "— Povero burattino! — dicevano alcuni — ha ragione a non voler tornare a casa! Chi lo sa come lo picchierebbe quell'omaccio di Geppetto!... —",
    "ca": {
     "facil": "«Pobre titella!», deien alguns. «Fa bé de no voler tornar a casa! Qui sap com el picaria aquell home tan gros d'en Geppetto!»",
-    "normal": "«Pobre titella!», deien alguns. «Té raó de no voler tornar a casa! Qui sap com el pegaria aquell homenàs d'en Geppetto!...»",
-    "ric": "«Pobre titella!», deien uns quants. «Fa bé de no voler tornar a casa! Qui sap com el moldria a cops aquell homenàs d'en Geppetto!...»"
+    "normal": "«Pobre titella!», deien alguns. «Té raó de no voler tornar a casa! Qui sap com el pegaria aquell homenàs d'en Geppetto!…»",
+    "ric": "«Pobre titella!», deien uns quants. «Fa bé de no voler tornar a casa! Qui sap com el moldria a cops aquell homenàs d'en Geppetto!…»"
    }
   },
   {
@@ -473,8 +473,8 @@
    "en": "— Sciagurato figliuolo! E pensare che ho penato tanto a farlo un burattino per bene! Ma mi sta il dovere! Dovevo pensarci prima!... —",
    "ca": {
     "facil": "«Quin fill més desgraciat! I pensar que m'he esforçat tant per fer un titella com cal! Però m'ho tinc ben merescut! Ho hauria d'haver pensat abans!»",
-    "normal": "«Fill desgraciat! I pensar que he patit tant per fer-ne un titella de profit! Però m'ho tinc ben merescut! Ho hauria d'haver pensat abans!...»",
-    "ric": "«Fill malaurat! I pensar que he suat tant per fer-ne un titella de profit! Però m'ho tinc ben merescut! Ho hauria d'haver pensat abans!...»"
+    "normal": "«Fill desgraciat! I pensar que he patit tant per fer-ne un titella de profit! Però m'ho tinc ben merescut! Ho hauria d'haver pensat abans!…»",
+    "ric": "«Fill malaurat! I pensar que he suat tant per fer-ne un titella de profit! Però m'ho tinc ben merescut! Ho hauria d'haver pensat abans!…»"
    }
   },
   {
@@ -648,9 +648,9 @@
    "to": "pensatiu",
    "en": "— Povero grullerello!... Ma non sai che, facendo così, diventerai da grande un bellissimo somaro, e che tutti si piglieranno gioco di te?",
    "ca": {
-    "facil": "«Pobre {ximplet|ximplet}!... Però no saps que, fent això, de gran seràs un ruc de primera i tothom es burlarà de tu?»",
-    "normal": "«Pobre {ximplet|ximplet}!... Però no saps que, fent així, de gran et faràs un ruc de primera, i que tothom es burlarà de tu?»",
-    "ric": "«Pobre {ximplet|ximplet}!... Però no saps que, fent així, de gran et faràs un ruc de primera, i que tothom farà burla de tu?»"
+    "facil": "«Pobre {ximplet|ximplet}!… Però no saps que, fent això, de gran seràs un ruc de primera i tothom es burlarà de tu?»",
+    "normal": "«Pobre {ximplet|ximplet}!… Però no saps que, fent així, de gran et faràs un ruc de primera, i que tothom es burlarà de tu?»",
+    "ric": "«Pobre {ximplet|ximplet}!… Però no saps que, fent així, de gran et faràs un ruc de primera, i que tothom farà burla de tu?»"
    }
   },
   {
@@ -736,9 +736,9 @@
    "to": "tensio",
    "en": "— Bada, grillaccio del mal'augurio!... se mi monta la bizza, guai a te! —",
    "ca": {
-    "facil": "«Compte, grill de mal averany!... Si m'enfado, ai de tu!»",
-    "normal": "«Compte, grill de mal averany!... Si m'agafa la rebequeria, ai de tu!»",
-    "ric": "«Vigila, grill de mal averany!... Si em ve la rebequeria, ai de tu!»"
+    "facil": "«Compte, grill de mal averany!… Si m'enfado, ai de tu!»",
+    "normal": "«Compte, grill de mal averany!… Si m'agafa la rebequeria, ai de tu!»",
+    "ric": "«Vigila, grill de mal averany!… Si em ve la rebequeria, ai de tu!»"
    }
   },
   {
@@ -747,9 +747,9 @@
    "to": "trist",
    "en": "— Povero Pinocchio: mi fai proprio compassione!...",
    "ca": {
-    "facil": "«Pobre Pinotxo, em fas llàstima de debò!...»",
-    "normal": "«Pobre Pinotxo, em fas llàstima de veritat!...»",
-    "ric": "«Pobre Pinotxo, em fas llàstima de debò!...»"
+    "facil": "«Pobre Pinotxo, em fas llàstima de debò!…»",
+    "normal": "«Pobre Pinotxo, em fas llàstima de veritat!…»",
+    "ric": "«Pobre Pinotxo, em fas llàstima de debò!…»"
    }
   },
   {

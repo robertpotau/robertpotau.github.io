@@ -65,9 +65,9 @@
    "to": "alegre",
    "en": "— E io l'ho caro dimolto, perchè così, invece di sorellina, vi chiamerò la mia mamma. Gli è tanto tempo che mi struggo di avere una mamma come tutti gli altri ragazzi!... Ma come avete fatto a crescere così presto?",
    "ca": {
-    "facil": "«Em fa molta il·lusió, perquè així, en comptes de germaneta, et diré mare. Feia tant de temps que {em moria de ganes|morir_se_de_ganes} de tenir una mare, com tots els altres nois!... Però com has crescut tan de pressa?»",
-    "normal": "«M'agrada molt, perquè així, en lloc de germaneta, et diré la meva mare. Feia tant de temps que {em moria de ganes|morir_se_de_ganes} de tenir una mare, com tots els altres nois!... Però com has fet per créixer tan de pressa?»",
-    "ric": "«Me n'alegro de debò, perquè així, en lloc de germaneta, et diré la meva mare. Feia tant de temps que {em moria de ganes|morir_se_de_ganes} de tenir una mare com tots els altres nois!... Però com t'ho has fet per créixer tan de pressa?»"
+    "facil": "«Em fa molta il·lusió, perquè així, en comptes de germaneta, et diré mare. Feia tant de temps que {em moria de ganes|morir_se_de_ganes} de tenir una mare, com tots els altres nois!… Però com has crescut tan de pressa?»",
+    "normal": "«M'agrada molt, perquè així, en lloc de germaneta, et diré la meva mare. Feia tant de temps que {em moria de ganes|morir_se_de_ganes} de tenir una mare, com tots els altres nois!… Però com has fet per créixer tan de pressa?»",
+    "ric": "«Me n'alegro de debò, perquè així, en lloc de germaneta, et diré la meva mare. Feia tant de temps que {em moria de ganes|morir_se_de_ganes} de tenir una mare com tots els altres nois!… Però com t'ho has fet per créixer tan de pressa?»"
    }
   },
   {
@@ -131,9 +131,9 @@
    "to": "tensio",
    "en": "— Oh! sono stufo di far sempre il burattino! — gridò Pinocchio, dandosi uno scappellotto. — Sarebbe ora che diventassi anch'io un uomo....",
    "ca": {
-    "facil": "«Oh! Estic cansat de ser sempre un titella!», va cridar en Pinotxo, donant-se un cop al cap. «Ja seria hora que jo també fos un home...»",
-    "normal": "«Oh! Estic fart de fer sempre el titella!», va cridar en Pinotxo, donant-se una palmada al cap. «Ja seria hora que jo també em convertís en un home...»",
-    "ric": "«Ai! Estic ben fart de ser sempre el titella!», va exclamar en Pinotxo, i es va clavar una clatellada. «Ja seria hora que jo també esdevingués un home...»"
+    "facil": "«Oh! Estic cansat de ser sempre un titella!», va cridar en Pinotxo, donant-se un cop al cap. «Ja seria hora que jo també fos un home…»",
+    "normal": "«Oh! Estic fart de fer sempre el titella!», va cridar en Pinotxo, donant-se una palmada al cap. «Ja seria hora que jo també em convertís en un home…»",
+    "ric": "«Ai! Estic ben fart de ser sempre el titella!», va exclamar en Pinotxo, i es va clavar una clatellada. «Ja seria hora que jo també esdevingués un home…»"
    }
   },
   {
@@ -142,9 +142,9 @@
    "to": "calm",
    "en": "— E lo diventerai, se saprai meritarlo....",
    "ca": {
-    "facil": "«I ho seràs, si ho saps merèixer...»",
-    "normal": "«I ho seràs, si ho saps merèixer...»",
-    "ric": "«I ho seràs, si ho saps merèixer...»"
+    "facil": "«I ho seràs, si ho saps merèixer…»",
+    "normal": "«I ho seràs, si ho saps merèixer…»",
+    "ric": "«I ho seràs, si ho saps merèixer…»"
    }
   },
   {
@@ -186,9 +186,9 @@
    "to": "calm",
    "en": "— Tutt'altro! i ragazzi perbene sono ubbidienti, e tu invece....",
    "ca": {
-    "facil": "«Ben al contrari! Els nens de bé són obedients, i tu, en canvi...»",
-    "normal": "«Ben al contrari! Els nens de bé són obedients, i tu, en canvi...»",
-    "ric": "«Ben al contrari! Els nens de bé són obedients, i tu, en canvi...»"
+    "facil": "«Ben al contrari! Els nens de bé són obedients, i tu, en canvi…»",
+    "normal": "«Ben al contrari! Els nens de bé són obedients, i tu, en canvi…»",
+    "ric": "«Ben al contrari! Els nens de bé són obedients, i tu, en canvi…»"
    }
   },
   {
@@ -208,9 +208,9 @@
    "to": "calm",
    "en": "— I ragazzi perbene prendono amore allo studio e al lavoro, e tu....",
    "ca": {
-    "facil": "«Els nens de bé estimen l'estudi i la feina, i tu...»",
-    "normal": "«Els nens de bé s'afeccionen a l'estudi i a la feina, i tu...»",
-    "ric": "«Els nens de bé s'afeccionen a l'estudi i a la feina, i tu...»"
+    "facil": "«Els nens de bé estimen l'estudi i la feina, i tu…»",
+    "normal": "«Els nens de bé s'afeccionen a l'estudi i a la feina, i tu…»",
+    "ric": "«Els nens de bé s'afeccionen a l'estudi i a la feina, i tu…»"
    }
   },
   {
@@ -230,9 +230,9 @@
    "to": "calm",
    "en": "— I ragazzi perbene dicono sempre la verità...",
    "ca": {
-    "facil": "«Els nens de bé diuen sempre la veritat...»",
-    "normal": "«Els nens de bé diuen sempre la veritat...»",
-    "ric": "«Els nens de bé diuen sempre la veritat...»"
+    "facil": "«Els nens de bé diuen sempre la veritat…»",
+    "normal": "«Els nens de bé diuen sempre la veritat…»",
+    "ric": "«Els nens de bé diuen sempre la veritat…»"
    }
   },
   {
@@ -252,9 +252,9 @@
    "to": "calm",
    "en": "— I ragazzi perbene vanno volentieri alla scuola...",
    "ca": {
-    "facil": "«Els nens de bé van a l'escola de bon grat...»",
-    "normal": "«Els nens de bé van a l'escola de bon grat...»",
-    "ric": "«Els nens de bé van a l'escola de bon grat...»"
+    "facil": "«Els nens de bé van a l'escola de bon grat…»",
+    "normal": "«Els nens de bé van a l'escola de bon grat…»",
+    "ric": "«Els nens de bé van a l'escola de bon grat…»"
    }
   },
   {
@@ -285,9 +285,9 @@
    "to": "pensatiu",
    "en": "— Lo prometto. Voglio diventare un ragazzino perbene, e voglio essere la consolazione del mio babbo... Dove sarà, il mio povero babbo, a quest'ora?",
    "ca": {
-    "facil": "«Ho prometo. Vull ser un nen de bé i vull fer feliç el meu pare... On deu ser, el meu pobre pare, a aquesta hora?»",
-    "normal": "«Ho prometo. Vull ser un nen de bé, i vull ser el {consol|consol} del meu pare... On deu ser, el meu pobre pare, a aquesta hora?»",
-    "ric": "«Ho prometo. Vull ser un nen de bé, i vull ser el {consol|consol} del meu pare... On deu ser, el meu pobre pare, a aquesta hora?»"
+    "facil": "«Ho prometo. Vull ser un nen de bé i vull fer feliç el meu pare… On deu ser, el meu pobre pare, a aquesta hora?»",
+    "normal": "«Ho prometo. Vull ser un nen de bé, i vull ser el {consol|consol} del meu pare… On deu ser, el meu pobre pare, a aquesta hora?»",
+    "ric": "«Ho prometo. Vull ser un nen de bé, i vull ser el {consol|consol} del meu pare… On deu ser, el meu pobre pare, a aquesta hora?»"
    }
   },
   {
@@ -362,9 +362,9 @@
    "to": "trist",
    "en": "— Se tu sapessi che dolore e che serratura alla gola che provai, quando lessi qui giace...",
    "ca": {
-    "facil": "«Si sabessis quin dolor tan gran vaig sentir, i com se'm va fer un {nus a la gola|nus_a_la_gola}, quan vaig llegir aquí jau...»",
-    "normal": "«Si sabessis quin dolor i quin {nus a la gola|nus_a_la_gola} vaig sentir, quan vaig llegir aquí jau...»",
-    "ric": "«Si sabessis quin dolor i quin {nus a la gola|nus_a_la_gola} vaig sentir quan vaig llegir aquí jau...»"
+    "facil": "«Si sabessis quin dolor tan gran vaig sentir, i com se'm va fer un {nus a la gola|nus_a_la_gola}, quan vaig llegir aquí jau…»",
+    "normal": "«Si sabessis quin dolor i quin {nus a la gola|nus_a_la_gola} vaig sentir, quan vaig llegir aquí jau…»",
+    "ric": "«Si sabessis quin dolor i quin {nus a la gola|nus_a_la_gola} vaig sentir quan vaig llegir aquí jau…»"
    }
   },
   {
@@ -373,9 +373,9 @@
    "to": "tendresa",
    "en": "— Lo so: ed è per questo che ti ho perdonato. La sincerità del tuo dolore mi fece conoscere che tu avevi il cuore buono: e dai ragazzi buoni di cuore, anche se sono un po' monelli e avvezzati male, c'è sempre da sperar qualcosa: ossia, c'è sempre da sperare che rientrino sulla vera strada. Ecco perchè son venuta a cercarti fin qui. Io sarò la tua mamma....",
    "ca": {
-    "facil": "«Ho sé, i per això t'he perdonat. Quan vas plorar, vaig veure que tenies bon cor. Dels nois de bon cor, encara que siguin una mica entremaliats i mal acostumats, sempre es pot esperar que {tornin al bon camí|tornar_al_bon_cami}. Per això he vingut a buscar-te fins aquí. Jo seré la teva mare...»",
-    "normal": "«Ho sé, i és per això que t'he perdonat. La sinceritat del teu dolor em va fer veure que tenies bon cor; i dels nois de bon cor, encara que siguin una mica trapelles i mal acostumats, sempre es pot esperar alguna cosa: vull dir, sempre es pot esperar que {tornin al bon camí|tornar_al_bon_cami}. Per això he vingut a buscar-te fins aquí. Jo seré la teva mare...»",
-    "ric": "«Ho sé, i és per això que t'he perdonat. La sinceritat del teu dolor em va fer veure que tenies bon cor; i dels nois de bon cor, encara que siguin una mica trapelles i mal avesats, sempre es pot esperar alguna cosa: sempre es pot esperar que {tornin al bon camí|tornar_al_bon_cami}. Per això he vingut a cercar-te fins aquí. Jo seré la teva mare...»"
+    "facil": "«Ho sé, i per això t'he perdonat. Quan vas plorar, vaig veure que tenies bon cor. Dels nois de bon cor, encara que siguin una mica entremaliats i mal acostumats, sempre es pot esperar que {tornin al bon camí|tornar_al_bon_cami}. Per això he vingut a buscar-te fins aquí. Jo seré la teva mare…»",
+    "normal": "«Ho sé, i és per això que t'he perdonat. La sinceritat del teu dolor em va fer veure que tenies bon cor; i dels nois de bon cor, encara que siguin una mica trapelles i mal acostumats, sempre es pot esperar alguna cosa: vull dir, sempre es pot esperar que {tornin al bon camí|tornar_al_bon_cami}. Per això he vingut a buscar-te fins aquí. Jo seré la teva mare…»",
+    "ric": "«Ho sé, i és per això que t'he perdonat. La sinceritat del teu dolor em va fer veure que tenies bon cor; i dels nois de bon cor, encara que siguin una mica trapelles i mal avesats, sempre es pot esperar alguna cosa: sempre es pot esperar que {tornin al bon camí|tornar_al_bon_cami}. Per això he vingut a cercar-te fins aquí. Jo seré la teva mare…»"
    }
   },
   {
@@ -439,9 +439,9 @@
    "to": "calm",
    "en": "— Poi sceglierai a tuo piacere un'arte o un mestiere.... —",
    "ca": {
-    "facil": "«Després triaràs el que més t'agradi: un art o un ofici...»",
-    "normal": "«Després triaràs a gust teu un art o un {ofici|ofici}...»",
-    "ric": "«Després triaràs al teu gust un art o un {ofici|ofici}...»"
+    "facil": "«Després triaràs el que més t'agradi: un art o un ofici…»",
+    "normal": "«Després triaràs a gust teu un art o un {ofici|ofici}…»",
+    "ric": "«Després triaràs al teu gust un art o un {ofici|ofici}…»"
    }
   },
   {
@@ -472,9 +472,9 @@
    "to": "humor",
    "en": "— Dicevo.... — mugolò il burattino a mezza voce — che oramai per andare a scuola mi pare un po' tardi....",
    "ca": {
-    "facil": "«Deia...», va grunyir el titella en veu baixa, «que ara per anar a escola ja és una mica tard...»",
-    "normal": "«Deia...», va grunyir el titella en veu baixa, «que ara per anar a escola ja és una mica tard...»",
-    "ric": "«Deia...», va mussitar el titella en veu baixa, «que ara per anar a escola ja és una mica tard...»"
+    "facil": "«Deia…», va grunyir el titella en veu baixa, «que ara per anar a escola ja és una mica tard…»",
+    "normal": "«Deia…», va grunyir el titella en veu baixa, «que ara per anar a escola ja és una mica tard…»",
+    "ric": "«Deia…», va mussitar el titella en veu baixa, «que ara per anar a escola ja és una mica tard…»"
    }
   },
   {
@@ -494,9 +494,9 @@
    "to": "tensio",
    "en": "— Ma io non voglio fare nè arti nè mestieri....",
    "ca": {
-    "facil": "«Però jo no vull fer cap ofici ni cap art...»",
-    "normal": "«Però jo no vull fer ni arts ni oficis...»",
-    "ric": "«Però jo no vull fer ni arts ni oficis...»"
+    "facil": "«Però jo no vull fer cap ofici ni cap art…»",
+    "normal": "«Però jo no vull fer ni arts ni oficis…»",
+    "ric": "«Però jo no vull fer ni arts ni oficis…»"
    }
   },
   {
@@ -648,9 +648,9 @@
    "to": "humor",
    "en": "— E che gomiti!... anche più duri dei piedi! — disse un altro che, per i suoi scherzi sguaiati, s'era beccata una gomitata nello stomaco.",
    "ca": {
-    "facil": "«I quins colzes!... Encara més durs que els peus!», va dir un altre que, per les seves bromes, s'havia endut una {colzada|colzada} a l'estómac.",
-    "normal": "«I quins colzes!... Encara més durs que els peus!», va dir un altre que, per les seves bromes de mal gust, s'havia endut una {colzada|colzada} a l'estómac.",
-    "ric": "«I quins colzes!... Encara més durs que els peus!», va dir un altre que, per les seves bromes grolleres, s'havia endut una {colzada|colzada} a l'estómac."
+    "facil": "«I quins colzes!… Encara més durs que els peus!», va dir un altre que, per les seves bromes, s'havia endut una {colzada|colzada} a l'estómac.",
+    "normal": "«I quins colzes!… Encara més durs que els peus!», va dir un altre que, per les seves bromes de mal gust, s'havia endut una {colzada|colzada} a l'estómac.",
+    "ric": "«I quins colzes!… Encara més durs que els peus!», va dir un altre que, per les seves bromes grolleres, s'havia endut una {colzada|colzada} a l'estómac."
    }
   },
   {
@@ -769,9 +769,9 @@
    "to": "sorpresa",
    "en": "— Davvero?... Che sia quel medesimo Pesce-cane di quando affogò il mio povero babbo?",
    "ca": {
-    "facil": "«De debò?... Serà aquell mateix Tauró de quan es va ofegar el meu pobre pare?»",
-    "normal": "«De debò?... Serà aquell mateix Tauró de quan es va ofegar el meu pobre pare?»",
-    "ric": "«De debò?... Serà aquell mateix Tauró de quan es va ofegar el meu pobre pare?»"
+    "facil": "«De debò?… Serà aquell mateix Tauró de quan es va ofegar el meu pobre pare?»",
+    "normal": "«De debò?… Serà aquell mateix Tauró de quan es va ofegar el meu pobre pare?»",
+    "ric": "«De debò?… Serà aquell mateix Tauró de quan es va ofegar el meu pobre pare?»"
    }
   },
   {
@@ -857,9 +857,9 @@
    "to": "tensio",
    "en": "— Sapete che cosa farò? — disse Pinocchio. — Il Pesce-cane voglio vederlo per certe mie ragioni.... ma anderò a vederlo dopo la scuola.",
    "ca": {
-    "facil": "«Sabeu què faré?», va dir en Pinotxo. «El Tauró el vull veure per unes raons meves... però hi aniré després de l'escola.»",
-    "normal": "«Sabeu què faré?», va dir en Pinotxo. «El Tauró el vull veure per unes raons meves... però hi aniré després de l'escola.»",
-    "ric": "«Sabeu què faré?», va dir en Pinotxo. «El Tauró el vull veure per unes raons meves... però hi aniré després de l'escola.»"
+    "facil": "«Sabeu què faré?», va dir en Pinotxo. «El Tauró el vull veure per unes raons meves… però hi aniré després de l'escola.»",
+    "normal": "«Sabeu què faré?», va dir en Pinotxo. «El Tauró el vull veure per unes raons meves… però hi aniré després de l'escola.»",
+    "ric": "«Sabeu què faré?», va dir en Pinotxo. «El Tauró el vull veure per unes raons meves… però hi aniré després de l'escola.»"
    }
   },
   {

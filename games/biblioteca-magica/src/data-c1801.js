@@ -523,7 +523,7 @@
   },
   "galifardeu": {
    "tipus": "vocabulari",
-   "categoria": "persona",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "galifardeu",
    "en": "loose-jointed boy",
@@ -536,7 +536,7 @@
   },
   "desmanegat": {
    "tipus": "vocabulari",
-   "categoria": "qualitat",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "desmanegat",
    "en": "loose-jointed",
@@ -549,7 +549,7 @@
   },
   "malifeta": {
    "tipus": "vocabulari",
-   "categoria": "acció",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "malifeta",
    "en": "mischief",
@@ -562,7 +562,7 @@
   },
   "sermo": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "llibre de sermons",
    "en": "Luther's Commentary",
@@ -575,7 +575,7 @@
   },
   "sever": {
    "tipus": "vocabulari",
-   "categoria": "qualitat",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "sever",
    "en": "severe",
@@ -588,7 +588,7 @@
   },
   "insistent": {
    "tipus": "vocabulari",
-   "categoria": "qualitat",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "tossut",
    "en": "persistent",
@@ -601,7 +601,7 @@
   },
   "nils_butaca": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "butaca",
    "en": "arm-chair",
@@ -614,7 +614,7 @@
   },
   "llindar": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "llindar",
    "en": "threshold",
@@ -627,7 +627,7 @@
   },
   "ratera": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "ratera",
    "en": "trap",
@@ -640,7 +640,7 @@
   },
   "inutil": {
    "tipus": "vocabulari",
-   "categoria": "qualitat",
+   "categoria": "adjectiu",
    "dificultat": 1,
    "lema": "inútil",
    "en": "good-for-nothing",
@@ -653,7 +653,7 @@
   },
   "afligit": {
    "tipus": "vocabulari",
-   "categoria": "emoció",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "afligit",
    "en": "distressed",
@@ -666,7 +666,7 @@
   },
   "feiner": {
    "tipus": "vocabulari",
-   "categoria": "qualitat",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "feiner",
    "en": "industrious",
@@ -705,7 +705,7 @@
   },
   "pota_cavall": {
    "tipus": "vocabulari",
-   "categoria": "natura",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "pota de cavall",
    "en": "colt's-foot",
@@ -718,7 +718,7 @@
   },
   "ajustada": {
    "tipus": "vocabulari",
-   "categoria": "estat",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "ajustada (porta)",
    "en": "ajar",
@@ -731,7 +731,7 @@
   },
   "refilet": {
    "tipus": "vocabulari",
-   "categoria": "so",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "refilet",
    "en": "trill",
@@ -757,7 +757,7 @@
   },
   "rec": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "rec",
    "en": "ditch",
@@ -770,7 +770,7 @@
   },
   "arca": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "arca",
    "en": "chest",
@@ -783,7 +783,7 @@
   },
   "gipo": {
    "tipus": "vocabulari",
-   "categoria": "roba",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "gipó",
    "en": "bodice",
@@ -796,7 +796,7 @@
   },
   "fermall": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "fermall",
    "en": "breast pin",
@@ -809,7 +809,7 @@
   },
   "cofia": {
    "tipus": "vocabulari",
-   "categoria": "roba",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "còfia",
    "en": "head-dress",
@@ -822,7 +822,7 @@
   },
   "andromina": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "andròmina",
    "en": "old things",
@@ -848,7 +848,7 @@
   },
   "pam": {
    "tipus": "vocabulari",
-   "categoria": "mesura",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "pam",
    "en": "a hand's breadth",
@@ -861,7 +861,7 @@
   },
   "levita": {
    "tipus": "vocabulari",
-   "categoria": "roba",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "levita",
    "en": "black frock coat",
@@ -874,7 +874,7 @@
   },
   "sivella": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "sivella",
    "en": "buckle",
@@ -887,7 +887,7 @@
   },
   "lligacama": {
    "tipus": "vocabulari",
-   "categoria": "roba",
+   "categoria": "nom",
    "dificultat": 4,
    "lema": "lligacama",
    "en": "garter",
@@ -900,7 +900,7 @@
   },
   "absort": {
    "tipus": "vocabulari",
-   "categoria": "estat",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "absort",
    "en": "absorbed",
@@ -913,7 +913,7 @@
   },
   "salabret": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "salabret",
    "en": "butterfly-snare",
@@ -926,7 +926,7 @@
   },
   "inquietant": {
    "tipus": "vocabulari",
-   "categoria": "qualitat",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "inquietant",
    "en": "weird and uncanny",
@@ -952,7 +952,7 @@
   },
   "bufetada": {
    "tipus": "vocabulari",
-   "categoria": "acció",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "bufetada",
    "en": "box on the ear",
@@ -965,7 +965,7 @@
   },
   "travesser": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "travesser",
    "en": "rung",

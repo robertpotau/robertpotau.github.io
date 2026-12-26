@@ -131,9 +131,9 @@
    "to": "tensio",
    "en": "— Ah! non ti piace neppure il fieno? — gridò il padrone imbizzito. — Lascia fare, ciuchino bello, che se hai dei capricci per il capo, penserò io a levarteli!... —",
    "ca": {
-    "facil": "«Ah! Que no t'agrada ni el fenc?», va cridar l'amo, enrabiat. «Deixa fer, ruc bonic! Si tens {capricis|capritx} al cap, ja te'ls trauré jo!...»",
-    "normal": "«Ah! Que no t'agrada ni el fenc?», va cridar l'amo, enrabiat. «Deixa fer, ruc bonic, que si tens {capritxos|capritx} al cap, ja me n'ocuparé jo, de treure-te'ls!...»",
-    "ric": "«Ah! Que no t'agrada ni el fenc?», va cridar l'amo, enrabiat. «Deixa fer, ruc bonic, que si tens {capritxos|capritx} al cap, ja me n'ocuparé jo, de treure-te'ls!...»"
+    "facil": "«Ah! Que no t'agrada ni el fenc?», va cridar l'amo, enrabiat. «Deixa fer, ruc bonic! Si tens {capricis|capritx} al cap, ja te'ls trauré jo!…»",
+    "normal": "«Ah! Que no t'agrada ni el fenc?», va cridar l'amo, enrabiat. «Deixa fer, ruc bonic, que si tens {capritxos|capritx} al cap, ja me n'ocuparé jo, de treure-te'ls!…»",
+    "ric": "«Ah! Que no t'agrada ni el fenc?», va cridar l'amo, enrabiat. «Deixa fer, ruc bonic, que si tens {capritxos|capritx} al cap, ja me n'ocuparé jo, de treure-te'ls!…»"
    }
   },
   {
@@ -164,9 +164,9 @@
    "to": "trist",
    "en": "— J-a, j-a, la paglia non la posso digerire!...",
    "ca": {
-    "facil": "«Ii-aa, ii-aa, la palla no la puc digerir!...»",
-    "normal": "«Ii-aa, ii-aa, la palla no la puc digerir!...»",
-    "ric": "«Ii-aa, ii-aa, la palla no la puc digerir!...»"
+    "facil": "«Ii-aa, ii-aa, la palla no la puc digerir!…»",
+    "normal": "«Ii-aa, ii-aa, la palla no la puc digerir!…»",
+    "ric": "«Ii-aa, ii-aa, la palla no la puc digerir!…»"
    }
   },
   {
@@ -186,9 +186,9 @@
    "to": "trist",
    "en": "— J-a, j-a, il fieno mi fa dolere il corpo!...",
    "ca": {
-    "facil": "«Ii-aa, ii-aa, el fenc em fa mal la panxa!...»",
-    "normal": "«Ii-aa, ii-aa, el fenc em fa mal la panxa!...»",
-    "ric": "«Ii-aa, ii-aa, el fenc em fa mal la panxa!...»"
+    "facil": "«Ii-aa, ii-aa, el fenc em fa mal la panxa!…»",
+    "normal": "«Ii-aa, ii-aa, el fenc em fa mal la panxa!…»",
+    "ric": "«Ii-aa, ii-aa, el fenc em fa mal la panxa!…»"
    }
   },
   {
@@ -241,9 +241,9 @@
    "to": "pensatiu",
    "en": "— Questo fieno non è cattivo; — poi disse dentro di sè — ma quanto sarebbe stato meglio che avessi continuato a studiare!... A quest'ora, invece di fieno potrei mangiare un cantuccio di pan fresco e una bella fetta di salame. Pazienza!... —",
    "ca": {
-    "facil": "«Aquest fenc no és dolent», va pensar després per dins. «Però com hauria valgut més que hagués continuat estudiant!... A aquesta hora, en comptes de fenc, podria menjar-me un cantell de pa fresc i una bona llesca de salami. Paciència!...»",
-    "normal": "«Aquest fenc no és dolent», va dir després per dins, «però com hauria valgut més que hagués continuat estudiant!... A aquesta hora, en comptes de fenc, podria menjar-me un cantell de pa fresc i una bona llesca de salami. Paciència!...»",
-    "ric": "«Aquest fenc no és dolent», va dir després per dins, «però com hauria valgut més que hagués continuat estudiant!... A aquesta hora, en comptes de fenc, podria menjar-me un cantell de pa fresc i una bona llesca de salami. Paciència!...»"
+    "facil": "«Aquest fenc no és dolent», va pensar després per dins. «Però com hauria valgut més que hagués continuat estudiant!… A aquesta hora, en comptes de fenc, podria menjar-me un cantell de pa fresc i una bona llesca de salami. Paciència!…»",
+    "normal": "«Aquest fenc no és dolent», va dir després per dins, «però com hauria valgut més que hagués continuat estudiant!… A aquesta hora, en comptes de fenc, podria menjar-me un cantell de pa fresc i una bona llesca de salami. Paciència!…»",
+    "ric": "«Aquest fenc no és dolent», va dir després per dins, «però com hauria valgut més que hagués continuat estudiant!… A aquesta hora, en comptes de fenc, podria menjar-me un cantell de pa fresc i una bona llesca de salami. Paciència!…»"
    }
   },
   {
@@ -274,9 +274,9 @@
    "to": "pensatiu",
    "en": "— Pazienza! — ripetè, continuando a masticare. — Che almeno la mia disgrazia possa servire di lezione a tutti i ragazzi disobbedienti e che non hanno voglia di studiare. Pazienza!... pazienza!",
    "ca": {
-    "facil": "«Paciència!», va repetir, mentre continuava mastegant. «Que almenys la meva desgràcia serveixi de lliçó a tots els nois desobedients i que no tenen ganes d'estudiar. Paciència!... paciència!»",
-    "normal": "«Paciència!», va repetir, tot continuant mastegant. «Que almenys la meva desgràcia pugui servir de lliçó a tots els nois desobedients i que no tenen ganes d'estudiar. Paciència!... paciència!»",
-    "ric": "«Paciència!», va repetir, tot continuant mastegant. «Que almenys la meva desgràcia pugui servir de lliçó a tots els nois desobedients i que no tenen ganes d'estudiar. Paciència!... paciència!»"
+    "facil": "«Paciència!», va repetir, mentre continuava mastegant. «Que almenys la meva desgràcia serveixi de lliçó a tots els nois desobedients i que no tenen ganes d'estudiar. Paciència!… paciència!»",
+    "normal": "«Paciència!», va repetir, tot continuant mastegant. «Que almenys la meva desgràcia pugui servir de lliçó a tots els nois desobedients i que no tenen ganes d'estudiar. Paciència!… paciència!»",
+    "ric": "«Paciència!», va repetir, tot continuant mastegant. «Que almenys la meva desgràcia pugui servir de lliçó a tots els nois desobedients i que no tenen ganes d'estudiar. Paciència!… paciència!»"
    }
   },
   {
@@ -605,8 +605,8 @@
    "en": "Rizzatosi da terra in mezzo a uno scoppio di applausi, d'urli e di battimani, che andavano alle stelle, gli venne fatto naturalmente di alzare la testa e di guardare in su.... e guardando vide in un palco una bella signora, che aveva al collo una grossa collana d'oro, dalla quale pendeva un medaglione. Nel medaglione c'era dipinto il ritratto d'un burattino.",
    "ca": {
     "facil": "Es va redreçar enmig d'una explosió d'aplaudiments i de crits que arribaven a les estrelles. Sense pensar, va alçar el cap i va mirar amunt. Va veure en una llotja una senyora molt bonica, que duia al coll un gruixut collaret d'or. D'aquell collaret penjava un medalló. Al medalló hi havia pintat el retrat d'un titella.",
-    "normal": "En redreçar-se enmig d'una explosió d'aplaudiments, de crits i de picaments de mans que anaven a les estrelles, li va venir de manera natural d'alçar el cap i de mirar cap amunt... i, mirant, va veure en una llotja una bonica senyora, que duia al coll un gruixut collaret d'or, d'on penjava un medalló. Al medalló hi havia pintat el retrat d'un titella.",
-    "ric": "En redreçar-se enmig d'una tempesta d'aplaudiments, de crits i de picaments de mans que pujaven fins a les estrelles, li va venir de manera natural d'alçar el cap i de mirar amunt... i, mirant, va veure en una {llotja|llotja} una bonica senyora, que duia al coll un gruixut collaret d'or, d'on penjava un medalló. Al medalló hi havia pintat el retrat d'un titella."
+    "normal": "En redreçar-se enmig d'una explosió d'aplaudiments, de crits i de picaments de mans que arribaven fins al cel, li va venir de manera natural d'alçar el cap i de mirar cap amunt… i, mirant, va veure en una llotja una bonica senyora, que duia al coll un gruixut collaret d'or, d'on penjava un medalló. Al medalló hi havia pintat el retrat d'un titella.",
+    "ric": "En redreçar-se enmig d'una tempesta d'aplaudiments, de crits i de picaments de mans que pujaven fins a les estrelles, li va venir de manera natural d'alçar el cap i de mirar amunt… i, mirant, va veure en una {llotja|llotja} una bonica senyora, que duia al coll un gruixut collaret d'or, d'on penjava un medalló. Al medalló hi havia pintat el retrat d'un titella."
    }
   },
   {
@@ -615,9 +615,9 @@
    "to": "sorpresa",
    "en": "— Quel ritratto è il mio!... quella signora è la Fata! — disse dentro di sè Pinocchio, riconoscendola subito: e lasciandosi vincere dalla gran contentezza, si provò a gridare:",
    "ca": {
-    "facil": "«Aquest retrat és el meu!... Aquella senyora és la Fada!», va pensar en Pinotxo, que la va reconèixer a l'instant. I, ple d'alegria, va provar de cridar:",
-    "normal": "«Aquest retrat és el meu!... Aquella senyora és la Fada!», va dir en Pinotxo per dins, reconeixent-la a l'instant; i, deixant-se vèncer per l'alegria, va provar de cridar:",
-    "ric": "«Aquest retrat és el meu!... Aquella senyora és la Fada!», va dir en Pinotxo per dins, reconeixent-la a l'instant; i, deixant-se vèncer per l'alegria, va provar de cridar:"
+    "facil": "«Aquest retrat és el meu!… Aquella senyora és la Fada!», va pensar en Pinotxo, que la va reconèixer a l'instant. I, ple d'alegria, va provar de cridar:",
+    "normal": "«Aquest retrat és el meu!… Aquella senyora és la Fada!», va dir en Pinotxo per dins, reconeixent-la a l'instant; i, deixant-se vèncer per l'alegria, va provar de cridar:",
+    "ric": "«Aquest retrat és el meu!… Aquella senyora és la Fada!», va dir en Pinotxo per dins, reconeixent-la a l'instant; i, deixant-se vèncer per l'alegria, va provar de cridar:"
    }
   },
   {
@@ -670,9 +670,9 @@
    "to": "trist",
    "en": "Ma quale fu la sua disperazione quando, voltandosi in su una seconda volta, vide che il palco era vuoto e che la Fata era sparita!...",
    "ca": {
-    "facil": "Però quina desesperació, quan es va girar cap amunt per segona vegada i va veure que la llotja era buida i que la Fada havia desaparegut!...",
-    "normal": "Però quina no va ser la seva desesperació quan, girant-se cap amunt per segona vegada, va veure que la llotja era buida i que la Fada havia desaparegut!...",
-    "ric": "Però quina no va ser la seva desesperació quan, tornant a mirar amunt per segona vegada, va veure que la llotja era buida i que la Fada s'havia esfumat!..."
+    "facil": "Però quina desesperació, quan es va girar cap amunt per segona vegada i va veure que la llotja era buida i que la Fada havia desaparegut!…",
+    "normal": "Però quina no va ser la seva desesperació quan, girant-se cap amunt per segona vegada, va veure que la llotja era buida i que la Fada havia desaparegut!…",
+    "ric": "Però quina no va ser la seva desesperació quan, tornant a mirar amunt per segona vegada, va veure que la llotja era buida i que la Fada s'havia esfumat!…"
    }
   },
   {

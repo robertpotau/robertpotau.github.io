@@ -523,7 +523,7 @@
   },
   "massis": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "adjectiu",
    "dificultat": 2,
    "lema": "massís",
    "en": "ponderous",
@@ -536,7 +536,7 @@
   },
   "enva": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "envà",
    "en": "partitions",
@@ -549,7 +549,7 @@
   },
   "espitllera": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "espitllera",
    "en": "windows",
@@ -562,7 +562,7 @@
   },
   "golfes": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "golfes",
    "en": "attic",
@@ -575,7 +575,7 @@
   },
   "passadis_secret": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "passadís secret",
    "en": "secret passages",
@@ -588,7 +588,7 @@
   },
   "rebost": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "rebost",
    "en": "larders",
@@ -601,7 +601,7 @@
   },
   "moli_fariner": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "molí fariner",
    "en": "flour-mills",
@@ -614,7 +614,7 @@
   },
   "nissaga": {
    "tipus": "vocabulari",
-   "categoria": "situació",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "nissaga",
    "en": "race",
@@ -640,7 +640,7 @@
   },
   "deixalles": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "deixalles",
    "en": "refuse",
@@ -653,7 +653,7 @@
   },
   "pilo": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "piló",
    "en": "piles",
@@ -666,7 +666,7 @@
   },
   "claveguera": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "claveguera",
    "en": "gutters",
@@ -679,7 +679,7 @@
   },
   "femer": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "femer",
    "en": "dirt heaps",
@@ -692,7 +692,7 @@
   },
   "exterminar": {
    "tipus": "verb",
-   "categoria": "acció",
+   "categoria": "verb",
    "dificultat": 3,
    "lema": "exterminar",
    "en": "exterminate",
@@ -705,7 +705,7 @@
   },
   "fortalesa": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "fortalesa",
    "en": "fine old house",
@@ -718,7 +718,7 @@
   },
   "graner": {
    "tipus": "vocabulari",
-   "categoria": "lloc",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "graner",
    "en": "grain store-house",
@@ -731,7 +731,7 @@
   },
   "assaltar": {
    "tipus": "verb",
-   "categoria": "acció",
+   "categoria": "verb",
    "dificultat": 2,
    "lema": "assaltar",
    "en": "storm",
@@ -744,7 +744,7 @@
   },
   "grua": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "grua",
    "en": "crane",
@@ -757,7 +757,7 @@
   },
   "assemblea": {
    "tipus": "vocabulari",
-   "categoria": "situació",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "assemblea",
    "en": "Animal's Congress",
@@ -770,7 +770,7 @@
   },
   "aiguamoll": {
    "tipus": "vocabulari",
-   "categoria": "paisatge",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "aiguamoll",
    "en": "swampy meadows",
@@ -783,7 +783,7 @@
   },
   "caramella": {
    "tipus": "vocabulari",
-   "categoria": "objecte",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "caramella",
    "en": "reed-pipes",
@@ -796,7 +796,7 @@
   },
   "marge_pedra": {
    "tipus": "vocabulari",
-   "categoria": "paisatge",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "marge de pedra",
    "en": "stone hedge",
@@ -809,7 +809,7 @@
   },
   "calfred": {
    "tipus": "vocabulari",
-   "categoria": "sensació",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "calfred",
    "en": "shudder",
@@ -822,7 +822,7 @@
   },
   "espinada": {
    "tipus": "vocabulari",
-   "categoria": "cos",
+   "categoria": "nom",
    "dificultat": 2,
    "lema": "espinada",
    "en": "spinal column",
@@ -835,7 +835,7 @@
   },
   "aversio": {
    "tipus": "vocabulari",
-   "categoria": "sentiment",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "aversió",
    "en": "aversion",
@@ -848,7 +848,7 @@
   },
   "averany": {
    "tipus": "vocabulari",
-   "categoria": "situació",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "averany",
    "en": "omen",
@@ -861,7 +861,7 @@
   },
   "cigonya": {
    "tipus": "vocabulari",
-   "categoria": "animal",
+   "categoria": "nom",
    "dificultat": 1,
    "lema": "cigonya",
    "en": "stork",
@@ -874,7 +874,7 @@
   },
   "espetegar": {
    "tipus": "verb",
-   "categoria": "so",
+   "categoria": "verb",
    "dificultat": 4,
    "lema": "espetegar",
    "en": "clattered with his bill",
@@ -887,7 +887,7 @@
   },
   "planyivol": {
    "tipus": "vocabulari",
-   "categoria": "qualitat",
+   "categoria": "adjectiu",
    "dificultat": 3,
    "lema": "planyívol",
    "en": "doleful",
@@ -900,7 +900,7 @@
   },
   "carener": {
    "tipus": "vocabulari",
-   "categoria": "casa",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "carener",
    "en": "roof-tree",
@@ -913,7 +913,7 @@
   },
   "maresma": {
    "tipus": "vocabulari",
-   "categoria": "paisatge",
+   "categoria": "nom",
    "dificultat": 3,
    "lema": "maresma",
    "en": "marshes",

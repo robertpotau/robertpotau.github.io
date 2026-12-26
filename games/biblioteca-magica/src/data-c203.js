@@ -289,7 +289,7 @@
   },
   "rn_esplendor": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "esplendor més que oriental",
    "en": "more-than-oriental splendour",
@@ -302,7 +302,7 @@
   },
   "rn_comestible": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Comestible Superior",
    "en": "Superior Comestible",
@@ -328,7 +328,7 @@
   },
   "rn_interior": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Interior Totalment Deshabitat",
    "en": "Altogether Uninhabited Interior",
@@ -341,7 +341,7 @@
   },
   "rn_equinocci": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "Promontoris de l'Equinocci Major",
    "en": "Promontories of the Larger Equinox",

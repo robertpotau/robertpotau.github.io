@@ -55,8 +55,8 @@
    "en": "'We didn't do anything,' said Taffy. 'It was Mummy and the other Neolithic ladies--and the mud.'",
    "ca": {
     "facil": "«Nosaltres no vam fer res», va dir la Taffy. «Ho va fer la mama amb les altres senyores. I el fang.»",
-    "normal": "«Nosaltres no vam fer res», va dir la Taffy. «Va ser la mama i les altres senyores neolítiques... i el fang.»",
-    "ric": "«Nosaltres no vam fer absolutament res», va replicar la Taffy. «Van ser la mama i les altres senyores neolítiques... i el fang, és clar.»"
+    "normal": "«Nosaltres no vam fer res», va dir la Taffy. «Va ser la mama i les altres senyores neolítiques… i el fang.»",
+    "ric": "«Nosaltres no vam fer absolutament res», va replicar la Taffy. «Van ser la mama i les altres senyores neolítiques… i el fang, és clar.»"
    }
   },
   {
@@ -77,7 +77,7 @@
    "en": "Taffy took a marrow-bone and sat mousy-quiet for ten whole minutes, while her Daddy scratched on pieces of birch-bark with a shark's tooth. Then she said, 'Daddy, I've thinked of a secret surprise. You make a noise--any sort of noise.'",
    "ca": {
     "facil": "La Taffy va agafar un os amb {moll|ab_moll} i es va estar deu minuts sencers {calladeta com un ratolí|ab_ratoli}. El seu papà, mentrestant, feia ratlles en trossos d'escorça de bedoll amb una dent de tauró. Llavors ella va dir: «Papà, he {pensit|ab_pensit} una {sorpesa|ab_sorpesa} secreta. Fes un soroll, el que vulguis.»",
-    "normal": "La Taffy va agafar un os amb {moll|ab_moll} i es va quedar {calladeta com un ratolí|ab_ratoli} deu minuts sencers, mentre el seu papà esgarrapava trossos d'escorça de bedoll amb una dent de tauró. Llavors va dir: «Papà, he {pensit|ab_pensit} una {sorpesa|ab_sorpesa} secreta. Fes un soroll... el soroll que vulguis.»",
+    "normal": "La Taffy va agafar un os amb {moll|ab_moll} i es va quedar {calladeta com un ratolí|ab_ratoli} deu minuts sencers, mentre el seu papà esgarrapava trossos d'escorça de bedoll amb una dent de tauró. Llavors va dir: «Papà, he {pensit|ab_pensit} una {sorpesa|ab_sorpesa} secreta. Fes un soroll… el soroll que vulguis.»",
     "ric": "La Taffy va agafar un os amb {moll|ab_moll} i es va quedar {calladeta com un ratolí|ab_ratoli} deu minuts sencers, ni un de menys, mentre el seu papà anava esgarrapant trossos d'escorça de bedoll amb una dent de tauró. Aleshores va dir: «Papà, he {pensit|ab_pensit} una {sorpesa|ab_sorpesa} secreta. Fes un soroll, un soroll qualsevol.»"
    }
   },
@@ -527,9 +527,9 @@
    "to": "curiositat",
    "en": "'But I needn't be near the water at all. I might be miles away, hunting, and still--'",
    "ca": {
-    "facil": "«Però jo no cal que sigui a prop de l'aigua. Podria ser molt i molt lluny, caçant, i tot i així...»",
-    "normal": "«Però jo no cal que sigui a prop de l'aigua. Podria ser molt i molt lluny, caçant, i tot i així...»",
-    "ric": "«Però no cal que jo sigui a prop de l'aigua. Podria ser molt i molt lluny, a caçar, i tot i així...»"
+    "facil": "«Però jo no cal que sigui a prop de l'aigua. Podria ser molt i molt lluny, caçant, i tot i així…»",
+    "normal": "«Però jo no cal que sigui a prop de l'aigua. Podria ser molt i molt lluny, caçant, i tot i així…»",
+    "ric": "«Però no cal que jo sigui a prop de l'aigua. Podria ser molt i molt lluny, a caçar, i tot i així…»"
    }
   },
   {
@@ -846,9 +846,9 @@
    "to": "curiositat",
    "en": "'So it does,' said Tegumai. 'To-las means that there's no water in the tank for Mummy to cook with--just when I'm going hunting, too.'",
    "ca": {
-    "facil": "«Així és», va dir en Tegumai. «To-las vol dir que al {dipòsit|ab_diposit} no queda aigua perquè la mama cuini... i just quan jo me'n vaig a caçar!»",
-    "normal": "«Així és», va dir en Tegumai. «To-las vol dir que al {dipòsit|ab_diposit} no queda aigua perquè la mama cuini... i just quan jo me'n vaig a caçar!»",
-    "ric": "«Efectivament», va dir en Tegumai. «To-las vol dir que al {dipòsit|ab_diposit} no queda gens d'aigua perquè la mama cuini... i justament quan jo me'n vaig a caçar!»"
+    "facil": "«Així és», va dir en Tegumai. «To-las vol dir que al {dipòsit|ab_diposit} no queda aigua perquè la mama cuini… i just quan jo me'n vaig a caçar!»",
+    "normal": "«Així és», va dir en Tegumai. «To-las vol dir que al {dipòsit|ab_diposit} no queda aigua perquè la mama cuini… i just quan jo me'n vaig a caçar!»",
+    "ric": "«Efectivament», va dir en Tegumai. «To-las vol dir que al {dipòsit|ab_diposit} no queda gens d'aigua perquè la mama cuini… i justament quan jo me'n vaig a caçar!»"
    }
   },
   {
@@ -1241,7 +1241,7 @@
   },
   "ab_ratoli": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "calladeta com un ratolí",
    "en": "mousy-quiet",
@@ -1254,7 +1254,7 @@
   },
   "ab_xo_xi_xu": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "xo, xi, xu",
    "en": "sho, shi, shu",
@@ -1267,7 +1267,7 @@
   },
   "ab_ia_io": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "ia i io",
    "en": "ya, yo",
@@ -1293,7 +1293,7 @@
   },
   "ab_trucs_trampes": {
    "tipus": "paraula_autor",
-   "categoria": "expressió",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "trucs i trampes",
    "en": "ricks and tricks",

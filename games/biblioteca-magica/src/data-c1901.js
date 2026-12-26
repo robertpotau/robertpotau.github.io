@@ -514,7 +514,7 @@
    "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "cames, ajudeu-me!",
-   "en": "lief ... in einem Trab",
+   "en": "lief … in einem Trab",
    "definicio": "exclamació que es diu quan algú arrenca a córrer a tota velocitat per fugir",
    "sinonim": "a córrer!",
    "exemple": "Va veure el gos solt i, cames, ajudeu-me!, va fugir carrer avall.",

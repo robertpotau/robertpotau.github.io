@@ -318,9 +318,9 @@
    "to": "calm",
    "en": "\"She--she's just referring to some conversation we had on the road,\" said Matthew hastily. \"I'm going out to put the mare in, Marilla. Have tea ready when I come back.\"",
    "ca": {
-    "facil": "«Ella... només parla d'una conversa que hem tingut pel camí», va dir en Matthew de pressa. «Vaig a entrar l'euga, Marilla. Prepara el te per quan torni.»",
-    "normal": "«Ella... només parla d'una conversa que hem tingut pel camí», va dir en Matthew de pressa. «Vaig a entrar l'euga, Marilla. Prepara el te per quan torni.»",
-    "ric": "«Ella... només parla d'una conversa que hem tingut pel camí», va dir en Matthew de pressa. «Vaig a entrar l'euga, Marilla. Prepara el te per quan torni.»"
+    "facil": "«Ella… només parla d'una conversa que hem tingut pel camí», va dir en Matthew de pressa. «Vaig a entrar l'euga, Marilla. Prepara el te per quan torni.»",
+    "normal": "«Ella… només parla d'una conversa que hem tingut pel camí», va dir en Matthew de pressa. «Vaig a entrar l'euga, Marilla. Prepara el te per quan torni.»",
+    "ric": "«Ella… només parla d'una conversa que hem tingut pel camí», va dir en Matthew de pressa. «Vaig a entrar l'euga, Marilla. Prepara el te per quan torni.»"
    }
   },
   {
@@ -659,9 +659,9 @@
    "to": "calm",
    "en": "\"Well, now, no, I suppose not--not exactly,\" stammered Matthew, uncomfortably driven into a corner for his precise meaning. \"I suppose--we could hardly be expected to keep her.\"",
    "ca": {
-    "facil": "«Bé, no... no exactament», va dir en Matthew, nerviós, perquè no sabia com explicar-se. «Suposo que no ens la podem quedar.»",
-    "normal": "«Bé, no, suposo que no... no exactament», va balbucejar en Matthew, tan {entre l'espasa i la paret|entre_lespasa_i_la_paret} que no sabia ben bé què volia dir. «Suposo que... no es pot esperar que ens la quedem.»",
-    "ric": "«Bé, no, suposo que no... no exactament», va balbucejar en Matthew, tan {entre l'espasa i la paret|entre_lespasa_i_la_paret} que no sabia com explicar-se. «Suposo que... no es pot esperar que ens la quedem.»"
+    "facil": "«Bé, no… no exactament», va dir en Matthew, nerviós, perquè no sabia com explicar-se. «Suposo que no ens la podem quedar.»",
+    "normal": "«Bé, no, suposo que no… no exactament», va balbucejar en Matthew, tan {entre l'espasa i la paret|entre_lespasa_i_la_paret} que no sabia ben bé què volia dir. «Suposo que… no es pot esperar que ens la quedem.»",
+    "ric": "«Bé, no, suposo que no… no exactament», va balbucejar en Matthew, tan {entre l'espasa i la paret|entre_lespasa_i_la_paret} que no sabia com explicar-se. «Suposo que… no es pot esperar que ens la quedem.»"
    }
   },
   {

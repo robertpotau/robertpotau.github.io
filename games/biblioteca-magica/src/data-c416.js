@@ -1179,7 +1179,7 @@
   },
   "peus_de_plom": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "anar amb peus de plom",
    "en": "walked carefully",
@@ -1192,7 +1192,7 @@
   },
   "trencar_se_en_mil_bocins": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "trencar-se en mil bocins",
    "en": "break myself",
@@ -1205,7 +1205,7 @@
   },
   "trencar_se_el_cap": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "trencar-se el cap",
    "en": "rest your brains",
@@ -1218,7 +1218,7 @@
   },
   "arrufar_el_nas": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "arrufar el nas",
    "en": "turned up his nose",
@@ -1231,7 +1231,7 @@
   },
   "com_per_art_de_magia": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "com per art de màgia",
    "en": "as if by magic",
@@ -1244,7 +1244,7 @@
   },
   "cintura_de_vespa": {
    "tipus": "frase_feta",
-   "categoria": "expressió",
+   "categoria": "frase_feta",
    "dificultat": 3,
    "lema": "cintura de vespa",
    "en": "waist of a wasp",
@@ -1257,7 +1257,7 @@
   },
   "cap_esquerdat": {
    "tipus": "paraula_autor",
-   "categoria": "joc de paraules",
+   "categoria": "paraula_autor",
    "dificultat": 4,
    "lema": "cap esquerdat",
    "en": "cracked in his head",

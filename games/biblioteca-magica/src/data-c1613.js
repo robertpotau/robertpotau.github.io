@@ -87,9 +87,9 @@
    "to": "alegre",
    "en": "— Il sugo c'è sicuro!... — risposero in coro quei monelli.",
    "ca": {
-    "facil": "«El gust hi és, i tant!...», van respondre tots a cor, aquells trapelles.",
-    "normal": "«El gust hi és, i tant!...», van respondre a cor aquells marrecs.",
-    "ric": "«El gust hi és, i tant!...», van respondre a cor aquells marrecs."
+    "facil": "«El gust hi és, i tant!…», van respondre tots a cor, aquells trapelles.",
+    "normal": "«El gust hi és, i tant!…», van respondre a cor aquells marrecs.",
+    "ric": "«El gust hi és, i tant!…», van respondre a cor aquells marrecs."
    }
   },
   {
@@ -153,9 +153,9 @@
    "to": "tensio",
    "en": "— Perchè gli scolari che studiano, fanno sempre scomparire quelli, come noi, che non hanno voglia di studiare. E noi non vogliamo scomparire! Anche noi abbiamo il nostro amor proprio!...",
    "ca": {
-    "facil": "«Perquè els alumnes que estudien sempre fan desaparèixer els que, com nosaltres, no tenen ganes d'estudiar. I nosaltres no volem desaparèixer! També nosaltres tenim el nostre amor propi!...»",
-    "normal": "«Perquè els alumnes que estudien fan desaparèixer sempre els que, com nosaltres, no tenen ganes d'estudiar. I nosaltres no volem desaparèixer! També nosaltres tenim el nostre amor propi!...»",
-    "ric": "«Perquè els alumnes que estudien eclipsen sempre els que, com nosaltres, no tenen cap ganes d'estudiar. I nosaltres no volem quedar eclipsats! També nosaltres tenim el nostre amor propi!...»"
+    "facil": "«Perquè els alumnes que estudien sempre fan desaparèixer els que, com nosaltres, no tenen ganes d'estudiar. I nosaltres no volem desaparèixer! També nosaltres tenim el nostre amor propi!…»",
+    "normal": "«Perquè els alumnes que estudien fan desaparèixer sempre els que, com nosaltres, no tenen ganes d'estudiar. I nosaltres no volem desaparèixer! També nosaltres tenim el nostre amor propi!…»",
+    "ric": "«Perquè els alumnes que estudien eclipsen sempre els que, com nosaltres, no tenen cap ganes d'estudiar. I nosaltres no volem quedar eclipsats! També nosaltres tenim el nostre amor propi!…»"
    }
   },
   {
@@ -219,9 +219,9 @@
    "to": "tensio",
    "en": "— Ehi, Pinocchio! — gridò allora il più grande di quei ragazzi andandogli sul viso. — Non venir qui a fare lo smargiasso: non venir qui a far tanto il galletto!... perchè se tu non hai paura di noi, neanche noi abbiamo paura di te! Ricordati che tu sei solo e noi siamo sette.",
    "ca": {
-    "facil": "«Eh, Pinotxo!», va cridar llavors el més gran d'aquells nois, plantant-se-li a la cara. «No vinguis aquí a fer el {fanfarró|fanfarro}!... Si tu no ens tens por, nosaltres tampoc no en tenim, de tu! Recorda que tu ets sol i nosaltres som set.»",
-    "normal": "«Eh, Pinotxo!», va cridar llavors el més gran d'aquells nois, plantant-se-li a la cara. «No vinguis aquí a fer el {fanfarró|fanfarro}: no vinguis aquí a {fer tant el gall|fer_el_gallet}!... Perquè si tu no ens tens por, nosaltres tampoc no en tenim, de tu! Recorda que tu ets sol i nosaltres som set.»",
-    "ric": "«Eh, Pinotxo!», va bramar llavors el més gran d'aquells nois, enfrontant-se-li cara a cara. «No vinguis aquí a fer el {fanfarró|fanfarro}: no vinguis aquí a {fer tant el gall|fer_el_gallet}!... Perquè si tu no ens tens por, nosaltres tampoc no en tenim, de tu! Que no se't oblidi que tu ets sol i nosaltres som set.»"
+    "facil": "«Eh, Pinotxo!», va cridar llavors el més gran d'aquells nois, plantant-se-li a la cara. «No vinguis aquí a fer el {fanfarró|fanfarro}!… Si tu no ens tens por, nosaltres tampoc no en tenim, de tu! Recorda que tu ets sol i nosaltres som set.»",
+    "normal": "«Eh, Pinotxo!», va cridar llavors el més gran d'aquells nois, plantant-se-li a la cara. «No vinguis aquí a fer el {fanfarró|fanfarro}: no vinguis aquí a {fer tant el gall|fer_el_gallet}!… Perquè si tu no ens tens por, nosaltres tampoc no en tenim, de tu! Recorda que tu ets sol i nosaltres som set.»",
+    "ric": "«Eh, Pinotxo!», va bramar llavors el més gran d'aquells nois, enfrontant-se-li cara a cara. «No vinguis aquí a fer el {fanfarró|fanfarro}: no vinguis aquí a {fer tant el gall|fer_el_gallet}!… Perquè si tu no ens tens por, nosaltres tampoc no en tenim, de tu! Que no se't oblidi que tu ets sol i nosaltres som set.»"
    }
   },
   {
@@ -241,9 +241,9 @@
    "to": "tensio",
    "en": "— Avete sentito? Ci ha insultati tutti! Ci ha chiamato col nome di peccati mortali!...",
    "ca": {
-    "facil": "«Heu sentit? Ens ha insultat a tots! Ens ha dit pecats mortals!...»",
-    "normal": "«Heu sentit? Ens ha insultat a tots! Ens ha posat el nom de pecats mortals!...»",
-    "ric": "«Ho heu sentit? Ens ha insultat a tots! Ens ha batejat amb el nom de pecats mortals!...»"
+    "facil": "«Heu sentit? Ens ha insultat a tots! Ens ha dit pecats mortals!…»",
+    "normal": "«Heu sentit? Ens ha insultat a tots! Ens ha posat el nom de pecats mortals!…»",
+    "ric": "«Ho heu sentit? Ens ha insultat a tots! Ens ha batejat amb el nom de pecats mortals!…»"
    }
   },
   {
@@ -252,9 +252,9 @@
    "to": "tensio",
    "en": "— Pinocchio! chiedici scusa dell'offesa.... e se no, guai a te!...",
    "ca": {
-    "facil": "«Pinotxo! Demana'ns perdó de l'ofensa.... I si no, ai de tu!...»",
-    "normal": "«Pinotxo! Demana'ns perdó de l'ofensa.... I si no, ai de tu!...»",
-    "ric": "«Pinotxo! Demana'ns perdó de l'ofensa.... I si no, ai de tu!...»"
+    "facil": "«Pinotxo! Demana'ns perdó de l'ofensa… I si no, ai de tu!…»",
+    "normal": "«Pinotxo! Demana'ns perdó de l'ofensa… I si no, ai de tu!…»",
+    "ric": "«Pinotxo! Demana'ns perdó de l'ofensa… I si no, ai de tu!…»"
    }
   },
   {
@@ -274,9 +274,9 @@
    "to": "tensio",
    "en": "— Pinocchio! la finisce male!...",
    "ca": {
-    "facil": "«Pinotxo! Acabaràs malament!...»",
-    "normal": "«Pinotxo! Acabaràs malament!...»",
-    "ric": "«Pinotxo! Acabaràs malament!...»"
+    "facil": "«Pinotxo! Acabaràs malament!…»",
+    "normal": "«Pinotxo! Acabaràs malament!…»",
+    "ric": "«Pinotxo! Acabaràs malament!…»"
    }
   },
   {
@@ -296,9 +296,9 @@
    "to": "tensio",
    "en": "— Ne toccherai quanto un somaro!...",
    "ca": {
-    "facil": "«Te'n tocaran tants com a un ruc!...»",
-    "normal": "«Te'n tocaran tants com a un ruc!...»",
-    "ric": "«Te'n tocaran tants com a un ruc!...»"
+    "facil": "«Te'n tocaran tants com a un ruc!…»",
+    "normal": "«Te'n tocaran tants com a un ruc!…»",
+    "ric": "«Te'n tocaran tants com a un ruc!…»"
    }
   },
   {
@@ -318,9 +318,9 @@
    "to": "tensio",
    "en": "— Ritornerai a casa col naso rotto!...",
    "ca": {
-    "facil": "«Tornaràs a casa amb el nas trencat!...»",
-    "normal": "«Tornaràs a casa amb el nas trencat!...»",
-    "ric": "«Tornaràs a casa amb el nas trencat!...»"
+    "facil": "«Tornaràs a casa amb el nas trencat!…»",
+    "normal": "«Tornaràs a casa amb el nas trencat!…»",
+    "ric": "«Tornaràs a casa amb el nas trencat!…»"
    }
   },
   {
@@ -417,9 +417,9 @@
    "to": "tensio",
    "en": "— Smettetela, birichini che non siete altro! Queste guerre manesche fra ragazzi e ragazzi raramente vanno a finir bene. Qualche disgrazia accade sempre!... —",
    "ca": {
-    "facil": "«Atureu-vos, marrecs! Aquestes baralles a cops entre nois poques vegades acaben bé. Sempre passa alguna desgràcia!...»",
-    "normal": "«Atureu-vos, marrecs que no sou altra cosa! Aquestes baralles a cops entre nois i nois poques vegades acaben bé. Sempre passa alguna desgràcia!...»",
-    "ric": "«Calmeu-vos, marrecs que no sou altra cosa! Aquestes baralles a cops entre nois i nois rarament acaben bé. Sempre hi passa alguna desgràcia!...»"
+    "facil": "«Atureu-vos, marrecs! Aquestes baralles a cops entre nois poques vegades acaben bé. Sempre passa alguna desgràcia!…»",
+    "normal": "«Atureu-vos, marrecs que no sou altra cosa! Aquestes baralles a cops entre nois i nois poques vegades acaben bé. Sempre passa alguna desgràcia!…»",
+    "ric": "«Calmeu-vos, marrecs que no sou altra cosa! Aquestes baralles a cops entre nois i nois rarament acaben bé. Sempre hi passa alguna desgràcia!…»"
    }
   },
   {
@@ -439,9 +439,9 @@
    "to": "divertit",
    "en": "— Chetati, Granchio dell'uggia! Faresti meglio a succiare due pasticche di lichene per guarire da codesta infreddatura di gola. Va' piuttosto a letto, e cerca di sudare!...",
    "ca": {
-    "facil": "«Calla, cranc carregós! Faries millor de {xuclar|xuclar} dues pastilles de {liquen|liquen} per curar-te el refredat de gola. Ves-te'n més aviat al llit, i procura suar!...»",
-    "normal": "«Calla, cranc carregós! Faries millor de {xuclar|xuclar} dues pastilles de {liquen|liquen} per guarir-te d'aquest refredat de gola. Ves-te'n més aviat al llit, i procura suar!...»",
-    "ric": "«Calla, cranc carregós! Faries millor de {xuclar|xuclar} un parell de pastilles de {liquen|liquen} per guarir-te d'aquest refredat de gola. Ves-te'n més aviat al llit, i procura suar!...»"
+    "facil": "«Calla, cranc carregós! Faries millor de {xuclar|xuclar} dues pastilles de {liquen|liquen} per curar-te el refredat de gola. Ves-te'n més aviat al llit, i procura suar!…»",
+    "normal": "«Calla, cranc carregós! Faries millor de {xuclar|xuclar} dues pastilles de {liquen|liquen} per guarir-te d'aquest refredat de gola. Ves-te'n més aviat al llit, i procura suar!…»",
+    "ric": "«Calla, cranc carregós! Faries millor de {xuclar|xuclar} un parell de pastilles de {liquen|liquen} per guarir-te d'aquest refredat de gola. Ves-te'n més aviat al llit, i procura suar!…»"
    }
   },
   {
@@ -483,9 +483,9 @@
    "to": "trist",
    "en": "— O mamma mia,... aiutatemi perchè muoio!... — Poi cadde disteso sulla rena del lido.",
    "ca": {
-    "facil": "«Ai, mare meva,... ajudeu-me, que em moro!...» Després va caure estirat a la sorra de la platja.",
-    "normal": "«Ai, mare meva,... ajudeu-me, que em moro!...» Després va caure estès sobre la sorra de la platja.",
-    "ric": "«Ai, mare meva,... ajudeu-me, que em moro!...» Tot seguit va caure estès sobre la sorra de la platja."
+    "facil": "«Ai, mare meva,… ajudeu-me, que em moro!…» Després va caure estirat a la sorra de la platja.",
+    "normal": "«Ai, mare meva,… ajudeu-me, que em moro!…» Després va caure estès sobre la sorra de la platja.",
+    "ric": "«Ai, mare meva,… ajudeu-me, que em moro!…» Tot seguit va caure estès sobre la sorra de la platja."
    }
   },
   {
@@ -516,9 +516,9 @@
    "to": "trist",
    "en": "— Eugenio!... povero Eugenio mio!... apri gli occhi e guardami!... Perchè non mi rispondi? Non sono stato io, sai, che ti ho fatto tanto male! Credilo, non sono stato io!... Apri gli occhi, Eugenio.... Se tieni gli occhi chiusi, mi farai morire anche me.... O Dio mio! come farò ora a tornare a casa?... Con che coraggio potrò presentarmi alla mia buona mamma? Che sarà di me?... Dove fuggirò?... Dove anderò a nascondermi?... Oh quant'era meglio, mille volte meglio che fossi andato a Scuola!... Perchè ho dato retta a questi compagni, che sono la mia dannazione? E il maestro me l'aveva detto!... e la mia mamma me l'aveva ripetuto: «Guardati dai cattivi compagni!» Ma io sono un testardo.... un caparbiaccio.... lascio dir tutti, e poi fo sempre a modo mio! E dopo mi tocca a scontarle.... E così, da che sono al mondo, non ho mai avuto un quarto d'ora di bene. Dio mio! Che sarà di me, che sarà di me, che sarà di me? —",
    "ca": {
-    "facil": "«Eugeni!... Pobre Eugeni meu!... Obre els ulls i mira'm!... Per què no em respons? No he estat jo, saps?, qui t'ha fet tant de mal! Creu-me, no he estat jo!... Obre els ulls, Eugeni.... Si tens els ulls tancats, em faràs morir a mi també.... Déu meu! Ara, com tornaré a casa?... Amb quin coratge em podré presentar a la meva bona mareta? Què serà de mi?... On fugiré?... On aniré a amagar-me?... Ai, quant millor hauria estat anar a escola! Per què he fet cas d'aquests companys, que són la meva ruïna? El mestre m'ho havia dit!... I la meva mareta m'ho havia repetit: “Vigila amb els mals companys!” Però jo soc un cap dur.... un {tossut|tossut}.... deixo parlar tothom, i després faig sempre el que vull! I després me'n toca pagar les conseqüències.... Així, des que soc al món, no he tingut mai un quart d'hora de pau. Déu meu! Què serà de mi, què serà de mi, què serà de mi?»",
-    "normal": "«Eugeni!... Pobre Eugeni meu!... Obre els ulls i mira'm!... Per què no em respons? No he estat jo, saps?, qui t'ha fet tant de mal! Creu-m'ho, no he estat jo!... Obre els ulls, Eugeni.... Si tens els ulls tancats, em faràs morir a mi també.... Déu meu! Ara, com tornaré a casa?... Amb quin coratge podré presentar-me a la meva bona mareta? Què serà de mi?... On fugiré?... On aniré a amagar-me?... Ai, quant millor, mil vegades millor, hauria estat anar a escola! Per què he fet cas d'aquests companys, que són la meva ruïna? I el mestre m'ho havia dit!... I la meva mareta m'ho havia repetit: “Vigila amb els mals companys!” Però jo soc un {tossut|tossut}.... un cap dur.... deixo parlar tothom, i després faig sempre el que vull! I després me'n toca pagar les conseqüències.... Així, des que soc al món, no he tingut mai un quart d'hora de pau. Déu meu! Què serà de mi, què serà de mi, què serà de mi?»",
-    "ric": "«Eugeni!... Pobre Eugeni meu!... Obre els ulls i mira'm!... Per què no em respons? No he estat jo, saps?, qui t'ha fet tant de mal! Creu-m'ho, no he estat jo!... Obre els ulls, Eugeni.... Si tens els ulls tancats, em faràs morir a mi també.... Déu meu! Ara, com tornaré a casa?... Amb quin coratge podré presentar-me a la meva bona mareta? Què serà de mi?... On fugiré?... On aniré a amagar-me?... Ai, quant millor, mil vegades millor, hauria estat anar a escola! Per què he fet cas d'aquests companys, que són la meva ruïna? I el mestre m'ho havia dit!... I la meva mareta m'ho havia repetit: “Vigila amb els mals companys!” Però jo soc un {tossut|tossut}.... un cap dur.... deixo parlar tothom, i després faig sempre el que vull! I després me'n toca pagar les conseqüències.... Així, des que soc al món, no he tingut mai un quart d'hora de pau. Déu meu! Què serà de mi, què serà de mi, què serà de mi?»"
+    "facil": "«Eugeni!… Pobre Eugeni meu!… Obre els ulls i mira'm!… Per què no em respons? No he estat jo, saps?, qui t'ha fet tant de mal! Creu-me, no he estat jo!… Obre els ulls, Eugeni… Si tens els ulls tancats, em faràs morir a mi també… Déu meu! Ara, com tornaré a casa?… Amb quin coratge em podré presentar a la meva bona mareta? Què serà de mi?… On fugiré?… On aniré a amagar-me?… Ai, quant millor hauria estat anar a escola! Per què he fet cas d'aquests companys, que són la meva ruïna? El mestre m'ho havia dit!… I la meva mareta m'ho havia repetit: “Vigila amb els mals companys!” Però jo soc un cap dur… un {tossut|tossut}… deixo parlar tothom, i després faig sempre el que vull! I després me'n toca pagar les conseqüències… Així, des que soc al món, no he tingut mai un quart d'hora de pau. Déu meu! Què serà de mi, què serà de mi, què serà de mi?»",
+    "normal": "«Eugeni!… Pobre Eugeni meu!… Obre els ulls i mira'm!… Per què no em respons? No he estat jo, saps?, qui t'ha fet tant de mal! Creu-m'ho, no he estat jo!… Obre els ulls, Eugeni… Si tens els ulls tancats, em faràs morir a mi també… Déu meu! Ara, com tornaré a casa?… Amb quin coratge podré presentar-me a la meva bona mareta? Què serà de mi?… On fugiré?… On aniré a amagar-me?… Ai, quant millor, mil vegades millor, hauria estat anar a escola! Per què he fet cas d'aquests companys, que són la meva ruïna? I el mestre m'ho havia dit!… I la meva mareta m'ho havia repetit: “Vigila amb els mals companys!” Però jo soc un {tossut|tossut}… un cap dur… deixo parlar tothom, i després faig sempre el que vull! I després me'n toca pagar les conseqüències… Així, des que soc al món, no he tingut mai un quart d'hora de pau. Déu meu! Què serà de mi, què serà de mi, què serà de mi?»",
+    "ric": "«Eugeni!… Pobre Eugeni meu!… Obre els ulls i mira'm!… Per què no em respons? No he estat jo, saps?, qui t'ha fet tant de mal! Creu-m'ho, no he estat jo!… Obre els ulls, Eugeni… Si tens els ulls tancats, em faràs morir a mi també… Déu meu! Ara, com tornaré a casa?… Amb quin coratge podré presentar-me a la meva bona mareta? Què serà de mi?… On fugiré?… On aniré a amagar-me?… Ai, quant millor, mil vegades millor, hauria estat anar a escola! Per què he fet cas d'aquests companys, que són la meva ruïna? I el mestre m'ho havia dit!… I la meva mareta m'ho havia repetit: “Vigila amb els mals companys!” Però jo soc un {tossut|tossut}… un cap dur… deixo parlar tothom, i després faig sempre el que vull! I després me'n toca pagar les conseqüències… Així, des que soc al món, no he tingut mai un quart d'hora de pau. Déu meu! Què serà de mi, què serà de mi, què serà de mi?»"
    }
   },
   {
@@ -582,9 +582,9 @@
    "to": "tensio",
    "en": "— Par di sì!...",
    "ca": {
-    "facil": "«Sembla que sí!...»",
-    "normal": "«Sembla que sí!...»",
-    "ric": "«Sembla que sí!...»"
+    "facil": "«Sembla que sí!…»",
+    "normal": "«Sembla que sí!…»",
+    "ric": "«Sembla que sí!…»"
    }
   },
   {
@@ -692,9 +692,9 @@
    "to": "tensio",
    "en": "— Ma io....",
    "ca": {
-    "facil": "«Però jo....»",
-    "normal": "«Però jo....»",
-    "ric": "«Però jo....»"
+    "facil": "«Però jo…»",
+    "normal": "«Però jo…»",
+    "ric": "«Però jo…»"
    }
   },
   {
@@ -703,9 +703,9 @@
    "to": "tensio",
    "en": "— Via con noi!...",
    "ca": {
-    "facil": "«Vine amb nosaltres!...»",
-    "normal": "«Vine amb nosaltres!...»",
-    "ric": "«Vine amb nosaltres!...»"
+    "facil": "«Vine amb nosaltres!…»",
+    "normal": "«Vine amb nosaltres!…»",
+    "ric": "«Vine amb nosaltres!…»"
    }
   },
   {
@@ -714,9 +714,9 @@
    "to": "tensio",
    "en": "— Ma io sono innocente....",
    "ca": {
-    "facil": "«Però jo soc innocent....»",
-    "normal": "«Però jo soc innocent....»",
-    "ric": "«Però jo soc innocent....»"
+    "facil": "«Però jo soc innocent…»",
+    "normal": "«Però jo soc innocent…»",
+    "ric": "«Però jo soc innocent…»"
    }
   },
   {
@@ -824,9 +824,9 @@
    "to": "tensio",
    "en": "Il burattino andò, raccattò il berretto.... ma invece di metterselo in capo, se lo mise in bocca fra i denti, e poi cominciò a correre di gran carriera verso la spiaggia del mare. Andava via come una palla di fucile.",
    "ca": {
-    "facil": "El titella hi va anar i va agafar la gorra.... però, en lloc de posar-se-la al cap, se la va posar a la boca, entre les dents, i va començar a córrer cap a la platja. Se n'anava {com una bala|com_una_bala}.",
-    "normal": "El titella hi va anar i va recollir la gorra.... però, en lloc de posar-se-la al cap, se la va posar a la boca, entre les dents, i va començar a córrer a tota velocitat cap a la platja. Se n'anava {com una bala|com_una_bala} de fusell.",
-    "ric": "El titella hi va anar i va recollir la gorra.... però, en lloc de posar-se-la al cap, se la va ficar a la boca, entre les dents, i va arrencar a córrer a tota velocitat cap a la platja. Se n'anava {com una bala|com_una_bala} de fusell."
+    "facil": "El titella hi va anar i va agafar la gorra… però, en lloc de posar-se-la al cap, se la va posar a la boca, entre les dents, i va començar a córrer cap a la platja. Se n'anava {com una bala|com_una_bala}.",
+    "normal": "El titella hi va anar i va recollir la gorra… però, en lloc de posar-se-la al cap, se la va posar a la boca, entre les dents, i va començar a córrer a tota velocitat cap a la platja. Se n'anava {com una bala|com_una_bala} de fusell.",
+    "ric": "El titella hi va anar i va recollir la gorra… però, en lloc de posar-se-la al cap, se la va ficar a la boca, entre les dents, i va arrencar a córrer a tota velocitat cap a la platja. Se n'anava {com una bala|com_una_bala} de fusell."
    }
   },
   {
@@ -923,9 +923,9 @@
    "to": "tensio",
    "en": "— Aiutami, Pinocchio mio!... salvami dalla morte!... —",
    "ca": {
-    "facil": "«Ajuda'm, Pinotxo meu!... Salva'm de la mort!...»",
-    "normal": "«Ajuda'm, Pinotxo meu!... Salva'm de la mort!...»",
-    "ric": "«Ajuda'm, Pinotxo meu!... Salva'm de la mort!...»"
+    "facil": "«Ajuda'm, Pinotxo meu!… Salva'm de la mort!…»",
+    "normal": "«Ajuda'm, Pinotxo meu!… Salva'm de la mort!…»",
+    "ric": "«Ajuda'm, Pinotxo meu!… Salva'm de la mort!…»"
    }
   },
   {
@@ -1000,9 +1000,9 @@
    "to": "calm",
    "en": "— Addio, Pinocchio, — rispose il cane — mille grazie di avermi liberato dalla morte. Tu m'hai fatto un gran servizio: e in questo mondo quel che è fatto è reso. Se capita l'occasione ci riparleremo.... —",
    "ca": {
-    "facil": "«Adeu, Pinotxo», va respondre el gos, «moltes gràcies per haver-me salvat. M'has fet un gran favor: en aquest món, {una mà renta l'altra|una_ma_renta_l_altra}. Si es presenta l'ocasió, ja en parlarem....»",
-    "normal": "«Adeu, Pinotxo», va respondre el gos, «mil gràcies per haver-me deslliurat de la mort. M'has fet un gran servei: i en aquest món {una mà renta l'altra|una_ma_renta_l_altra}. Si es presenta l'ocasió, ja en parlarem....»",
-    "ric": "«Adeu, Pinotxo», va respondre el gos, «mil gràcies per haver-me deslliurat de la mort. M'has fet un gran servei: i en aquest món {una mà renta l'altra|una_ma_renta_l_altra}. Si es presenta l'ocasió, ja en parlarem....»"
+    "facil": "«Adeu, Pinotxo», va respondre el gos, «moltes gràcies per haver-me salvat. M'has fet un gran favor: en aquest món, {una mà renta l'altra|una_ma_renta_l_altra}. Si es presenta l'ocasió, ja en parlarem…»",
+    "normal": "«Adeu, Pinotxo», va respondre el gos, «mil gràcies per haver-me deslliurat de la mort. M'has fet un gran servei: i en aquest món {una mà renta l'altra|una_ma_renta_l_altra}. Si es presenta l'ocasió, ja en parlarem…»",
+    "ric": "«Adeu, Pinotxo», va respondre el gos, «mil gràcies per haver-me deslliurat de la mort. M'has fet un gran servei: i en aquest món {una mà renta l'altra|una_ma_renta_l_altra}. Si es presenta l'ocasió, ja en parlarem…»"
    }
   },
   {
@@ -1022,9 +1022,9 @@
    "to": "curiositat",
    "en": "— In quella grotta — disse allora fra sè — ci deve essere del fuoco. Tanto meglio! anderò a rasciugarmi e riscaldarmi, e poi?... e poi sarà quel che sarà. —",
    "ca": {
-    "facil": "«En aquella gruta», es va dir llavors, «hi ha d'haver foc. Millor! Aniré a eixugar-me i a escalfar-me, i després?... I després serà el que serà.»",
-    "normal": "«En aquella gruta», es va dir llavors, «hi ha d'haver foc. Tant millor! Aniré a eixugar-me i a escalfar-me, i després?... I després serà el que serà.»",
-    "ric": "«En aquella gruta», es va dir llavors, «hi ha d'haver foc. Tant millor! Aniré a eixugar-me i a escalfar-me, i després?... I després serà el que serà.»"
+    "facil": "«En aquella gruta», es va dir llavors, «hi ha d'haver foc. Millor! Aniré a eixugar-me i a escalfar-me, i després?… I després serà el que serà.»",
+    "normal": "«En aquella gruta», es va dir llavors, «hi ha d'haver foc. Tant millor! Aniré a eixugar-me i a escalfar-me, i després?… I després serà el que serà.»",
+    "ric": "«En aquella gruta», es va dir llavors, «hi ha d'haver foc. Tant millor! Aniré a eixugar-me i a escalfar-me, i després?… I després serà el que serà.»"
    }
   },
   {
@@ -1132,9 +1132,9 @@
    "to": "alegre",
    "en": "— Buoni questi naselli!...",
    "ca": {
-    "facil": "«Que bons, aquests lluços!...»",
-    "normal": "«Que bons, aquests lluços!...»",
-    "ric": "«Que bons, aquests lluços!...»"
+    "facil": "«Que bons, aquests lluços!…»",
+    "normal": "«Que bons, aquests lluços!…»",
+    "ric": "«Que bons, aquests lluços!…»"
    }
   },
   {
@@ -1143,9 +1143,9 @@
    "to": "alegre",
    "en": "— Squisiti questi muggini!...",
    "ca": {
-    "facil": "«Exquisides, aquestes llisses!...»",
-    "normal": "«Exquisides, aquestes llisses!...»",
-    "ric": "«Exquisides, aquestes llisses!...»"
+    "facil": "«Exquisides, aquestes llisses!…»",
+    "normal": "«Exquisides, aquestes llisses!…»",
+    "ric": "«Exquisides, aquestes llisses!…»"
    }
   },
   {
@@ -1154,9 +1154,9 @@
    "to": "alegre",
    "en": "— Deliziose queste sogliole!...",
    "ca": {
-    "facil": "«Deliciosos, aquests llenguados!...»",
-    "normal": "«Deliciosos, aquests llenguados!...»",
-    "ric": "«Deliciosos, aquests llenguados!...»"
+    "facil": "«Deliciosos, aquests llenguados!…»",
+    "normal": "«Deliciosos, aquests llenguados!…»",
+    "ric": "«Deliciosos, aquests llenguados!…»"
    }
   },
   {
@@ -1165,9 +1165,9 @@
    "to": "alegre",
    "en": "— Prelibati questi ragnotti!...",
    "ca": {
-    "facil": "«Boníssimes, aquestes aranyes de mar!...»",
-    "normal": "«Boníssimes, aquestes aranyes de mar!...»",
-    "ric": "«Boníssimes, aquestes aranyes de mar!...»"
+    "facil": "«Boníssimes, aquestes aranyes de mar!…»",
+    "normal": "«Boníssimes, aquestes aranyes de mar!…»",
+    "ric": "«Boníssimes, aquestes aranyes de mar!…»"
    }
   },
   {
@@ -1308,9 +1308,9 @@
    "to": "tensio",
    "en": "— E questi riguardi sarebbero?...",
    "ca": {
-    "facil": "«I quines serien, aquestes consideracions?...»",
-    "normal": "«I aquestes consideracions serien?...»",
-    "ric": "«I aquestes consideracions serien?...»"
+    "facil": "«I quines serien, aquestes consideracions?…»",
+    "normal": "«I aquestes consideracions serien?…»",
+    "ric": "«I aquestes consideracions serien?…»"
    }
   },
   {
@@ -1352,9 +1352,9 @@
    "to": "trist",
    "en": "L'infelice Pinocchio, a quest'antifona, cominciò a piangere, a strillare, a raccomandarsi: e piangendo diceva: — Quant'era meglio, che fossi andato a scuola!... Ho voluto dar retta ai compagni, e ora la pago!... Ih!... Ih!... Ih!... —",
    "ca": {
-    "facil": "L'infeliç Pinotxo, en sentir aquest discurs, va començar a plorar, a cridar, a suplicar. Plorant, deia: «Quant millor hauria estat anar a escola!... Vaig voler fer cas dels companys, i ara, ja se sap, {qui la fa la paga|qui_la_fa_la_paga}!... Ih!... Ih!... Ih!...»",
-    "normal": "L'infeliç Pinotxo, davant d'aquest discurs, va començar a plorar, a cridar, a suplicar; i, plorant, deia: «Quant millor hauria estat que hagués anat a escola!... He volgut fer cas dels companys, i ara, ja se sap, {qui la fa la paga|qui_la_fa_la_paga}!... Ih!... Ih!... Ih!...»",
-    "ric": "L'infeliç Pinotxo, davant d'aquest discurs, va esclatar en plors, en crits, en súpliques; i, plorant, deia: «Quant millor hauria estat que hagués anat a escola!... He volgut fer cas dels companys, i ara, ja se sap, {qui la fa la paga|qui_la_fa_la_paga}!... Ih!... Ih!... Ih!...»"
+    "facil": "L'infeliç Pinotxo, en sentir aquest discurs, va començar a plorar, a cridar, a suplicar. Plorant, deia: «Quant millor hauria estat anar a escola!… Vaig voler fer cas dels companys, i ara, ja se sap, {qui la fa la paga|qui_la_fa_la_paga}!… Ih!… Ih!… Ih!…»",
+    "normal": "L'infeliç Pinotxo, davant d'aquest discurs, va començar a plorar, a cridar, a suplicar; i, plorant, deia: «Quant millor hauria estat que hagués anat a escola!… He volgut fer cas dels companys, i ara, ja se sap, {qui la fa la paga|qui_la_fa_la_paga}!… Ih!… Ih!… Ih!…»",
+    "ric": "L'infeliç Pinotxo, davant d'aquest discurs, va esclatar en plors, en crits, en súpliques; i, plorant, deia: «Quant millor hauria estat que hagués anat a escola!… He volgut fer cas dels companys, i ara, ja se sap, {qui la fa la paga|qui_la_fa_la_paga}!… Ih!… Ih!… Ih!…»"
    }
   },
   {
@@ -1407,9 +1407,9 @@
    "to": "tensio",
    "en": "Poi lo prese per il capo, e....",
    "ca": {
-    "facil": "Després el va agafar pel cap, i....",
-    "normal": "Després el va agafar pel cap, i....",
-    "ric": "Després el va agafar pel cap, i...."
+    "facil": "Després el va agafar pel cap, i…",
+    "normal": "Després el va agafar pel cap, i…",
+    "ric": "Després el va agafar pel cap, i…"
    }
   }
  ],
